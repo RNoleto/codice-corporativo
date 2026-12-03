@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dossiê Visual · A Espiã que Derrubou a Nvidia · Códice Corporativo</title>
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 14mm 12mm 14mm 12mm;
+            @bottom-right {
+                content: counter(page) " / " counter(pages);
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 8pt;
+                color: #64748b;
+            }
+            @bottom-left {
+                content: "Códice Corporativo · Episódio 06 · A Espiã que Derrubou a Nvidia";
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 8pt;
+                color: #64748b;
+            }
+        }
+        
+        * {
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            background-color: #07090e;
+            color: #f1f5f9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.45;
+            font-size: 10pt;
+        }
+        
+        /* HEADER / HERO */
+        .doc-header {
+            background: linear-gradient(135deg, #0a1f10 0%, #0d1117 60%, #1a0a0f 100%);
+            border: 2px solid #76b900;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+            page-break-after: avoid;
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(118, 185, 0, 0.3);
+            padding-bottom: 8px;
+        }
+        
+        .channel-brand {
+            font-size: 13pt;
+            font-weight: 800;
+            color: #ffea00;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .doc-badge {
+            background: rgba(118, 185, 0, 0.15);
+            color: #76b900;
+            border: 1px solid #76b900;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 8.5pt;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .header-main {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .header-thumb {
+            width: 240px;
+            height: 135px;
+            flex-shrink: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #ffea00;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+        }
+        
+        .header-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .header-titles {
+            flex: 1;
+        }
+        
+        .main-title {
+            font-family: 'Georgia', serif;
+            font-size: 20pt;
+            font-weight: 800;
+            color: #ffffff;
+            margin: 0 0 6px 0;
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+        }
+        
+        .sub-title {
+            font-size: 11pt;
+            color: #94a3b8;
+            margin: 0 0 14px 0;
+            font-weight: 400;
+        }
+        
+        .stats-bar {
+            display: flex;
+            gap: 14px;
+            background: rgba(0,0,0,0.4);
+            padding: 8px 14px;
+            border-radius: 6px;
+            border-left: 3px solid #ffea00;
+        }
+        
+        .stat-item {
+            font-size: 8.5pt;
+            color: #cbd5e1;
+        }
+        
+        .stat-item strong {
+            color: #76b900;
+            font-weight: 700;
+        }
+        
+        /* ACTS */
+        .act-section {
+            margin-bottom: 24px;
+            page-break-inside: auto;
+        }
+        
+        .act-cover-banner {
+            background: linear-gradient(90deg, #0a1f10 0%, #0d131f 100%);
+            border: 2px solid #76b900;
+            border-radius: 8px;
+            padding: 12px 16px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 14px;
+            page-break-after: avoid;
+            page-break-inside: avoid;
+        }
+        
+        .act-cover-img {
+            width: 180px;
+            height: 101px;
+            flex-shrink: 0;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid #76b900;
+        }
+        
+        .act-cover-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .act-cover-info {
+            flex: 1;
+        }
+        
+        .act-badge {
+            color: #76b900;
+            font-size: 7.5pt;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+        
+        .act-title {
+            font-family: 'Georgia', serif;
+            font-size: 14pt;
+            color: #ffffff;
+            margin: 0 0 4px 0;
+            font-weight: 700;
+        }
+        
+        .act-period {
+            font-size: 8pt;
+            color: #ffea00;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .act-desc {
+            font-size: 8.5pt;
+            color: #94a3b8;
+            margin: 0;
+            line-height: 1.35;
+        }
+        
+        /* SCENE BLOCK */
+        .scene-block {
+            margin-bottom: 14px;
+            page-break-inside: auto;
+        }
+        
+        .scene-header {
+            background: rgba(118, 185, 0, 0.08);
+            border-left: 3px solid #76b900;
+            padding: 6px 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-radius: 0 4px 4px 0;
+            margin-bottom: 10px;
+            page-break-after: avoid;
+        }
+        
+        .scene-num {
+            background: #76b900;
+            color: #07090e;
+            font-weight: 800;
+            font-size: 8pt;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        
+        .scene-title {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 0;
+            flex: 1;
+        }
+        
+        .scene-time {
+            font-size: 8pt;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+        
+        /* CUT CARDS */
+        .cuts-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .cut-card {
+            background: #0d1117;
+            border: 1px solid #1e293b;
+            border-radius: 6px;
+            padding: 10px;
+            page-break-inside: avoid;
+        }
+        
+        .cut-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 5px;
+            margin-bottom: 8px;
+        }
+        
+        .cut-id {
+            color: #ffea00;
+            font-weight: 800;
+            font-size: 8.5pt;
+            letter-spacing: 1px;
+        }
+        
+        .cut-time {
+            color: #94a3b8;
+            font-size: 8pt;
+            font-weight: 600;
+        }
+        
+        .cut-tag {
+            background: rgba(118, 185, 0, 0.12);
+            color: #76b900;
+            font-size: 7.5pt;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-weight: 700;
+        }
+        
+        .cut-body {
+            display: flex;
+            gap: 14px;
+        }
+        
+        .cut-image-col {
+            width: 200px;
+            flex-shrink: 0;
+        }
+        
+        .img-wrapper {
+            position: relative;
+            width: 200px;
+            height: 112px;
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid #334155;
+            background: #000;
+        }
+        
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .img-badge {
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            background: rgba(0,0,0,0.75);
+            color: #ffea00;
+            font-weight: 800;
+            font-size: 7.5pt;
+            padding: 1px 5px;
+            border-radius: 2px;
+            border: 1px solid #ffea00;
+        }
+        
+        .hud-box {
+            background: #06090e;
+            border-left: 2px solid #76b900;
+            padding: 4px 6px;
+            margin-top: 5px;
+            border-radius: 2px;
+            font-size: 6.5pt;
+        }
+        
+        .hud-label {
+            color: #76b900;
+            font-weight: 800;
+            display: block;
+            margin-bottom: 1px;
+        }
+        
+        .hud-text {
+            color: #cbd5e1;
+            font-family: monospace;
+            word-break: break-all;
+        }
+        
+        .cut-details-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .cut-title {
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 0 0 6px 0;
+        }
+        
+        .meta-row {
+            font-size: 8pt;
+            color: #94a3b8;
+            margin-bottom: 4px;
+            display: flex;
+            gap: 5px;
+            align-items: flex-start;
+        }
+        
+        .meta-icon {
+            font-size: 8pt;
+        }
+        
+        .meta-label {
+            color: #cbd5e1;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        .meta-val {
+            color: #94a3b8;
+        }
+        
+        .narration-box {
+            background: rgba(118, 185, 0, 0.05);
+            border: 1px solid rgba(118, 185, 0, 0.25);
+            border-radius: 4px;
+            padding: 6px 10px;
+            margin-top: 6px;
+        }
+        
+        .narration-label {
+            color: #76b900;
+            font-size: 7pt;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+        
+        .narration-text {
+            color: #f8fafc;
+            font-size: 8.5pt;
+            font-style: italic;
+            margin: 0;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- DOCUMENT HEADER -->
+    <div class="doc-header">
+        <div class="header-top">
+            <span class="channel-brand">🏛️ CÓDICE CORPORATIVO</span>
+            <span class="doc-badge">DOSSIÊ DE INVESTIGAÇÃO CORPORATIVA · EPISÓDIO 06</span>
+        </div>
+        <div class="header-main">
+            <div class="header-thumb">
+                <img src="file:///D:/Documents/Codice-Corporativo/thumbnail_ep06_youtube.jpg" alt="A Espiã que Derrubou a Nvidia" />
+            </div>
+            <div class="header-titles">
+                <h1 class="main-title">A Espiã que Derrubou a Nvidia</h1>
+                <p class="sub-title">Como o Homem de 3 Trilhões de Dólares Caiu em Uma Armadilha Chinesa</p>
+                <div class="stats-bar">
+                    <span class="stat-item">⏱️ Duração: <strong>11m 45s</strong></span>
+                    <span class="stat-item">📑 Atos: <strong>5</strong></span>
+                    <span class="stat-item">🎬 Cenas: <strong>15</strong></span>
+                    <span class="stat-item">🖼️ Cortes Visuais: <strong>28</strong></span>
+                    <span class="stat-item">⚡ Pacing: <strong>8 a 15s</strong></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ACTS & SCENES -->
+    <div class="acts-wrapper">
+        
+        <div class="act-section" id="ato1">
+            <div class="act-cover-banner">
+                <div class="act-cover-img">
+                    <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/capas/capa_ato1.jpg" alt="Capa do Ato 1" />
+                </div>
+                <div class="act-cover-info">
+                    <div class="act-badge">ATO 1 · TRANSIÇÃO CAPITULAR OFICIAL</div>
+                    <h2 class="act-title">O Imperador de 3 Trilhões & O Auge Absoluto</h2>
+                    <div class="act-period">📅 ANO: 2023 – 2024 · ⏱️ 00:00 — 02:25</div>
+                    <p class="act-desc">A ascensão estratosférica da Nvidia na corrida do ouro da IA, a aclamação de Jensen Huang e o embargo de Washington.</p>
+                </div>
+            </div>
+            
+            <div class="scenes-container">
+                
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 01</span>
+                    <h3 class="scene-title">O Deus do Silício e a Febre da IA</h3>
+                    <span class="scene-time">⏱️ 00:00 — 00:50</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_A</span>
+                        <span class="cut-time">00:00 — 00:25 (25s)</span>
+                        <span class="cut-tag">LIDERANÇA GLOBAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_a.jpg" alt="O Homem da Jaqueta de Couro" />
+                                <div class="img-badge">C1_A</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">JENSEN HUANG · GTC SANTA CLARA | O ARQUITETO DA REVOLUÇÃO DA IA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Homem da Jaqueta de Couro</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Tilt-Up cinematográfico revelando Jensen Huang no palco sob iluminação verde neon</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Zumbido grave de supercomputadores, aclamação e flashes de câmeras</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Na história do capitalismo moderno, nenhum executivo concentrou tanto poder sobre o futuro da humanidade quanto Jensen Huang. Em sua clássica jaqueta de couro preta, o co-fundador da Nvidia transformou uma modesta fabricante de placas de videogame no motor indispensável de toda a civilização digital."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_B</span>
+                        <span class="cut-time">00:25 — 00:50 (25s)</span>
+                        <span class="cut-tag">HARDWARE REVOLUCIONÁRIO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_b.jpg" alt="O Acelerador H100 Tensor Core" />
+                                <div class="img-badge">C1_B</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">ACELERADOR NVIDIA H100 TENSOR CORE | O RECURSO MAIS DISPUTADO DO MUNDO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Acelerador H100 Tensor Core</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In macro nos circuitos integrados e logo dourado do processador H100</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Pulso elétrico de alta frequência e ruído sutil de ventilação</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Com o estouro da inteligência artificial generativa, os processadores gráficos da Nvidia tornaram-se o novo petróleo do século vinte e um. Governos, big techs e fundos soberanos formavam filas bilionárias e esperavam meses para adquirir um único lote de chips H100."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 02</span>
+                    <h3 class="scene-title">A Coroação em Wall Street (US$ 3 Trilhões)</h3>
+                    <span class="scene-time">⏱️ 00:50 — 01:40</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_C</span>
+                        <span class="cut-time">00:50 — 01:15 (25s)</span>
+                        <span class="cut-tag">IMPÉRIO CORPORATIVO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_c.jpg" alt="A Sede Futurista de Santa Clara" />
+                                <div class="img-badge">C1_C</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">SEDE GLOBAL DA NVIDIA · SANTA CLARA · CALIFÓRNIA | AVALIAÇÃO DE US$ 3 TRILHÕES</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Sede Futurista de Santa Clara</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Panorâmica lateral do complexo envidraçado refletindo o sol da Califórnia</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Passos em mármore polido e sussurros de analistas de mercado</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Em meados de dois mil e vinte e quatro, a Nvidia atingiu um valor de mercado estarrecedor de três trilhões de dólares, superando gigantes como Apple e Microsoft para se tornar a empresa mais valiosa do planeta Terra."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_D</span>
+                        <span class="cut-time">01:15 — 01:40 (25s)</span>
+                        <span class="cut-tag">WALL STREET RECORD</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_d.jpg" alt="O Triunfo na Nasdaq" />
+                                <div class="img-badge">C1_D</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">NASDAQ: NVDA | A MAIOR VALORIZAÇÃO DA HISTÓRIA MODERNA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Triunfo na Nasdaq</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-Out de painel financeiro exibindo a curva ascendente íngreme da ação</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Sinos de abertura da bolsa e murmúrios acelerados do pregão</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Jensen Huang não era apenas reverenciado como um gênio visionário pela imprensa financeira; ele operava como o monarca incontestável de um monopólio tecnológico que nenhum rival conseguia sequer arranhar."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 03</span>
+                    <h3 class="scene-title">O Calcanhar de Aquiles: A Barreira de Washington</h3>
+                    <span class="scene-time">⏱️ 01:40 — 02:25</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_E</span>
+                        <span class="cut-time">01:40 — 02:05 (25s)</span>
+                        <span class="cut-tag">SEGURANÇA NACIONAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_e.jpg" alt="O Bloqueio do BIS" />
+                                <div class="img-badge">C1_E</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">DEPARTAMENTO DE COMÉRCIO DOS EUA | RESTRIÇÕES DE EXPORTAÇÃO DE SEMICONDUTORES</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Bloqueio do BIS</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In solene no carimbo governamental vermelho de restrição de exportação</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Batida de carimbo governamental pesado em papel e eco solene</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Mas o império trilionário repousava sobre uma das fronteiras mais perigosas da geopolítica mundial. Apavorado com a possibilidade de o exército chinês usar a inteligência artificial para modernizar suas forças armadas, o governo americano proibiu a Nvidia de vender seus chips mais avançados para a China."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C1_F</span>
+                        <span class="cut-time">02:05 — 02:25 (20s)</span>
+                        <span class="cut-tag">TENSÃO GEOPOLÍTICA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c1_f.jpg" alt="A Guerra dos Semicondutores" />
+                                <div class="img-badge">C1_F</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">O EMBARGO DOS CHIPS DE IA | A GUERRA FRIA TECNOLÓGICA ENTRE EUA E CHINA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Guerra dos Semicondutores</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Rota gráfica estilizada mostrando o estreito de Taiwan sob tensão militar</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Pulso tenso de sonar e ruído estático de rádio militar</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Para Pequim, a proibição representava um estrangulamento fatal de suas ambições tecnológicas. E para superar esse bloqueio de segurança nacional, os serviços secretos chineses não usaram mísseis ou ciberataques. Eles ativaram uma das táticas de espionagem mais antigas e letais da história."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        
+        <div class="act-section" id="ato2">
+            <div class="act-cover-banner">
+                <div class="act-cover-img">
+                    <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/capas/capa_ato2.jpg" alt="Capa do Ato 2" />
+                </div>
+                <div class="act-cover-info">
+                    <div class="act-badge">ATO 2 · TRANSIÇÃO CAPITULAR OFICIAL</div>
+                    <h2 class="act-title">A Conexão de Cingapura & A Fachada</h2>
+                    <div class="act-period">📅 ANO: 2024 – 2025 · ⏱️ 02:25 — 04:45</div>
+                    <p class="act-desc">Como Cingapura tornou-se o ponto cego das sanções e a ascensão da misteriosa Megaspeed International de Alice Huang.</p>
+                </div>
+            </div>
+            
+            <div class="scenes-container">
+                
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 04</span>
+                    <h3 class="scene-title">O Hub Neutro do Sudeste Asiático</h3>
+                    <span class="scene-time">⏱️ 02:25 — 03:10</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_A</span>
+                        <span class="cut-time">02:25 — 02:50 (25s)</span>
+                        <span class="cut-tag">LOGÍSTICA GLOBAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_a.jpg" alt="A Baía de Cingapura" />
+                                <div class="img-badge">C2_A</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">CINGAPURA · ÁSIA | O HUB ESTRATÉGICO DE TRANSIBILIDADE GLOBAL</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Baía de Cingapura</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Slow-Pan panorâmico dos cargueiros no porto de Cingapura</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Buzina de navio cargueiro distante e vento marítimo</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Com o mercado chinês formalmente bloqueado pelas sanções da Casa Branca, Cingapura emergiu rapidamente como a encruzilhada perfeita: uma praça financeira moderna, neutra e estrategicamente posicionada a poucas horas de voo de Shenzhen e Hong Kong."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_B</span>
+                        <span class="cut-time">02:50 — 03:10 (20s)</span>
+                        <span class="cut-tag">EMPRESA DE FACHADA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_b.jpg" alt="A Sede da Megaspeed" />
+                                <div class="img-badge">C2_B</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">MEGASPEED INTERNATIONAL · CINGAPURA | INFRAESTRUTURA DE NUVEM E COMPUTAÇÃO DE IA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Sede da Megaspeed</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Tilt-Up revelando a fachada corporativa envidraçada da Megaspeed</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Passos em saguão corporativo silencioso e clique de portas automáticas</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Foi ali que uma empresa praticamente desconhecida no ocidente começou a chamar a atenção de analistas de mercado: a Megaspeed International, registrada oficialmente como provedora de infraestrutura de computação em nuvem de alta densidade."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 05</span>
+                    <h3 class="scene-title">O Enigma de Alice Huang</h3>
+                    <span class="scene-time">⏱️ 03:10 — 03:55</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_C</span>
+                        <span class="cut-time">03:10 — 03:35 (25s)</span>
+                        <span class="cut-tag">PERSONAGEM CENTRAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_c.jpg" alt="Alice Huang: Retrato nos Bastidores" />
+                                <div class="img-badge">C2_C</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">ALICE HUANG · EXECUTIVA DA MEGASPEED | A MULHER NO CENTRO DO ESCÂNDALO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Alice Huang: Retrato nos Bastidores</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In cinematográfico preservando o enquadramento no Documentary Canvas</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Música clássica de cordas suave em coquetel e tilintar de taças</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"No centro das operações da Megaspeed estava Alice Huang: uma executiva chinesa carismática, cosmopolita e com trânsito livre nos mais altos círculos empresariais da Ásia. Apesar do sobrenome idêntico, ela não possuía qualquer laço de parentesco com o chefe da Nvidia."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_D</span>
+                        <span class="cut-time">03:35 — 03:55 (20s)</span>
+                        <span class="cut-tag">REDE DE INFLUÊNCIA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_d.jpg" alt="Trânsito Livre nos Círculos VIP" />
+                                <div class="img-badge">C2_D</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">CONEXÕES DE ALTO NÍVEL | ACESSO EXCLUSIVO AOS BASTIDORES DA INDÚSTRIA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Trânsito Livre nos Círculos VIP</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Foco seletivo em crachás dourados de conferências restritas</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Conversas abafadas em línguas orientais e risadas diplomáticas</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Alice Huang dominava com maestria os bastidores da indústria de tecnologia, frequentava os eventos mais fechados do setor e apresentava planos ousados de construir data centers de última geração em território cingapurense."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 06</span>
+                    <h3 class="scene-title">Ordens de Compra Bilionárias</h3>
+                    <span class="scene-time">⏱️ 03:55 — 04:45</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_E</span>
+                        <span class="cut-time">03:55 — 04:20 (25s)</span>
+                        <span class="cut-tag">LOGÍSTICA DE LUXO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_e.jpg" alt="Armazém com Caixas de Chips" />
+                                <div class="img-badge">C2_E</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">REMESSAS INTERNACIONAIS | BILHÕES DE DÓLARES EM CHIPS H100 E BLACKWELL</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Armazém com Caixas de Chips</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Tracking shot horizontal ao longo de paletes empilhados de chips Nvidia</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Bipes de leitor de código de barras e empilhadeiras em operação</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Em um curto espaço de tempo, a Megaspeed tornou-se uma das maiores compradoras mundiais de processadores Nvidia fora dos Estados Unidos, emitindo faturas que totalizavam bilhões de dólares em aceleradores gráficos de última linha."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C2_F</span>
+                        <span class="cut-time">04:20 — 04:45 (25s)</span>
+                        <span class="cut-tag">PRIVILÉGIO EXCLUSIVO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c2_f.jpg" alt="Aprovação Sem Filas de Espera" />
+                                <div class="img-badge">C2_F</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">ALOCAÇÃO PRIVILEGIADA DE HARDWARE | ORDENS APROVADAS SEM FILAS DE ESPERA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Aprovação Sem Filas de Espera</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Interface de logística corporativa marcando status APROVADO IMEDIATO</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Carimbo digital aprovando pedido e clique de tecla enter</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Em um mercado onde até mesmo corporações do porte da Meta e da Microsoft lutavam por meses para receber suas entregas, a Megaspeed recebia milhares de placas com uma rapidez e prioridade que desafiavam toda a lógica comercial do Vale do Silício."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        
+        <div class="act-section" id="ato3">
+            <div class="act-cover-banner">
+                <div class="act-cover-img">
+                    <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/capas/capa_ato3.jpg" alt="Capa do Ato 3" />
+                </div>
+                <div class="act-cover-info">
+                    <div class="act-badge">ATO 3 · TRANSIÇÃO CAPITULAR OFICIAL</div>
+                    <h2 class="act-title">A Armadilha de Mel & O Contrabando Clandestino</h2>
+                    <div class="act-period">📅 ANO: 2025 – 2026 · ⏱️ 04:45 — 07:15</div>
+                    <p class="act-desc">O caso amoroso secreto, a manipulação de alocações e a ponte clandestina de chips para laboratórios militares em Pequim.</p>
+                </div>
+            </div>
+            
+            <div class="scenes-container">
+                
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 07</span>
+                    <h3 class="scene-title">A Aproximação e o Romance Secreto</h3>
+                    <span class="scene-time">⏱️ 04:45 — 05:35</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_A</span>
+                        <span class="cut-time">04:45 — 05:10 (25s)</span>
+                        <span class="cut-tag">ENCONTRO SIGILOSO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_a.jpg" alt="Jantar na Computex de Taipei" />
+                                <div class="img-badge">C3_A</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">TAIPEI · TAIWAN | JANTAR RESERVADO DURANTE A FEIRA COMPUTEX</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Jantar na Computex de Taipei</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Slow Zoom-In na mesa reservada com vista para o skyline noturno de Taipei</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Música melancólica de piano e chuva suave contra a vidraça</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"A explicação para o tratamento privilegiado não constava em relatórios de auditoria, mas na intimidade de jantares sigilosos. Durante viagens e conferências na Ásia, Jensen Huang e Alice Huang iniciaram um intenso relacionamento extraconjugal mantido sob rigoroso segredo."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_B</span>
+                        <span class="cut-time">05:10 — 05:35 (25s)</span>
+                        <span class="cut-tag">SPLIT-SCREEN OFICIAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_b.jpg" alt="O Gênio vs A Operadora" />
+                                <div class="img-badge">C3_B</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">SPLIT-SCREEN: JENSEN HUANG (NVIDIA) VS ALICE HUANG (MEGASPEED)</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Gênio vs A Operadora</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Split-Screen 50%/50% com linha divisória carmim e ouro</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Acorde dramático de cordas tensas revelando o choque dos dois mundos</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Casado há mais de trinta anos com sua esposa Lori, que o acompanhou desde os tempos em que a Nvidia não passava de um projeto de garagem, Jensen Huang caiu no que os manuais de inteligência militar classificam como a mais clássica das armadilhas: o honeytrap."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 08</span>
+                    <h3 class="scene-title">A Vista Grossa e os Envios Clandestinos</h3>
+                    <span class="scene-time">⏱️ 05:35 — 06:25</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_C</span>
+                        <span class="cut-time">05:35 — 06:00 (25s)</span>
+                        <span class="cut-tag">ROTA CLANDESTINA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_c.jpg" alt="Contêineres Içados à Meia-Noite" />
+                                <div class="img-badge">C3_C</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">TERMINAL DE CARGAS DE CINGAPURA | ROTA CLANDESTINA DE TRANSIÇÃO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Contêineres Içados à Meia-Noite</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-Out cinematográfico de guindaste portuário movimentando cargas no escuro</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Ruído mecânico de cabos de aço e ondas batendo no cais</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Enquanto o romance avançava, os servidores comprados pela Megaspeed em Cingapura começaram a seguir um caminho que violava frontalmente as leis americanas. Em vez de permanecerem em data centers locais, centenas de gabinetes de alta computação eram reembalados e despachados para Hong Kong e a China continental."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_D</span>
+                        <span class="cut-time">06:00 — 06:25 (25s)</span>
+                        <span class="cut-tag">DESTINO FINAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_d.jpg" alt="Os Superchips na China Militar" />
+                                <div class="img-badge">C3_D</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">LABORATÓRIO DE PESQUISA MILITAR · SHENZHEN | CHIPS OCIDENTAIS EM OPERAÇÃO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Os Superchips na China Militar</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Tilt-Down em corredores refrigerados de supercomputadores com luzes piscantes</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Zumbido estridente de refrigeração e fluxo massivo de dados digitais</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Processadores que a Casa Branca havia proibido terminantemente de cruzar a fronteira chinesa estavam agora alimentando centros de supercomputação ligados a universidades estatais e laboratórios de pesquisa aeroespacial e defesa de Pequim."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 09</span>
+                    <h3 class="scene-title">O Ministério de Segurança do Estado (MSS)</h3>
+                    <span class="scene-time">⏱️ 06:25 — 07:15</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_E</span>
+                        <span class="cut-time">06:25 — 06:50 (25s)</span>
+                        <span class="cut-tag">CONTRAESPIONAGEM</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_e.jpg" alt="A Sede do MSS em Pequim" />
+                                <div class="img-badge">C3_E</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">GUOANBU · MINISTÉRIO DE SEGURANÇA DO ESTADO (MSS) | PEQUIM · CHINA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Sede do MSS em Pequim</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In solene na fachada monumental do Guoanbu em Pequim</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Tom militar grave e passos ritmados de guardas</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Investigações posteriores de contraespionagem indicariam que a aproximação de Alice Huang não fora mero fruto do acaso. Relatórios confidenciais passaram a apontá-la como um ativo de inteligência recrutado para orbitar a liderança da maior fornecedora de hardware do mundo ocidental."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C3_F</span>
+                        <span class="cut-time">06:50 — 07:15 (25s)</span>
+                        <span class="cut-tag">INFOGRÁFICO INVESTIGATIVO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c3_f.jpg" alt="O Diagrama da Infiltração" />
+                                <div class="img-badge">C3_F</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">REDE DE INFILTRAÇÃO ESTRATÉGICA | A MAIOR OPERAÇÃO DE HONEYTRAP DA ERA DA IA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Diagrama da Infiltração</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Linhas vetoriais vermelhas conectando Pequim a Cingapura e à Califórnia</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Bipes rápidos de terminal de inteligência e clique tático</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Sem disparar um único tiro e sem precisar violar os firewalls dos servidores da Nvidia, a inteligência chinesa havia encontrado a chave mestra de acesso aos semicondutores mais avançados do planeta no bolso do próprio presidente da corporação."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        
+        <div class="act-section" id="ato4">
+            <div class="act-cover-banner">
+                <div class="act-cover-img">
+                    <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/capas/capa_ato4.jpg" alt="Capa do Ato 4" />
+                </div>
+                <div class="act-cover-info">
+                    <div class="act-badge">ATO 4 · TRANSIÇÃO CAPITULAR OFICIAL</div>
+                    <h2 class="act-title">O Cerco do FBI & O Bombardeio da Imprensa</h2>
+                    <div class="act-period">📅 ANO: OUTUBRO – NOVEMBRO DE 2026 · ⏱️ 07:15 — 09:35</div>
+                    <p class="act-desc">A vigilância da contraespionagem americana, a manchete demolidora do The New York Times e o pânico do conselho.</p>
+                </div>
+            </div>
+            
+            <div class="scenes-container">
+                
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 10</span>
+                    <h3 class="scene-title">O Rastreamento da Divisão de Contraespionagem</h3>
+                    <span class="scene-time">⏱️ 07:15 — 08:00</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_A</span>
+                        <span class="cut-time">07:15 — 07:38 (23s)</span>
+                        <span class="cut-tag">JUSTIÇA FEDERAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_a.jpg" alt="Quartel-General do FBI em Washington" />
+                                <div class="img-badge">C4_A</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">DIVISÃO DE CONTRAESPIONAGEM DO FBI | INVESTIGAÇÃO DE SEGURANÇA NACIONAL</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Quartel-General do FBI em Washington</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Tilt-Up solene revelando a fachada do J. Edgar Hoover Building</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Sirene distante de viatura federal e passos acelerados em linóleo</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"O primeiro alerta disparou nos radares da Divisão de Contraespionagem do FBI e do Departamento de Justiça dos Estados Unidos. Cruzando registros aduaneiros de Cingapura com o volume desproporcional de semicondutores entregues à Megaspeed, os analistas federais montaram o quebra-cabeça."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_B</span>
+                        <span class="cut-time">07:38 — 08:00 (22s)</span>
+                        <span class="cut-tag">ARQUIVO CLASSIFICADO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_b.jpg" alt="Fotos de Vigilância nos Aeroportos" />
+                                <div class="img-badge">C4_B</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">VIGILÂNCIA DE INTELIGÊNCIA | RASTREAMENTO DE DESLOCAMENTOS E COMUNICAÇÕES</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Fotos de Vigilância nos Aeroportos</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Fotos em preto e branco com marca d'água vermelha CLASSIFIED deslizando</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Obturador rápido de máquina fotográfica e estática de gravação</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Os relatórios de vigilância confirmavam o pesadelo de segurança nacional: o principal executivo da empresa que sustentava a liderança americana em inteligência artificial estava mantendo um romance clandestino com a operadora da rota de contrabando."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 11</span>
+                    <h3 class="scene-title">A Manchete Demolidora do The New York Times</h3>
+                    <span class="scene-time">⏱️ 08:00 — 08:48</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_C</span>
+                        <span class="cut-time">08:00 — 08:25 (25s)</span>
+                        <span class="cut-tag">IMPACTO NA MÍDIA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_c.jpg" alt="A Primeira Página do New York Times" />
+                                <div class="img-badge">C4_C</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">THE NEW YORK TIMES · INVESTIGAÇÃO ESPECIAL | OUTUBRO DE 2026</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Primeira Página do New York Times</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In dramático na manchete impressa destacando o nome de Jensen Huang</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Som de rotativas industriais de jornal rodando a toda velocidade</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"No final de outubro de dois mil e vinte e seis, a bomba explodiu diante do planeta. Em uma reportagem investigativa devastadora, o New York Times revelou todos os detalhes do relacionamento secreto entre Jensen Huang e Alice Huang, ligando a executiva da Megaspeed a investigações do governo americano por espionagem chinesa."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_D</span>
+                        <span class="cut-time">08:25 — 08:48 (23s)</span>
+                        <span class="cut-tag">MEMES & REDES</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_d.jpg" alt="A Capa Paródia da TIME & A Repercussão Viral" />
+                                <div class="img-badge">C4_D</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">A REAÇÃO VIRAL DA INTERNET | A CAPA PARÓDIA DA TIME: “MOTHER OF CHINESE AI”</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Capa Paródia da TIME & A Repercussão Viral</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Slow Zoom-Out revelando a capa viral satírica da revista TIME compartilhada milhões de vezes nas redes</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Notificações aceleradas de redes sociais e risos abafados em tom irônico</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Em minutos, o escândalo tomou conta dos noticiários globais e da internet. No Reddit e no X, o caso explodiu em milhares de memes—incluindo uma célebre capa paródia da revista TIME elegendo Alice Huang como a 'Mãe da IA Chinesa'. A imagem do fundador visionário, antes reverenciado como semideus da tecnologia, colapsou perante o mundo."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 12</span>
+                    <h3 class="scene-title">A Confissão Pública e o Caos no Conselho</h3>
+                    <span class="scene-time">⏱️ 08:48 — 09:35</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_E</span>
+                        <span class="cut-time">08:48 — 09:12 (24s)</span>
+                        <span class="cut-tag">CRISE INTERNA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_e.jpg" alt="Reunião de Crise do Conselho" />
+                                <div class="img-badge">C4_E</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">REUNIÃO DE EMERGÊNCIA DO BOARD | AUDITORIA INDEPENDENTE INSTAURADA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Reunião de Crise do Conselho</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Câmera lenta entrando em sala de reuniões com documentos espalhados</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Tosse nervosa e som pesado de portas de carvalho se fechando</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Sem saída perante as evidências documentadas pela imprensa e pressionado pelos membros independentes do conselho de administração, Jensen Huang viu-se obrigado a admitir publicamente a infidelidade à esposa e ao código de conduta da empresa."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C4_F</span>
+                        <span class="cut-time">09:12 — 09:35 (23s)</span>
+                        <span class="cut-tag">PROCESSO CRIMINAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c4_f.jpg" alt="Intimações Criminais do DOJ e SEC" />
+                                <div class="img-badge">C4_F</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">SUBPOENAS JUDICIAIS · DOJ E SEC | INTIMAÇÕES POR VIOLAÇÃO DE GOVERNANÇA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Intimações Criminais do DOJ e SEC</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Zoom-In em notificações judiciais com selos de tribunais federais da Califórnia</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Caneta assinando intimação e eco metálico de tribunal</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Como se não bastasse o drama pessoal, investigações internas revelaram que o executivo mantivera outros relacionamentos não declarados na estrutura corporativa, desencadeando intimações formais do Departamento de Justiça e da comissão de valores mobiliários."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        
+        <div class="act-section" id="ato5">
+            <div class="act-cover-banner">
+                <div class="act-cover-img">
+                    <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/capas/capa_ato5.jpg" alt="Capa do Ato 5" />
+                </div>
+                <div class="act-cover-info">
+                    <div class="act-badge">ATO 5 · TRANSIÇÃO CAPITULAR OFICIAL</div>
+                    <h2 class="act-title">A Queda Histórica & A Lição do Códice Corporativo</h2>
+                    <div class="act-period">📅 ANO: NOVEMBRO DE 2026 · ⏱️ 09:35 — 11:45</div>
+                    <p class="act-desc">A renúncia humilhante de Jensen Huang, o colapso de US$ 200 bilhões na Nasdaq e o veredito final com chamada de CTA.</p>
+                </div>
+            </div>
+            
+            <div class="scenes-container">
+                
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 13</span>
+                    <h3 class="scene-title">A Renúncia do Imperador</h3>
+                    <span class="scene-time">⏱️ 09:35 — 10:20</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_A</span>
+                        <span class="cut-time">09:35 — 10:00 (25s)</span>
+                        <span class="cut-tag">O FIM DE UMA ERA</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_a.jpg" alt="A Saída Solitária de Jensen Huang" />
+                                <div class="img-badge">C5_A</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">15 DE NOVEMBRO DE 2026 | A RENÚNCIA OFICIAL APÓS 33 ANOS NO COMANDO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">A Saída Solitária de Jensen Huang</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Jensen Huang caminhando solitário em direção à saída da sede da Nvidia</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Passos lentos ecoando em piso de mármore e silêncio sepulcral</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Na manhã de quinze de novembro de dois mil e vinte e seis, encerrou-se a era mais vitoriosa do setor de tecnologia. Sob pressão insustentável de acionistas institucionais e diante do risco de perder contratos governamentais trilionários, Jensen Huang renunciou aos cargos de CEO, presidente e membro do conselho da Nvidia."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_B</span>
+                        <span class="cut-time">10:00 — 10:20 (20s)</span>
+                        <span class="cut-tag">TRANSIÇÃO DE PODER</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_b.jpg" alt="Colette Kress Assume o Comando" />
+                                <div class="img-badge">C5_B</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">COLETTE KRESS · CEO INTERINA DA NVIDIA | A MISSÃO DE SALVAR A GOVERNANÇA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Colette Kress Assume o Comando</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Retrato corporativo sério no Documentary Canvas da nova liderança</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Flashes discretos de fotógrafos e murmúrios contidos</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"A diretora financeira Colette Kress foi alçada às pressas ao posto de diretora-executiva interina com a missão quase impossível de acalmar os investidores, restabelecer a governança corporativa e provar ao governo americano que a Nvidia não havia se tornado refém de Pequim."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 14</span>
+                    <h3 class="scene-title">O Sangramento de Wall Street</h3>
+                    <span class="scene-time">⏱️ 10:20 — 11:00</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_C</span>
+                        <span class="cut-time">10:20 — 10:40 (20s)</span>
+                        <span class="cut-tag">COLAPSO DO MERCADO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_c.jpg" alt="O Derretimento na Nasdaq (-$200 Bi)" />
+                                <div class="img-badge">C5_C</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">NASDAQ: NVDA · SANGRAMENTO HISTÓRICO | PERDA DE US$ 200 BILHÕES EM VALOR</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Derretimento na Nasdaq (-$200 Bi)</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Gráfico descendente vermelho vertiginoso nos painéis de Times Square</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Sirene de alarme financeiro e exclamações de corretores de bolsa</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"O mercado financeiro reagiu com terror. Em poucas sessões de negociação, as ações da Nvidia desabaram, evaporando mais de duzentos bilhões de dólares em valor de mercado e arrastando consigo todo o índice do setor de semicondutores."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_D</span>
+                        <span class="cut-time">10:40 — 11:00 (20s)</span>
+                        <span class="cut-tag">IMPRENSA MUNDIAL</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_d.jpg" alt="Recortes da Imprensa Global: A Queda do Imperador" />
+                                <div class="img-badge">C5_D</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">THE FALL OF JENSEN HUANG · A QUEDA DO IMPERADOR DA IA | RECORTES DA IMPRENSA GLOBAL REVELAM O ESCÂNDALO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Recortes da Imprensa Global: A Queda do Imperador</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Panorâmica sobre a mesa investigativa com recortes reais do Wall Street Journal, Financial Times e Washington Post</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Cliques secos de teletipo e respiração profunda</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"O homem que havia construído a empresa mais valiosa do mundo partia sem homenagens ou volta da vitória, transformado no protagonista da maior crise de segurança corporativa já documentada no Vale do Silício."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-num">CENA 15</span>
+                    <h3 class="scene-title">A Lição Final & Chamada para Ação (CTA)</h3>
+                    <span class="scene-time">⏱️ 11:00 — 11:45</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_E</span>
+                        <span class="cut-time">11:00 — 11:20 (20s)</span>
+                        <span class="cut-tag">CONCLUSÃO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_e.jpg" alt="O Império vs A Fraqueza Humana" />
+                                <div class="img-badge">C5_E</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">LIÇÃO DO CÓDICE CORPORATIVO | O IMPÉRIO DE 3 TRILHÕES E A FRAQUEZA HUMANA</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">O Império vs A Fraqueza Humana</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Split-Screen reflexivo: Jensen Huang no auge à esquerda vs. Tribunal federal à direita</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Violoncelo solene dramático e vento reflexivo</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"A queda de Jensen Huang gravou na pedra uma das lições mais definitivas do Códice Corporativo: você pode construir a tecnologia mais avançada da história humana, erguer muralhas trilionárias e deter o monopólio da inteligência artificial. Mas nenhum algoritmo é capaz de blindar uma corporação contra as armadilhas mais primitivas da fraqueza e da vaidade humana."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-header">
+                        <span class="cut-id">CORTE C5_F</span>
+                        <span class="cut-time">11:20 — 11:45 (25s)</span>
+                        <span class="cut-tag">CÓDICE CORPORATIVO</span>
+                    </div>
+                    <div class="cut-body">
+                        <div class="cut-image-col">
+                            <div class="img-wrapper">
+                                <img src="file:///D:/Documents/Codice-Corporativo/producao/ep06/imagens/c5_f.jpg" alt="Capa Oficial de Conclusão & CTA" />
+                                <div class="img-badge">C5_F</div>
+                            </div>
+                            <div class="hud-box">
+                                <span class="hud-label">HUD / LOWER THIRD:</span>
+                                <span class="hud-text">CÓDICE CORPORATIVO | DEIXE SEU LIKE & INSCREVA-SE · PRÓXIMO: EA VS TAKE-TWO</span>
+                            </div>
+                        </div>
+                        <div class="cut-details-col">
+                            <h4 class="cut-title">Capa Oficial de Conclusão & CTA</h4>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎬</span>
+                                <span class="meta-label">Ken Burns:</span>
+                                <span class="meta-val">Fade-in solene do selo carmim e cantoneiras douradas com botões destacados de Like e Inscrição</span>
+                            </div>
+                            
+                            <div class="meta-row">
+                                <span class="meta-icon">🎧</span>
+                                <span class="meta-label">Sound Design:</span>
+                                <span class="meta-val">Carimbo oficial de cera carmim fechando o dossiê, clique de sino e silêncio contemplativo</span>
+                            </div>
+                            
+                            <div class="narration-box">
+                                <div class="narration-label">🎙️ LOCUÇÃO NEURAL (pt-BR-AntonioNeural · 1.0):</div>
+                                <p class="narration-text">"Se este dossiê revelou os bastidores que você não conhecia sobre o escândalo mais explosivo de Wall Street, deixe o seu like agora mesmo e inscreva-se no canal Códice Corporativo. Ative o sino de notificações para não perder a nossa próxima investigação: a batalha épica de dois bilhões de dólares entre a Electronic Arts e a dona do GTA. Comente abaixo o que você achou desta história e até o próximo dossiê."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>

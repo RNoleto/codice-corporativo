@@ -1,0 +1,28 @@
+{
+  "ep": "ep04",
+  "ep_label": "Episódio 04",
+  "theme_title": "Netflix vs. Blockbuster",
+  "drive_ep_folder_id": "1glqIIHQdBdypi8ugQIVnPKppg5eZjWMK",
+  "full_video_url": "https://youtu.be/8VmpIy0EtJw",
+  "output_json": "producao/ep04/publish_short_ep04.json",
+  "short": {
+    "file": "producao/ep04/shorts/Short_Ep04_Netflix_vs_Blockbuster_9x16.mp4",
+    "title": "A GARGALHADA DE US$ 50 MILHÕES QUE DESTRUIU A BLOCKBUSTER! 📼🔥 #Shorts",
+    "description": "Em 2000, os fundadores da Netflix tentaram vender a empresa inteira para a Blockbuster por apenas US$ 50 milhões — e o CEO quase riu da cara deles.\n\nMal sabia que uma multa de 40 dólares numa fita de Apollo 13 estava prestes a custar um império de 9.000 lojas.\n\n🎬 ASSISTA AO DOCUMENTÁRIO COMPLETO VINCULADO:\n👉 {full_video_url}\n\n#Netflix #Blockbuster #NetflixVsBlockbuster #Shorts #CodiceCorporativo #HistoriaDosNegocios #Curiosidades",
+    "tags": [
+      "Netflix vs Blockbuster",
+      "Netflix",
+      "Blockbuster",
+      "Reed Hastings",
+      "John Antioco",
+      "Shorts",
+      "Codice Corporativo",
+      "Historia dos Negocios",
+      "Curiosidades"
+    ],
+    "privacy_status": "private",
+    "publish_at": "2026-11-29T15:00:00Z",
+    "scheduled_brt": "29/11/2026 às 12:00 BRT",
+    "drive_subfolder": "03_Shorts"
+  }
+}

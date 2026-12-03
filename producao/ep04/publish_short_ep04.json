@@ -1,0 +1,19 @@
+{
+  "ep": "ep04",
+  "targets": {
+    "short": {
+      "file": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\producao\\ep04\\shorts\\Short_Ep04_Netflix_vs_Blockbuster_9x16.mp4",
+      "drive": {
+        "folder_link": "https://drive.google.com/drive/folders/1SMqzaT_aa-XXs8O7Uf0BDvrArhge9mr1",
+        "file_link": "https://drive.google.com/file/d/1fDcKdYjtOyeb9k5zfA3p3C5w3SD7YygJ/view?usp=drivesdk"
+      },
+      "youtube": {
+        "video_id": "JKeVpifwnlI",
+        "url": "https://youtu.be/JKeVpifwnlI",
+        "studio_url": "https://studio.youtube.com/video/JKeVpifwnlI/edit",
+        "publish_at": "2026-11-29T15:00:00Z",
+        "scheduled_brt": "29/11/2026 às 12:00 BRT"
+      }
+    }
+  }
+}

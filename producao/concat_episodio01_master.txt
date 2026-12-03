@@ -1,0 +1,5 @@
+file 'C:\Users\95661913249\Documents\Pessoal\youtube\video_ato1_adidas_vs_puma.mp4'
+file 'C:\Users\95661913249\Documents\Pessoal\youtube\video_ato2_adidas_vs_puma.mp4'
+file 'C:\Users\95661913249\Documents\Pessoal\youtube\video_ato3_adidas_vs_puma.mp4'
+file 'C:\Users\95661913249\Documents\Pessoal\youtube\video_ato4_adidas_vs_puma.mp4'
+file 'C:\Users\95661913249\Documents\Pessoal\youtube\video_ato5_adidas_vs_puma.mp4'

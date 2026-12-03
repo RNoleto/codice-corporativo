@@ -1,0 +1,390 @@
+[
+    {
+        "uuid": "6d82b75c-2d2f-40b3-9e1b-4d822c1173d5",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/6d82b75c-2d2f-40b3-9e1b-4d822c1173d5/",
+        "slug": "sfx_boom_low_hit_sub",
+        "category": "Impacto Sub-Grave (Sub-Bass Hit)",
+        "use_case": "Revelação de grandes números, faturamento bilionário, quedas bruscas de ações e cortes de impacto no Ato 1 e clímax.",
+        "raw_title": "SFX - Designed, Boom, Low Hit",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJCP2Y5QFN12S41M5BD3ZX24.mp3",
+        "size_kb": 56.3544921875,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_boom_low_hit_sub.mp3",
+        "related": [],
+        "name": "sfx_boom_low_hit_sub",
+        "title": "SFX - Designed, Boom, Low Hit",
+        "filename": "sfx_boom_low_hit_sub.mp3",
+        "tags": [
+            "sfx_boom_low_hit_sub",
+            "Impacto Sub-Grave (Sub-Bass Hit)",
+            "SFX - Designed, Boom, Low Hit"
+        ]
+    },
+    {
+        "uuid": "03557098-1363-4bf2-933e-8a40e9efd66b",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/03557098-1363-4bf2-933e-8a40e9efd66b/",
+        "slug": "sfx_boom_washy_attack",
+        "category": "Impacto com Cauda Atmosférica (Washy Boom)",
+        "use_case": "Entrada das Capas Capitulares Oficiais de transição dos Atos e revelação do título principal.",
+        "raw_title": "SFX - Designed, Boom, Washy Attack, Boom",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJCP2YASPDKTQ6KA09BZC6ST.mp3",
+        "size_kb": 124.240234375,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_boom_washy_attack.mp3",
+        "related": [],
+        "name": "sfx_boom_washy_attack",
+        "title": "SFX - Designed, Boom, Washy Attack, Boom",
+        "filename": "sfx_boom_washy_attack.mp3",
+        "tags": [
+            "sfx_boom_washy_attack",
+            "Impacto com Cauda Atmosférica (Washy Boom)",
+            "SFX - Designed, Boom, Washy Attack, Boom"
+        ]
+    },
+    {
+        "uuid": "e2b2e819-5682-4de2-a1ca-e4951017f12e",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/e2b2e819-5682-4de2-a1ca-e4951017f12e/",
+        "slug": "sfx_riser_reversed_no_hit",
+        "category": "Crescendo Reverso / Riser de Suspense",
+        "use_case": "Transição suave de suspense entre cenas investigativas, prenunciando uma revelação sem corte abrupto.",
+        "raw_title": "SFX - Designed, Riser, Reversed, Riser, No Hit",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJANT46QMTYZXK05B3Z587P5.mp3",
+        "size_kb": 204.12109375,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_riser_reversed_no_hit.mp3",
+        "related": [],
+        "name": "sfx_riser_reversed_no_hit",
+        "title": "SFX - Designed, Riser, Reversed, Riser, No Hit",
+        "filename": "sfx_riser_reversed_no_hit.mp3",
+        "tags": [
+            "sfx_riser_reversed_no_hit",
+            "Crescendo Reverso / Riser de Suspense",
+            "SFX - Designed, Riser, Reversed, Riser, No Hit"
+        ]
+    },
+    {
+        "uuid": "7aa69876-60e5-4d60-a1c6-dd48ce5edcc7",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/7aa69876-60e5-4d60-a1c6-dd48ce5edcc7/",
+        "slug": "sfx_riser_cinematic_reverse_impact",
+        "category": "Construção de Tensão Máxima (Tension Build)",
+        "use_case": "Momentos que antecedem o estouro da crise, batidas policiais/federais (FDA/SEC), o estouro da bolha pontocom e reuniões a portas fechadas.",
+        "raw_title": "SFX - Designed, Riser, Cinematic Reverse Impact, Crescendo, Tension Build 01",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJ2W32JCH5JADC0D7PC4METS.mp3",
+        "size_kb": 153.525390625,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_riser_cinematic_reverse_impact.mp3",
+        "related": [],
+        "name": "sfx_riser_cinematic_reverse_impact",
+        "title": "SFX - Designed, Riser, Cinematic Reverse Impact, Crescendo, Tension Build 01",
+        "filename": "sfx_riser_cinematic_reverse_impact.mp3",
+        "tags": [
+            "sfx_riser_cinematic_reverse_impact",
+            "Construção de Tensão Máxima (Tension Build)",
+            "SFX - Designed, Riser, Cinematic Reverse Impact, Crescendo, Tension Build 01"
+        ]
+    },
+    {
+        "uuid": "c6e54f57-7077-498e-9fbd-f431582b69c3",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/c6e54f57-7077-498e-9fbd-f431582b69c3/",
+        "slug": "sfx_ui_alert_button_musical",
+        "category": "Interface Tática & Lower Third (HUD Alert)",
+        "use_case": "Surgimento dos cards táticos de Lower Third (HUDs), badges de identificação de personagens e dados na tela.",
+        "raw_title": "SFX - User Interface, Alert, UI Buttons, Dissapear, Musical, UI Buttons",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK1V6TGPHSJ70Z9P9VAG80Q4.mp3",
+        "size_kb": 14.0693359375,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_ui_alert_button_musical.mp3",
+        "related": [],
+        "name": "sfx_ui_alert_button_musical",
+        "title": "SFX - User Interface, Alert, UI Buttons, Dissapear, Musical, UI Buttons",
+        "filename": "sfx_ui_alert_button_musical.mp3",
+        "tags": [
+            "sfx_ui_alert_button_musical",
+            "Interface Tática & Lower Third (HUD Alert)",
+            "SFX - User Interface, Alert, UI Buttons, Dissapear, Musical, UI Buttons"
+        ]
+    },
+    {
+        "uuid": "94b33f4d-8b03-49c3-8f28-ac3485d70e1a",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/94b33f4d-8b03-49c3-8f28-ac3485d70e1a/",
+        "slug": "sfx_writing_ballpoint_pen_paper",
+        "category": "Caneta Escrevendo em Papel (Assinatura)",
+        "use_case": "Assinatura de contratos milionários, cheques de investimento de risco e despachos confidenciais.",
+        "raw_title": "SFX - Objects, Writing, Pen, Ballpoint Pen, Write On Paper",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJABVVRB56G44XBZGBGQGZ6S.mp3",
+        "size_kb": 1524.15234375,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_writing_ballpoint_pen_paper.mp3",
+        "related": [],
+        "name": "sfx_writing_ballpoint_pen_paper",
+        "title": "SFX - Objects, Writing, Pen, Ballpoint Pen, Write On Paper",
+        "filename": "sfx_writing_ballpoint_pen_paper.mp3",
+        "tags": [
+            "sfx_writing_ballpoint_pen_paper",
+            "Caneta Escrevendo em Papel (Assinatura)",
+            "SFX - Objects, Writing, Pen, Ballpoint Pen, Write On Paper"
+        ]
+    },
+    {
+        "uuid": "f26907ce-119c-4de5-b8c1-4c8171f800e2",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/f26907ce-119c-4de5-b8c1-4c8171f800e2/",
+        "slug": "sfx_marker_highlighter_drag",
+        "category": "Marcador de Texto Animado (Highlighter Drag)",
+        "use_case": "Efeito de marca-texto amarelo/vermelho animado sobre recortes de jornais (WSJ, FT), laudos médicos e cláusulas contratuais.",
+        "raw_title": "SFX - Objects, Writing, Text, Highlight Drag, Marker Highlighter",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK1C6H41BGM8XZHXM93TR8ME.mp3",
+        "size_kb": 415.341796875,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_marker_highlighter_drag.mp3",
+        "related": [],
+        "name": "sfx_marker_highlighter_drag",
+        "title": "SFX - Objects, Writing, Text, Highlight Drag, Marker Highlighter",
+        "filename": "sfx_marker_highlighter_drag.mp3",
+        "tags": [
+            "sfx_marker_highlighter_drag",
+            "Marcador de Texto Animado (Highlighter Drag)",
+            "SFX - Objects, Writing, Text, Highlight Drag, Marker Highlighter"
+        ]
+    },
+    {
+        "uuid": "87fddb71-8128-45ce-bd48-2809b5486f1d",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/87fddb71-8128-45ce-bd48-2809b5486f1d/",
+        "slug": "sfx_stamp_press_marking_document",
+        "category": "Carimbo Documental (Stamp Press)",
+        "use_case": "Carimbos de 'CONFIDENCIAL', 'CHAPTER 11 FILED', 'FRAUDE DETECTADA' e selos de autenticidade documental nas pastas de arquivo.",
+        "raw_title": "SFX - Objects, Office, Stamp, Press, Marking Document, Variations",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJSP3Q60CKE5SQNSR8ZNMXG9.mp3",
+        "size_kb": 153.3876953125,
+        "file_path": "D:\\Documents\\Codice-Corporativo\\assets\\sfx\\sfx_stamp_press_marking_document.mp3",
+        "related": [],
+        "name": "sfx_stamp_press_marking_document",
+        "title": "SFX - Objects, Office, Stamp, Press, Marking Document, Variations",
+        "filename": "sfx_stamp_press_marking_document.mp3",
+        "tags": [
+            "sfx_stamp_press_marking_document",
+            "Carimbo Documental (Stamp Press)",
+            "SFX - Objects, Office, Stamp, Press, Marking Document, Variations"
+        ]
+    },
+    {
+        "uuid": "36d506f7-b031-4bf5-8b50-cad859dde276",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/36d506f7-b031-4bf5-8b50-cad859dde276/",
+        "slug": "sfx_whoosh_medium_transition",
+        "category": "Transição de Cena (Cinematic Whoosh)",
+        "use_case": "Cortes entre cenas, passagens de tempo, transições de Ken Burns e viradas de atos.",
+        "raw_title": "SFX - Designed, Whoosh, Medium Transition",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK1JVEV6M5B3Q8R3Q646Q1T7.mp3",
+        "size_kb": 32.3662109375,
+        "name": "sfx_whoosh_medium_transition",
+        "title": "SFX - Designed, Whoosh, Medium Transition",
+        "filename": "",
+        "tags": [
+            "sfx_whoosh_medium_transition",
+            "Transição de Cena (Cinematic Whoosh)",
+            "SFX - Designed, Whoosh, Medium Transition"
+        ]
+    },
+    {
+        "uuid": "d8dd8d3d-9d9f-480b-8067-3db6c5fd6a8c",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/d8dd8d3d-9d9f-480b-8067-3db6c5fd6a8c/",
+        "slug": "sfx_camera_shutter_click",
+        "category": "Obturador Fotográfico (Press Camera Shutter)",
+        "use_case": "Entrada de fotos históricas de arquivo, retratos de CEOs/fundadores e manchetes de coletivas de imprensa.",
+        "raw_title": "SFX - Communications, Camera, Digital SLR, Sony Alpha, Take Photo, Shutter Click Only",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJFFV713KENDMPNR4D728YTZ.mp3",
+        "size_kb": 6.9091796875,
+        "name": "sfx_camera_shutter_click",
+        "title": "SFX - Communications, Camera, Digital SLR, Sony Alpha, Take Photo, Shutter Click Only",
+        "filename": "",
+        "tags": [
+            "sfx_camera_shutter_click",
+            "Obturador Fotográfico (Press Camera Shutter)",
+            "SFX - Communications, Camera, Digital SLR, Sony Alpha, Take Photo, Shutter Click Only"
+        ]
+    },
+    {
+        "uuid": "1e7267ce-d31d-4e3c-a59e-2a6b60c8daad",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/1e7267ce-d31d-4e3c-a59e-2a6b60c8daad/",
+        "slug": "sfx_typewriter_vintage_typing",
+        "category": "Datilografia Mecânica (Typewriter Clack)",
+        "use_case": "Exibição de memorandos internos vazados, relatórios de auditoria da SEC, e-mails sigilosos e cotações de balanço.",
+        "raw_title": "SFX - Communications, Typewriter, Typewriter, Vintage, Typing 03",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJD3XMNHSGB38TPNDMM2QAKQ.mp3",
+        "size_kb": 70.37890625,
+        "name": "sfx_typewriter_vintage_typing",
+        "title": "SFX - Communications, Typewriter, Typewriter, Vintage, Typing 03",
+        "filename": "",
+        "tags": [
+            "sfx_typewriter_vintage_typing",
+            "Datilografia Mecânica (Typewriter Clack)",
+            "SFX - Communications, Typewriter, Typewriter, Vintage, Typing 03"
+        ]
+    },
+    {
+        "uuid": "048c294d-7178-494b-bdf0-33a8d5f48924",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/048c294d-7178-494b-bdf0-33a8d5f48924/",
+        "slug": "sfx_paper_slide_handle_movement",
+        "category": "Manuseio de Papel / Dossiê Físico",
+        "use_case": "Deslizar de papéis na mesa investigativa, abertura de pastas de processos judiciais e contratos.",
+        "raw_title": "SFX - Paper, Handle, Paper Slide, Movement",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJFS1WT13JDC1690VW7EV0EH.mp3",
+        "size_kb": 272.515625,
+        "name": "sfx_paper_slide_handle_movement",
+        "title": "SFX - Paper, Handle, Paper Slide, Movement",
+        "filename": "",
+        "tags": [
+            "sfx_paper_slide_handle_movement",
+            "Manuseio de Papel / Dossiê Físico",
+            "SFX - Paper, Handle, Paper Slide, Movement"
+        ]
+    },
+    {
+        "uuid": "d06de318-55b3-4d7a-b4ff-f85b1b45b60a",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/d06de318-55b3-4d7a-b4ff-f85b1b45b60a/",
+        "slug": "sfx_clock_tick_tension_pressure",
+        "category": "Tique-Taque de Relógio (Clock Ticking)",
+        "use_case": "Contagem regressiva de prazos fatais, corrida contra falência iminente e iminência de abertura de pregão em Wall Street.",
+        "raw_title": "SFX - Clocks, Tick, Antique Metallic Desk Clock, Ticking",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJWMY8460CHJQAYEZMA3WVB9.mp3",
+        "size_kb": 1126.255859375,
+        "name": "sfx_clock_tick_tension_pressure",
+        "title": "SFX - Clocks, Tick, Antique Metallic Desk Clock, Ticking",
+        "filename": "",
+        "tags": [
+            "sfx_clock_tick_tension_pressure",
+            "Tique-Taque de Relógio (Clock Ticking)",
+            "SFX - Clocks, Tick, Antique Metallic Desk Clock, Ticking"
+        ]
+    },
+    {
+        "uuid": "7bfb9248-a575-4c40-af00-72057b697340",
+        "url": "https://www.epidemicsound.com/sound-effects/tracks/7bfb9248-a575-4c40-af00-72057b697340/",
+        "slug": "sfx_heartbeat_muffled_tension",
+        "category": "Batimento Cardíaco / Tensão Psicológica (Heartbeat)",
+        "use_case": "Momentos de alta aflição, desespero dos fundadores, reuniões secretas de conselho e suspense pré-decisão.",
+        "raw_title": "SFX - Human, Heartbeat, Eerie Heartbeat, Muffled",
+        "audio_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJD0Y0Q3JKAA4G2957X6ZWQ4.mp3",
+        "size_kb": 2814.123046875,
+        "name": "sfx_heartbeat_muffled_tension",
+        "title": "SFX - Human, Heartbeat, Eerie Heartbeat, Muffled",
+        "filename": "",
+        "tags": [
+            "sfx_heartbeat_muffled_tension",
+            "Batimento Cardíaco / Tensão Psicológica (Heartbeat)",
+            "SFX - Human, Heartbeat, Eerie Heartbeat, Muffled"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_cassette_tape_insert",
+        "url": "https://commons.wikimedia.org/wiki/File:Car_stereo_tapedeck.ogg",
+        "slug": "sfx_cassette_tape_insert",
+        "category": "Fita Cassete: Inserção no Aparelho (Tape Deck Insert)",
+        "use_case": "Reprodução de escutas telefônicas clandestinas, fitas gravadas em segredo (Paolo Gucci / IRS, escutas de Nixon) e depoimentos em áudio.",
+        "raw_title": "Car stereo tapedeck cassette insert",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Car_stereo_tapedeck.ogg",
+        "size_kb": 208.5224609375,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_cassette_tape_insert.ogg",
+        "related": [],
+        "name": "sfx_cassette_tape_insert",
+        "title": "Car stereo tapedeck cassette insert",
+        "filename": "sfx_cassette_tape_insert.ogg",
+        "tags": [
+            "sfx_cassette_tape_insert",
+            "Fita Cassete: Inserção no Aparelho (Tape Deck Insert)",
+            "Car stereo tapedeck cassette insert"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_cassette_tape_rewind",
+        "url": "https://commons.wikimedia.org/wiki/File:Rewinding_an_automatic.ogg",
+        "slug": "sfx_cassette_tape_rewind",
+        "category": "Fita Cassete: Rebobinando Rápido (Tape Rewind / Fast Forward)",
+        "use_case": "Avanço ou retorno no tempo da investigação, transição temporal reversa, busca de trecho incriminatório em gravação magnética.",
+        "raw_title": "Rewinding an automatic tape cassette",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rewinding_an_automatic.ogg",
+        "size_kb": 420.638671875,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_cassette_tape_rewind.ogg",
+        "related": [],
+        "name": "sfx_cassette_tape_rewind",
+        "title": "Rewinding an automatic tape cassette",
+        "filename": "sfx_cassette_tape_rewind.ogg",
+        "tags": [
+            "sfx_cassette_tape_rewind",
+            "Fita Cassete: Rebobinando Rápido (Tape Rewind / Fast Forward)",
+            "Rewinding an automatic tape cassette"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_tape_load_mechanism",
+        "url": "https://commons.wikimedia.org/wiki/File:VHS_tape_load_mechanism.ogg",
+        "slug": "sfx_tape_load_mechanism",
+        "category": "Mecanismo Mecânico de Fita / Trava (Tape Mechanism Load)",
+        "use_case": "Fechamento da gaveta do gravador, engate de cabeçote de leitura e trava mecânica antes da execução de áudio forense.",
+        "raw_title": "VHS / Tape mechanical load and lock mechanism",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/VHS_tape_load_mechanism.ogg",
+        "size_kb": 10871.1103515625,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_tape_load_mechanism.ogg",
+        "related": [],
+        "name": "sfx_tape_load_mechanism",
+        "title": "VHS / Tape mechanical load and lock mechanism",
+        "filename": "sfx_tape_load_mechanism.ogg",
+        "tags": [
+            "sfx_tape_load_mechanism",
+            "Mecanismo Mecânico de Fita / Trava (Tape Mechanism Load)",
+            "VHS / Tape mechanical load and lock mechanism"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_paper_pages_shuffle",
+        "url": "https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg",
+        "slug": "sfx_paper_pages_shuffle",
+        "category": "Papéis Sendo Mexidos / Dossiê Físico (Paper Rustle & Shuffle)",
+        "use_case": "Manuseio de pastas de arquivo confidencial, troca de laudos periciais na mesa de investigação e folheamento de relatórios contábeis.",
+        "raw_title": "Book and paper pages assorted handling rustle",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Book_paper_pages_assorted.ogg",
+        "size_kb": 2416.2216796875,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_paper_pages_shuffle.ogg",
+        "related": [],
+        "name": "sfx_paper_pages_shuffle",
+        "title": "Book and paper pages assorted handling rustle",
+        "filename": "sfx_paper_pages_shuffle.ogg",
+        "tags": [
+            "sfx_paper_pages_shuffle",
+            "Papéis Sendo Mexidos / Dossiê Físico (Paper Rustle & Shuffle)",
+            "Book and paper pages assorted handling rustle"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_pencil_scratch_writing",
+        "url": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg",
+        "slug": "sfx_pencil_scratch_writing",
+        "category": "Lápis / Caneta Riscando Papel (Pencil Scratch & Note Taking)",
+        "use_case": "Anotações manuais de detetive, círculos vermelhos em fotografias de suspeitos, assinatura de laudos e diários (como o diário Cartier de Patrizia Reggiani).",
+        "raw_title": "Pencil scratchings on paper notebook",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pencil_scratchings.ogg",
+        "size_kb": 1061.5634765625,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_pencil_scratch_writing.ogg",
+        "related": [],
+        "name": "sfx_pencil_scratch_writing",
+        "title": "Pencil scratchings on paper notebook",
+        "filename": "sfx_pencil_scratch_writing.ogg",
+        "tags": [
+            "sfx_pencil_scratch_writing",
+            "Lápis / Caneta Riscando Papel (Pencil Scratch & Note Taking)",
+            "Pencil scratchings on paper notebook"
+        ]
+    },
+    {
+        "uuid": "custom-sfx_analog_static_noise",
+        "url": "https://commons.wikimedia.org/wiki/File:Static_B.wav",
+        "slug": "sfx_analog_static_noise",
+        "category": "Estática Analógica / Ruído Branco (Static Noise & Tape Hiss)",
+        "use_case": "Efeito de estática no vídeo, interferência de rádio/TV antiga, sinal de escuta telefônica com chiado e efeito de tela de gravação REC.",
+        "raw_title": "Static B sound wave noise analog glitch",
+        "audio_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Static_B.wav",
+        "size_kb": 48.357421875,
+        "file_path": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\assets\\sfx\\sfx_analog_static_noise.wav",
+        "related": [],
+        "name": "sfx_analog_static_noise",
+        "title": "Static B sound wave noise analog glitch",
+        "filename": "sfx_analog_static_noise.wav",
+        "tags": [
+            "sfx_analog_static_noise",
+            "Estática Analógica / Ruído Branco (Static Noise & Tape Hiss)",
+            "Static B sound wave noise analog glitch"
+        ]
+    }
+]

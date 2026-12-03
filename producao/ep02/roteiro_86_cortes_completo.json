@@ -1,0 +1,844 @@
+{
+  "1": [
+    {
+      "act": 1,
+      "scene_index": 1,
+      "audio": "cena_01_gancho_fatal.mp3",
+      "title": "A Fita Métrica do Orgulho",
+      "timecode": "00:00 — 00:50 (50s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato1/imagens/c1_a_ferrari_estrada.jpg",
+          "btn_label": "Corte 1: Ferrari 250 GT na Estrada (10s)",
+          "cut_title": "Ferrari 250 GT na Estrada",
+          "time_range": "00:00 — 00:10",
+          "narration": "\"Há momentos na história do capitalismo em que uma única frase dita com arrogância é capaz de incendiar um império e criar, do mais absoluto nada, o seu maior pesadelo.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato1/imagens/c1_b_motor_v12.jpg",
+          "btn_label": "Corte 2: Motor Colombo V12 Detalhe (10s)",
+          "cut_title": "Motor Colombo V12 Detalhe",
+          "time_range": "00:10 — 00:20",
+          "narration": "\"No início dos anos 60, o motor Colombo V12 era o coração lendário e intocável das máquinas mais velozes da Itália.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato1/imagens/c1_c_contraste_camponeses_ferrari.jpg",
+          "btn_label": "Corte 3: Camponeses com Arado vs Ferrari (10s)",
+          "cut_title": "Camponeses com Arado vs Ferrari",
+          "time_range": "00:20 — 00:30",
+          "narration": "\"As estradas de terra batida da Emilia-Romagna eram o palco de um contraste bizarro: de um lado camponeses puxando arados, do outro aristocratas acelerando barulhentas Ferraris.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato1/imagens/c1_c_ferruccio_furioso.jpg",
+          "btn_label": "Corte 4: Ferruccio ao Volante Irritado (10s)",
+          "cut_title": "Ferruccio ao Volante Irritado",
+          "time_range": "00:30 — 00:40",
+          "narration": "\"Mas havia um homem próspero na região que não se curvava à lenda intocável de Maranello.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato1/imagens/c1_e_placa_estrada_maranello.jpg",
+          "btn_label": "Corte 5: Estrada & Placa para Maranello (10s)",
+          "cut_title": "Estrada & Placa para Maranello",
+          "time_range": "00:40 — 00:50",
+          "narration": "\"O seu nome era Ferruccio Lamborghini. E ele estava furioso com a fragilidade daquelas máquinas.\""
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "scene_index": 2,
+      "audio": "cena_02_embreagem_10_liras.mp3",
+      "title": "A Embreagem de 10 Liras",
+      "timecode": "00:50 — 01:40 (50s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato1/imagens/c2_a_oficina_tratores.jpg",
+          "btn_label": "Corte 1: Oficina de Tratores Cento (10s)",
+          "cut_title": "Oficina de Tratores Cento",
+          "time_range": "00:50 — 01:00",
+          "narration": "\"Ferruccio era o fabricante de tratores mais próspero da Itália pós-guerra. Ele entendia de engrenagens e resistência de materiais como poucos homens vivos.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/acervo_bruto/ferrari_250gt_engine.jpg",
+          "btn_label": "Corte 2: Ferrari 250 GT: Motor Colombo V12 & Câmbio Frágil (10s)",
+          "cut_title": "Ferrari 250 GT: Motor Colombo V12 & Câmbio Frágil",
+          "time_range": "01:00 — 01:10",
+          "narration": "\"Apaixonado por velocidade, comprou quatro Ferraris. Mas a embreagem quebrava repetidamente em viagens normais.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato1/imagens/c2_c_mecanicos_desmontando_transmissao.jpg",
+          "btn_label": "Corte 3: Mecânicos Desmontando o Câmbio (10s)",
+          "cut_title": "Mecânicos Desmontando o Câmbio",
+          "time_range": "01:10 — 01:20",
+          "narration": "\"Cansado de consertos que demoravam semanas em Maranello, mandou seus próprios mecânicos de tratores abrirem a transmissão do esportivo.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato1/imagens/c2_d_disco_borg_beck_10_liras.jpg",
+          "btn_label": "Corte 4: Disco Borg & Beck: 10 vs 1.000 Liras (10s)",
+          "cut_title": "Disco Borg & Beck: 10 vs 1.000 Liras",
+          "time_range": "01:20 — 01:30",
+          "narration": "\"O choque foi imediato: a embreagem pela qual a Ferrari cobrava mil liras era exatamente o mesmo componente comercial dos seus tratores de dez liras.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato1/imagens/c2_b_split_embreagem.jpg",
+          "btn_label": "Corte 5: Split-Screen Técnico: Trator vs Ferrari 10 vs 1.000 Liras (10s)",
+          "cut_title": "Split-Screen Técnico: Trator vs Ferrari 10 vs 1.000 Liras",
+          "time_range": "01:30 — 01:40",
+          "narration": "\"Segurando a peça defeituosa, Ferruccio decidiu que Enzo Ferrari precisava ouvir pessoalmente uma lição prática de engenharia.\""
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "scene_index": 3,
+      "audio": "cena_03_insulto_maranello.mp3",
+      "title": "O Portão de Maranello & O Desdém de Enzo",
+      "timecode": "01:40 — 02:30 (50s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/acervo_completo_roteiro/01_ato1_insulto_maranello/07_escritorio_enzo_ferrari_confronto.jpg",
+          "btn_label": "Corte 1: Escritório de Enzo em Maranello (10s)",
+          "cut_title": "Escritório de Enzo em Maranello",
+          "time_range": "01:40 — 01:50",
+          "narration": "\"Naquela manhã de 1962, os dois maiores titãs industriais da Itália sentaram-se frente a frente no austero escritório de Maranello.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato1/imagens/c3_b_enzo_desdem.jpg",
+          "btn_label": "Corte 2: Enzo Ferrari: O Desdém com Óculos Escuros (10s)",
+          "cut_title": "Enzo Ferrari: O Desdém com Óculos Escuros",
+          "time_range": "01:50 — 02:00",
+          "narration": "\"Enzo Ferrari, o monarca absoluto das pistas de corrida, olhou para Ferruccio com o desdém de quem jamais tolerava críticas de clientes.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato1/imagens/c3_c_ferruccio_resposta.jpg",
+          "btn_label": "Corte 3: Ferruccio: Resposta e Choque (10s)",
+          "cut_title": "Ferruccio: Resposta e Choque",
+          "time_range": "02:00 — 02:10",
+          "narration": "\"Ferruccio expôs a falha da embreagem. Enzo disparou as palavras fatais: 'A embreagem está perfeita. O problema é você, que é apenas um fabricante de tratores que não sabe guiar uma Ferrari!'\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato1/imagens/c3_a_split_confronto_maranello.jpg",
+          "btn_label": "Corte 4: Split Confronto Fatal Enzo vs Ferruccio (10s)",
+          "cut_title": "Split Confronto Fatal Enzo vs Ferruccio",
+          "time_range": "02:10 — 02:20",
+          "narration": "\"'Volte para os seus campos e me deixe construir carros de corrida!' O silêncio que se seguiu quebrou qualquer possibilidade de diplomacia.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato1/imagens/c3_e_ferruccio_saindo_portao_maranello.jpg",
+          "btn_label": "Corte 5: Ferruccio Saindo pelo Portão de Maranello (10s)",
+          "cut_title": "Ferruccio Saindo pelo Portão de Maranello",
+          "time_range": "02:20 — 02:30",
+          "narration": "\"Ferruccio atravessou os portões de Maranello em silêncio mortal. Naquele exato segundo, a história automotiva mundial mudava para sempre.\""
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "act": 2,
+      "scene_index": 1,
+      "audio": "cena_01_infancia_guerra.mp3",
+      "title": "A Lama de Renazzo & A Forja da Guerra",
+      "timecode": "02:30 — 03:25 (55s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato2/imagens/c1_a_ferruccio_oculos_16x9.jpg",
+          "btn_label": "Corte 1: Retrato de Ferruccio Lamborghini de Óculos (9s)",
+          "cut_title": "Retrato Histórico: Ferruccio Lamborghini de Óculos",
+          "time_range": "02:30 — 02:39",
+          "narration": "\"Para entender a fúria e a determinação inabalável de Ferruccio, é preciso voltar à terra.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato2/imagens/c1_b_renazzo_viticultura_1916.jpg",
+          "btn_label": "Corte 2: Família de Viticultores em Renazzo (9s)",
+          "cut_title": "Família de Viticultores & Lavoura de Renazzo (1916)",
+          "time_range": "02:39 — 02:48",
+          "narration": "\"Nascido em 1916 em Renazzo di Cento, filho de viticultores, ele odiava a monotonia da enxada e era fascinado pelo motor a combustão.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato2/imagens/c1_b_oficina_guerra.jpg",
+          "btn_label": "Corte 3: Base da Regia Aeronautica em Rodes (9s)",
+          "cut_title": "Base da Regia Aeronautica em Rodes (1943)",
+          "time_range": "02:48 — 02:57",
+          "narration": "\"Na Segunda Guerra Mundial, foi convocado para a ilha de Rodes como chefe de mecânica da Força Aérea Italiana.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato2/imagens/c1_d_hangar_militar_rodes.jpg",
+          "btn_label": "Corte 4: Hangar Militar de Rodes com Macchi C.202 (9s)",
+          "cut_title": "Hangar Militar de Rodes com Macchi C.202",
+          "time_range": "02:57 — 03:06",
+          "narration": "\"Isolado no Mediterrâneo com suprimentos racionados, mantinha caças e motores de combate operando contra todas as probabilidades.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato2/imagens/c1_c_mestria_sucata.jpg",
+          "btn_label": "Corte 5: Pátio de Sucata Militar Aliada em Cento (10s)",
+          "cut_title": "Pátio de Sucata Militar Aliada em Cento",
+          "time_range": "03:06 — 03:16",
+          "narration": "\"Sob escassez absoluta de peças sobressalentes, desenvolveu o dom supremo: fazer máquinas perfeitas funcionarem a partir de sucata bélica.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato2/imagens/c1_f_ferruccio_soldando_sucata.jpg",
+          "btn_label": "Corte 6: Ferruccio Soldando Sucata com Maçarico (9s)",
+          "cut_title": "Ferruccio Soldando Sucata com Maçarico (1946)",
+          "time_range": "03:16 — 03:25",
+          "narration": "\"Ao retornar para a Itália destruída em 1946, ele não era mais apenas um mecânico do campo; era um mestre da forja industrial.\""
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "scene_index": 2,
+      "audio": "cena_02_trator_carioca.mp3",
+      "title": "O Trator Carioca & A Reconstrução da Itália",
+      "timecode": "03:25 — 04:20 (55s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato2/imagens/c2_a_ferruccio_patio_tratores.jpg",
+          "btn_label": "Corte 1: Ferruccio na Fábrica entre Fileiras de Tratores (9s)",
+          "cut_title": "Ferruccio na Fábrica entre Fileiras de Tratores",
+          "time_range": "03:25 — 03:34",
+          "narration": "\"Em 1945, a Itália acordou das cinzas faminta por reconstrução. Os camponeses precisavam mecanizar o campo com urgência.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato2/imagens/c2_b_camponeses_arado_1946.jpg",
+          "btn_label": "Corte 2: A Crise no Campo: Camponeses com Arado Rudimentar (9s)",
+          "cut_title": "A Crise no Campo: Camponeses com Arado Rudimentar (1946)",
+          "time_range": "03:34 — 03:43",
+          "narration": "\"Porém, tratores importados americanos eram caros demais. Ferruccio comprou carcaças de tanques e caminhões Morris abandonados pelos Aliados.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato2/imagens/c2_b_vaporizador_patente.jpg",
+          "btn_label": "Corte 3: Patente Técnica do Vaporizador Lamborghini (9s)",
+          "cut_title": "Patente Técnica do Vaporizador Lamborghini 1948",
+          "time_range": "03:43 — 03:52",
+          "narration": "\"E inventou uma revolução: um vaporizador patenteado que dava a partida com gasolina e rodava continuamente com óleo pesado barato.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato2/imagens/c2_d_motor_vaporizador_mecanico.jpg",
+          "btn_label": "Corte 4: Dispositivo Mecânico do Motor Dual-Fuel (9s)",
+          "cut_title": "Dispositivo Mecânico do Motor Dual-Fuel Morris a Óleo",
+          "time_range": "03:52 — 04:01",
+          "narration": "\"A solução cortava os custos de combustível dos fazendeiros pela metade, criando uma corrida de compras sem precedentes.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato2/imagens/c2_e_trator_carioca_historico.jpg",
+          "btn_label": "Corte 5: O Mítico Trator Carioca 1948 Original (10s)",
+          "cut_title": "O Mítico Trator Carioca 1948 Original",
+          "time_range": "04:01 — 04:11",
+          "narration": "\"Nascia o mítico Trator Carioca. O sucesso comercial estrondoso transformou a oficina na gigante Lamborghini Trattori.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato2/imagens/c2_f_trator_lamborghinetta_1958.jpg",
+          "btn_label": "Corte 6: Trator Lamborghini Lamborghinetta 1958 (9s)",
+          "cut_title": "Trator Lamborghini Lamborghinetta 1958 Original",
+          "time_range": "04:11 — 04:20",
+          "narration": "\"Nos anos seguintes, os tratores Lamborghini tornaram-se o motor definitivo da agricultura moderna na Europa Ocidental.\""
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "scene_index": 3,
+      "audio": "cena_03_imperio_bruciatori.mp3",
+      "title": "O Magnata das Chamas: Lamborghini Bruciatori",
+      "timecode": "04:20 — 05:15 (55s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato2/imagens/c3_a_imperio_bruciatori.jpg",
+          "btn_label": "Corte 1: Fábrica de Caldeiras Bruciatori (9s)",
+          "cut_title": "Fábrica Lamborghini Bruciatori em Bolonha",
+          "time_range": "04:20 — 04:29",
+          "narration": "\"Ferruccio não parou nos tratores. Visionário, fundou a Lamborghini Bruciatori em Bolonha para fabricar sistemas de aquecimento e queima de óleo.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato2/imagens/c3_b_queimador_caldeira_1955.jpg",
+          "btn_label": "Corte 2: Queimador Industrial a Óleo Serie L (9s)",
+          "cut_title": "Catálogo Técnico: Queimador Industrial Serie L (1955)",
+          "time_range": "04:29 — 04:38",
+          "narration": "\"No rigoroso inverno europeu da década de 50, caldeiras e aquecedores a óleo tornaram-se itens obrigatórios em residências e indústrias.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/acervo_completo_roteiro/02_ato2_genese_tratores/09_capa_oficial_ato2.jpg",
+          "btn_label": "Corte 3: O Sucesso Industrial em Cento (9s)",
+          "cut_title": "O Sucesso Industrial em Cento: Capa Capitular de Vitória",
+          "time_range": "04:38 — 04:47",
+          "narration": "\"Aos 40 anos, Ferruccio era um multimilionário que não dependia de bancos nem de investidores para erguer projetos monumentais.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato2/imagens/c3_d_ferrari_250gt_garagem.jpg",
+          "btn_label": "Corte 4: Garagem Privada: Ferrari 250 GT Coupe (9s)",
+          "cut_title": "Garagem Privada: Ferrari 250 GT Coupe de Ferruccio",
+          "time_range": "04:47 — 04:56",
+          "narration": "\"Com caixa transbordando, comprou os melhores carros do planeta: Mercedes 300 SL, Maseratis e sua coleção de quatro Ferraris.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato2/imagens/c3_e_ferrari_250_california.jpg",
+          "btn_label": "Corte 5: Ferrari 250 GT California Spider na Estrada (10s)",
+          "cut_title": "Ferrari 250 GT California Spider na Estrada",
+          "time_range": "04:56 — 05:06",
+          "narration": "\"Ele admirava o design italiano, mas odiava a falta de acabamento interno e o serviço pós-venda arrogante praticado em Maranello.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato2/imagens/c3_f_enzo_ferrari_maranello_16x9.jpg",
+          "btn_label": "Corte 6: Enzo Ferrari em Maranello: Il Commendatore (9s)",
+          "cut_title": "Enzo Ferrari em Maranello & O Confronto Inevitável",
+          "time_range": "05:06 — 05:15",
+          "narration": "\"Enzo Ferrari achava que estava lidando com um camponês ingênuo. Mal sabia que havia ofendido o único homem na Itália com dinheiro e coragem para destruí-lo.\""
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "act": 3,
+      "scene_index": 1,
+      "audio": "cena_01_fabrica_sant_agata.mp3",
+      "title": "A Fábrica no Quintal de Maranello",
+      "timecode": "05:15 — 06:15 (60s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato3/imagens/c1_a_fabrica_sant_agata.jpg",
+          "btn_label": "Corte 1: Fachada Modernista Sant'Agata 1963 (10s)",
+          "cut_title": "Fachada Modernista Sant'Agata 1963",
+          "time_range": "05:15 — 05:25",
+          "narration": "\"Em maio de 1963, a placa oficial de bronze foi fixada: nascia a Automobili Ferruccio Lamborghini.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato3/imagens/c1_b_complexo_industrial.jpg",
+          "btn_label": "Corte 2: Complexo Industrial Iluminado (10s)",
+          "cut_title": "Complexo Industrial Iluminado",
+          "time_range": "05:25 — 05:35",
+          "narration": "\"O local escolhido foi uma provocação calculada: um terreno plano de 50.000 metros quadrados em Sant’Agata Bolognese, a meros 25 quilômetros de Maranello.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato3/imagens/c1_c_construcao_sant_agata_1963.jpg",
+          "btn_label": "Corte 3: Construção Acelerada da Fábrica 1963 (10s)",
+          "cut_title": "Construção Acelerada da Fábrica 1963",
+          "time_range": "05:35 — 05:45",
+          "narration": "\"Enquanto Enzo mantinha oficinas antigas e sombrias, Ferruccio ergueu um templo envidraçado com iluminação cirúrgica e piso claro.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/01_fabrica_sant_agata_modernista_1963.jpg",
+          "btn_label": "Corte 4: Arquitetura Modernista de Vidro e Concreto (10s)",
+          "cut_title": "Arquitetura Modernista de Vidro e Concreto",
+          "time_range": "05:45 — 05:55",
+          "narration": "\"A mensagem visual aos fornecedores da região era transparente: a era da fabricação artesanal improvisada havia chegado ao fim.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato3/imagens/c1_e_piso_industrial_montagem_v12.jpg",
+          "btn_label": "Corte 5: Piso Industrial e Montagem dos Motores V12 (10s)",
+          "cut_title": "Piso Industrial e Montagem dos Motores V12",
+          "time_range": "05:55 — 06:05",
+          "narration": "\"Ele montou uma linha contínua de montagem onde blocos e cabeçotes eram testados individualmente com tolerâncias aeroespaciais.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato3/imagens/c1_f_ferruccio_inspecionando_fabrica.jpg",
+          "btn_label": "Corte 6: Ferruccio Inspecionando o Chão de Fábrica (10s)",
+          "cut_title": "Ferruccio Inspecionando o Chão de Fábrica",
+          "time_range": "06:05 — 06:15",
+          "narration": "\"Ferruccio caminhava entre as bancadas todos os dias, garantindo pessoalmente que nenhum defeito mecânico passaria pelos portões.\""
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "scene_index": 2,
+      "audio": "cena_02_fuga_cerebros_bizzarrini.mp3",
+      "title": "A Traição dos Cérebros: Giotto Bizzarrini & Dallara",
+      "timecode": "06:15 — 07:20 (65s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato3/imagens/c2_c_split_fuga_cerebros.jpg",
+          "btn_label": "Corte 1: Split Giotto Bizzarrini & Gian Paolo Dallara (9s)",
+          "cut_title": "Split Giotto Bizzarrini & Gian Paolo Dallara",
+          "time_range": "06:15 — 06:24",
+          "narration": "\"O golpe mais devastador contra Enzo Ferrari veio de dentro de sua própria fortaleza técnica.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato3/imagens/c2_b_bizzarrini_prancheta_v12.jpg",
+          "btn_label": "Corte 2: Bizzarrini na Prancheta Desenhando o V12 (9s)",
+          "cut_title": "Bizzarrini na Prancheta Desenhando o V12",
+          "time_range": "06:24 — 06:33",
+          "narration": "\"Giotto Bizzarrini, o gênio que havia criado a mitológica Ferrari 250 GTO, abandonou Enzo após atritos internos e foi contratado a peso de ouro por Lamborghini.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato3/imagens/c2_a_giotto_bizzarrini.jpg",
+          "btn_label": "Corte 3: Giotto Bizzarrini: Retrato Histórico (10s)",
+          "cut_title": "Giotto Bizzarrini: Retrato Histórico",
+          "time_range": "06:33 — 06:43",
+          "narration": "\"A missão dada a ele era direta: 'Construa um motor V12 muito superior ao da Ferrari, e eu pago um bônus por cada cavalo de potência a mais que você extrair.'\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato3/imagens/c2_b_gian_paolo_dallara.jpg",
+          "btn_label": "Corte 4: Gian Paolo Dallara: Prodígio dos Chassis (9s)",
+          "cut_title": "Gian Paolo Dallara: Prodígio dos Chassis",
+          "time_range": "06:43 — 06:52",
+          "narration": "\"Para o chassi, Ferruccio recrutou um jovem prodígio aeronáutico de apenas 24 anos: Gian Paolo Dallara.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/04_gian_paolo_dallara_genio_chassis.jpg",
+          "btn_label": "Corte 5: Dallara & Projeto Estrutural do Chassi (9s)",
+          "cut_title": "Dallara & Projeto Estrutural do Chassi",
+          "time_range": "06:52 — 07:01",
+          "narration": "\"Dallara aliou-se a Paolo Stanzani e Bob Wallace para conceber suspensões independentes e estabilidade em curvas nunca antes vistas.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato3/imagens/c2_f_motor_bizzarrini_v12_detalhe.jpg",
+          "btn_label": "Corte 6: Motor V12 de Bizzarrini em Detalhes (10s)",
+          "cut_title": "Motor V12 de Bizzarrini em Detalhes",
+          "time_range": "07:01 — 07:11",
+          "narration": "\"O resultado foi um V12 de 3,5 litros com quatro comandos de válvulas no cabeçote capaz de gerar assombrosos 360 cavalos a 9.000 rotações por minuto.\""
+        },
+        {
+          "cut_index": 7,
+          "img_path": "producao/ep02/acervo_bruto/enzo_ferrari_portrait.jpg",
+          "btn_label": "Corte 7: Enzo Ferrari Isolado em Maranello (9s)",
+          "cut_title": "Enzo Ferrari Isolado em Maranello",
+          "time_range": "07:11 — 07:20",
+          "narration": "\"Enzo Ferrari observava de longe, atônito, seus maiores talentos criando um monstro mecânico no quintal ao lado.\""
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "scene_index": 3,
+      "audio": "cena_03_o_touro_350gtv.mp3",
+      "title": "O Touro contra o Cavalo & O Salão de Turim",
+      "timecode": "07:20 — 08:20 (60s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato3/imagens/c3_a_simbolo_touro_miura.jpg",
+          "btn_label": "Corte 1: Emblema do Touro Miura em Bronze (10s)",
+          "cut_title": "Emblema do Touro Miura em Bronze",
+          "time_range": "07:20 — 07:30",
+          "narration": "\"Para o emblema da sua marca, Ferruccio dispensou heraldismos e brasões aristocráticos.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato3/imagens/c3_b_don_eduardo_miura_touros_sevilha.jpg",
+          "btn_label": "Corte 2: Escudo de Armas do Touro Dourado (10s)",
+          "cut_title": "Escudo de Armas do Touro Dourado",
+          "time_range": "07:30 — 07:40",
+          "narration": "\"Nascido sob o signo zodiacal de Touro e impressionado pela ferocidade dos animais criados por Don Eduardo Miura em Sevilha, ele escolheu o Touro Indomável.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato3/imagens/c3_b_lamborghini_350gtv_turim.jpg",
+          "btn_label": "Corte 3: Protótipo 350 GTV em Turim 1963 (10s)",
+          "cut_title": "Protótipo 350 GTV em Turim 1963",
+          "time_range": "07:40 — 07:50",
+          "narration": "\"Em outubro de 1963, no Salão do Automóvel de Turim, ele apresentou o primeiro fruto da sua vingança: o Lamborghini 350 GTV.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/07_lamborghini_350gtv_turim_1963.jpg",
+          "btn_label": "Corte 4: Apresentação e Flashes no Salão de Turim (10s)",
+          "cut_title": "Apresentação e Flashes no Salão de Turim",
+          "time_range": "07:50 — 08:00",
+          "narration": "\"A imprensa automotiva mundial ficou em choque com a modernidade das linhas e a audácia mecânica apresentada pelo novato.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/08_lamborghini_350gt_producao_1964.jpg",
+          "btn_label": "Corte 5: Lamborghini 350 GT de Produção 1964 (10s)",
+          "cut_title": "Lamborghini 350 GT de Produção 1964",
+          "time_range": "08:00 — 08:10",
+          "narration": "\"No ano seguinte, a versão de série 350 GT começou a ser entregue a clientes seletos, com conforto acústico e embreagem inquebrável.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato3/imagens/c3_f_split_touro_vs_cavallino_marcas.jpg",
+          "btn_label": "Corte 6: Duelo Histórico: O Touro de Sant'Agata vs o Cavallino de Maranello (10s)",
+          "cut_title": "Duelo Histórico: O Touro de Sant'Agata vs o Cavallino de Maranello",
+          "time_range": "08:10 — 08:20",
+          "narration": "\"Pela primeira vez na história, o Cavallino Rampante de Enzo Ferrari encontrava um adversário à sua altura no solo sagrado da Itália.\""
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "act": 4,
+      "scene_index": 1,
+      "audio": "cena_01_conspiracao_miura.mp3",
+      "title": "A Conspiração Noturna de Dallara e Gandini",
+      "timecode": "08:20 — 09:15 (55s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato4/imagens/c1_a_conspiracao_noturna_dallara.jpg",
+          "btn_label": "Corte 1: Conspiração Noturna: Dallara, Stanzani & Wallace (9s)",
+          "cut_title": "Conspiração Noturna: Dallara, Stanzani & Wallace",
+          "time_range": "08:20 — 08:29",
+          "narration": "\"Mas o míssil definitivo contra Enzo foi concebido às escondidas. Nas madrugadas frias de 1965, Dallara, Stanzani e Bob Wallace reuniam-se em segredo.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato4/imagens/c1_b_blueprint_chassi_p400_transversal.jpg",
+          "btn_label": "Corte 2: Chassi Tubular Nu P400 com Motor Central (9s)",
+          "cut_title": "Chassi Tubular Nu P400 com Motor Central",
+          "time_range": "08:29 — 08:38",
+          "narration": "\"Eles queriam colocar o motor V12 no meio do carro, transversalmente atrás do piloto, como nos protótipos de corrida de Le Mans.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/01_chassi_nu_p400_turim_1965.jpg",
+          "btn_label": "Corte 3: Chassi P400 Revelado em Turim 1965 (9s)",
+          "cut_title": "Chassi P400 Revelado em Turim 1965",
+          "time_range": "08:38 — 08:47",
+          "narration": "\"Ferruccio aprovou o chassi P400 para Turim acreditando ser apenas uma ferramenta de marketing: 'Não venderemos cinquenta, mas será uma grande publicidade.'\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato4/imagens/c1_d_nuccio_bertone_ferruccio_parceria.jpg",
+          "btn_label": "Corte 4: Nuccio Bertone & Ferruccio: A Parceria Histórica (9s)",
+          "cut_title": "Nuccio Bertone & Ferruccio: A Parceria Histórica",
+          "time_range": "08:47 — 08:56",
+          "narration": "\"No Salão de Turim, Nuccio Bertone viu o chassi nu e cravou a frase lendária: 'Eu sou aquele que pode fazer o sapato perfeito para este pé!'\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/ato4/imagens/c1_e_gandini_esculpindo_miura.jpg",
+          "btn_label": "Corte 5: Marcello Gandini Esculpindo o Miura em Argila (9s)",
+          "cut_title": "Marcello Gandini Esculpindo o Miura em Argila",
+          "time_range": "08:56 — 09:05",
+          "narration": "\"Bertone entregou o chassi ao seu jovem designer chefe de 27 anos, Marcello Gandini, que passou meses esculpindo as formas mais sensuais da história.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/ato4/imagens/c1_c_nuccio_bertone_miura.jpg",
+          "btn_label": "Corte 6: Nuccio Bertone e a Carrozzeria do Ícone (10s)",
+          "cut_title": "Nuccio Bertone e a Carrozzeria do Ícone",
+          "time_range": "09:05 — 09:15",
+          "narration": "\"Juntos, Gandini e Bertone criaram uma silhueta tão baixa e agressiva que desafiava a física e redefinia o próprio conceito de automóvel.\""
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "scene_index": 2,
+      "audio": "cena_02_salao_genebra_1966.mp3",
+      "title": "O Salão de Genebra de 1966: Nasce o Supercarro",
+      "timecode": "09:15 — 10:10 (55s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato4/imagens/c2_a_salao_genebra_miura.jpg",
+          "btn_label": "Corte 1: Multidão em Torno do Miura em Genebra 1966 (9s)",
+          "cut_title": "Multidão em Torno do Miura em Genebra 1966",
+          "time_range": "09:15 — 09:24",
+          "narration": "\"O que aconteceu no Salão de Genebra de março de 1966 entrou para a lenda viva da indústria automotiva.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato4/imagens/c2_b_miura_cilios_farol_gandini.jpg",
+          "btn_label": "Corte 2: Detalhes Esculturais da Carroceria Gandini (9s)",
+          "cut_title": "Detalhes Esculturais da Carroceria Gandini",
+          "time_range": "09:24 — 09:33",
+          "narration": "\"Quando o pano de seda caiu revelando o Lamborghini Miura P400 amarelo, o público presente parou em completo estado de torpor.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato4/imagens/c2_c_manchete_supercar_1966.jpg",
+          "btn_label": "Corte 3: A Criação Formal do Termo Supercarro (9s)",
+          "cut_title": "A Criação Formal do Termo Supercarro",
+          "time_range": "09:33 — 09:42",
+          "narration": "\"Jornalistas britânicos cunharam ali mesmo pela primeira vez uma nova palavra no vocabulário mundial: o termo 'Supercar'.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/04_salao_genebra_1966_revelacao_miura.jpg",
+          "btn_label": "Corte 4: Revelação do Miura em Genebra sob Aplausos (9s)",
+          "cut_title": "Revelação do Miura em Genebra sob Aplausos",
+          "time_range": "09:42 — 09:51",
+          "narration": "\"Ele atingia impressionantes 280 km/h, tornando-se instantaneamente o veículo de produção em série mais veloz do planeta Terra.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/05_lamborghini_miura_p400_amarelo.jpg",
+          "btn_label": "Corte 5: Miura P400 Amarelo Giallo Miura Completo (10s)",
+          "cut_title": "Miura P400 Amarelo Giallo Miura Completo",
+          "time_range": "09:51 — 10:01",
+          "narration": "\"Clientes endinheirados faziam cheques em branco no próprio balcão do estande para furar a fila de espera do novo touro.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/06_miura_traseira_aberta_motor_v12.jpg",
+          "btn_label": "Corte 6: Traseira Aberta com Motor V12 Transversal (9s)",
+          "cut_title": "Traseira Aberta com Motor V12 Transversal",
+          "time_range": "10:01 — 10:10",
+          "narration": "\"A abertura em concha de toda a parte traseira exibia o V12 como uma obra de arte na galeria mais exclusiva do mundo.\""
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "scene_index": 3,
+      "audio": "cena_03_sinatra_panico_ferrari.mp3",
+      "title": "Sinatra, o Rock and Roll e o Pânico em Maranello",
+      "timecode": "10:10 — 11:10 (60s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato4/imagens/c3_a_frank_sinatra_miura.jpg",
+          "btn_label": "Corte 1: Frank Sinatra com seu Miura em Hollywood (10s)",
+          "cut_title": "Frank Sinatra com seu Miura em Hollywood",
+          "time_range": "10:10 — 10:20",
+          "narration": "\"Em semanas, as elegantes Ferraris de motor dianteiro começaram a parecer pesadas, obsoletas e aristocráticas demais.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato4/imagens/c3_b_split_sinatra_enzo.jpg",
+          "btn_label": "Corte 2: Split Sinatra Miura vs Enzo Ferrari (10s)",
+          "cut_title": "Split Sinatra Miura vs Enzo Ferrari",
+          "time_range": "10:20 — 10:30",
+          "narration": "\"Frank Sinatra, Miles Davis, Rod Stewart e o Xá do Irã tornaram-se proprietários do Miura. Sinatra disparou a célebre frase:\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato4/imagens/c3_c_frank_sinatra_miura_hollywood_16x9.jpg",
+          "btn_label": "Corte 3: O Impacto Cultural da Frase de Sinatra (10s)",
+          "cut_title": "O Impacto Cultural da Frase de Sinatra",
+          "time_range": "10:30 — 10:40",
+          "narration": "\"'Você compra uma Ferrari quando quer ser alguém na vida. Você compra um Lamborghini quando você já é alguém!'\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato4/imagens/c3_c_panico_maranello_dino.jpg",
+          "btn_label": "Corte 4: Ferrari Dino 246 GT em Resposta Rápida (10s)",
+          "cut_title": "Ferrari Dino 246 GT em Resposta Rápida",
+          "time_range": "10:40 — 10:50",
+          "narration": "\"Em Maranello, o pânico instalou-se. Enzo Ferrari foi obrigado a engolir o orgulho e autorizar às pressas o projeto de carros com motor central.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/09_resposta_maranello_ferrari_dino_246gt.jpg",
+          "btn_label": "Corte 5: Dino 246 GT Acelerando nas Pistas (10s)",
+          "cut_title": "Dino 246 GT Acelerando nas Pistas",
+          "time_range": "10:50 — 11:00",
+          "narration": "\"Lançou a linha Dino com motor V6 traseiro para tentar conter a sangria de clientes jovens em direção a Sant'Agata.\""
+        },
+        {
+          "cut_index": 6,
+          "img_path": "producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/10_resposta_maranello_berlinetta_boxer.jpg",
+          "btn_label": "Corte 6: Ferrari 365 GT4 Berlinetta Boxer (10s)",
+          "cut_title": "Ferrari 365 GT4 Berlinetta Boxer",
+          "time_range": "11:00 — 11:10",
+          "narration": "\"E anos mais tarde, capitulou definitivamente com a 365 GT4 Berlinetta Boxer de doze cilindros centrais. O fabricante de tratores havia vencido.\""
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "act": 5,
+      "scene_index": 1,
+      "audio": "cena_01_crise_petroleo_1973.mp3",
+      "title": "A Tormenta de 1973 & O Adeus sem Dívidas",
+      "timecode": "11:10 — 12:00 (50s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato5/imagens/c1_a_crise_petroleo_1973.jpg",
+          "btn_label": "Corte 1: Postos Desertos na Crise do Petróleo 1973 (10s)",
+          "cut_title": "Postos Desertos na Crise do Petróleo 1973",
+          "time_range": "11:10 — 11:20",
+          "narration": "\"Mas o mundo dos negócios não perdoa reviravoltas geopolíticas. Em outubro de 1973, a Guerra do Yom Kippur deflagrou a primeira grande crise mundial do petróleo.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato5/imagens/c1_b_greve_operaria_anos70.jpg",
+          "btn_label": "Corte 2: Greve Operária dos Metalúrgicos na Itália (10s)",
+          "cut_title": "Greve Operária dos Metalúrgicos na Itália",
+          "time_range": "11:20 — 11:30",
+          "narration": "\"Os combustíveis foram racionados, a inflação disparou e a Itália entrou nos conturbados 'Anos de Chumbo', com greves sindicais paralisando a indústria do norte.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato5/imagens/c1_c_ferruccio_assinando_sem_dividas.jpg",
+          "btn_label": "Corte 3: Ferruccio Assinando a Venda com Honra e Sem Dívidas (10s)",
+          "cut_title": "Ferruccio Assinando a Venda com Honra e Sem Dívidas",
+          "time_range": "11:30 — 11:40",
+          "narration": "\"Em vez de acumular dívidas impagáveis ou demitir em massa, Ferruccio tomou uma decisão de pura dignidade: vendeu suas ações restantes a investidores suíços, pagando cada operário e credor até o último centavo.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato5/imagens/c1_d_countach_lp500_portas_tesoura_1971.jpg",
+          "btn_label": "Corte 4: Protótipo Futurista Countach LP400 (10s)",
+          "cut_title": "Protótipo Futurista Countach LP400",
+          "time_range": "11:40 — 11:50",
+          "narration": "\"Mas antes de se afastar, deixou pronto seu último presente para a humanidade: o espetacular protótipo Lamborghini Countach com portas tesoura.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/02_lamborghini_countach_lp400_periscopio.jpg",
+          "btn_label": "Corte 5: Countach LP400 Periscópio Sant'Agata (10s)",
+          "cut_title": "Countach LP400 Periscópio Sant'Agata",
+          "time_range": "11:50 — 12:00",
+          "narration": "\"Uma nave espacial sobre rodas que dominaria os sonhos e pôsteres de quartos da juventude pelas duas décadas seguintes.\""
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "scene_index": 2,
+      "audio": "cena_02_vinhas_la_fiorita.mp3",
+      "title": "As Vinhas de La Fiorita & O Sangue di Miura",
+      "timecode": "12:00 — 12:45 (45s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato5/imagens/c2_a_tenuta_la_fiorita.jpg",
+          "btn_label": "Corte 1: Paisagem Rural de Tenuta La Fiorita na Úmbria (9s)",
+          "cut_title": "Paisagem Rural de Tenuta La Fiorita na Úmbria",
+          "time_range": "12:00 — 12:09",
+          "narration": "\"Ferruccio retirou-se para uma propriedade paradisíaca de 32 hectares chamada La Fiorita, às margens do sereno Lago Trasimeno.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato5/imagens/c2_b_sangue_di_miura_retiro.jpg",
+          "btn_label": "Corte 2: Ferruccio Idoso com Vinho Sangue di Miura (9s)",
+          "cut_title": "Ferruccio Idoso com Vinho Sangue di Miura",
+          "time_range": "12:09 — 12:18",
+          "narration": "\"Voltou às suas raízes ancestrais de agricultor. Passou os últimos vinte anos de sua vida cultivando uvas e produzindo vinhos de altíssima qualidade.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato5/imagens/c2_c_adega_vinho_sangue_di_miura.jpg",
+          "btn_label": "Corte 3: Vinhedos Nobres da Úmbria ao Pôr do Sol (9s)",
+          "cut_title": "Vinhedos Nobres da Úmbria ao Pôr do Sol",
+          "time_range": "12:18 — 12:27",
+          "narration": "\"Ele mesmo batizou seu melhor rótulo tinto com o nome definitivo: 'Sangue di Miura', engarrafando seu legado com o brasão do touro indomável.\""
+        },
+        {
+          "cut_index": 4,
+          "img_path": "producao/ep02/ato5/imagens/c2_d_ferruccio_brindando_amigos_la_fiorita.jpg",
+          "btn_label": "Corte 4: A Tradição Vinícola da Família Lamborghini (9s)",
+          "cut_title": "A Tradição Vinícola da Família Lamborghini",
+          "time_range": "12:27 — 12:36",
+          "narration": "\"Diferente de Enzo, que viveu isolado e atormentado pela política das pistas até o fim, Ferruccio desfrutou cada dia com amigos, boa comida e espírito em paz.\""
+        },
+        {
+          "cut_index": 5,
+          "img_path": "producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/04_lago_trasimeno_paisagem_retiro.jpg",
+          "btn_label": "Corte 5: Lago Trasimeno e o Pôr do Sol do Retiro (9s)",
+          "cut_title": "Lago Trasimeno e o Pôr do Sol do Retiro",
+          "time_range": "12:36 — 12:45",
+          "narration": "\"Ele cumpriu exatamente a promessa feita em 1962: provou que um fabricante de tratores sabia criar o carro mais perfeito do mundo.\""
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "scene_index": 3,
+      "audio": "cena_03_caso_nas_telas_filme.mp3",
+      "title": "O Caso nas Telas & A Ironia dos Bilhões",
+      "timecode": "12:45 — 13:15 (30s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato5/imagens/c3_a_poster_filme_lamborghini_2022.jpg",
+          "btn_label": "Corte 1: Cartaz e Duelo no Filme de Cinema 2022 (10s)",
+          "cut_title": "Cartaz e Duelo no Filme de Cinema 2022",
+          "time_range": "12:45 — 12:55",
+          "narration": "\"Esse choque monumental foi imortalizado no filme de 2022 'Lamborghini: O Homem por Trás da Lenda', com Frank Grillo e Gabriel Byrne.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/ato5/imagens/cena_03_caso_nas_telas_filme.jpg",
+          "btn_label": "Corte 2: Dramatização Cinematográfica do Confronto (10s)",
+          "cut_title": "Dramatização Cinematográfica do Confronto",
+          "time_range": "12:55 — 13:05",
+          "narration": "\"A produção capturou com fidelidade cirúrgica a tensão do insulto de 1962 e a corrida desenfreada de Sant'Agata para bater a Ferrari em Genebra.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato5/imagens/c3_b_audi_vw_imperios.jpg",
+          "btn_label": "Corte 3: Império Audi / Volkswagen & Sant'Agata Hoje (10s)",
+          "cut_title": "Império Audi / Volkswagen & Sant'Agata Hoje",
+          "time_range": "13:05 — 13:15",
+          "narration": "\"A ironia final do capitalismo é poética: Enzo teve que vender a Ferrari à Fiat para não falir; a Lamborghini, resgatada pelo Grupo Volkswagen e Audi, transformou-se em uma lenda bilionária que quebra recordes globais ano após ano.\""
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "scene_index": 4,
+      "audio": "cena_04_licao_moral_encerramento.mp3",
+      "title": "A Lição Moral & Encerramento",
+      "timecode": "13:15 — 13:40 (25s)",
+      "cuts": [
+        {
+          "cut_index": 1,
+          "img_path": "producao/ep02/ato5/imagens/c4_a_licao_soberba_derrota.jpg",
+          "btn_label": "Corte 1: Split Moral: A Soberba que Gerou o Pesadelo (8s)",
+          "cut_title": "Split Moral: A Soberba que Gerou o Pesadelo",
+          "time_range": "13:15 — 13:23",
+          "narration": "\"A história de Enzo Ferrari e Ferruccio Lamborghini ensina uma regra inviolável nos negócios: a arrogância corporativa é a semente mais fértil para a criação do seu pior rival.\""
+        },
+        {
+          "cut_index": 2,
+          "img_path": "producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/06_museo_ferruccio_lamborghini_bologna.jpg",
+          "btn_label": "Corte 2: O Museu Ferruccio Lamborghini em Bolonha (8s)",
+          "cut_title": "O Museu Ferruccio Lamborghini em Bolonha",
+          "time_range": "13:23 — 13:31",
+          "narration": "\"Se Enzo tivesse simplesmente escutado o cliente e corrigido a embreagem de dez liras, a Lamborghini como marca de supercarros jamais teria existido.\""
+        },
+        {
+          "cut_index": 3,
+          "img_path": "producao/ep02/ato5/imagens/c4_b_codice_corporativo_cta.jpg",
+          "btn_label": "Corte 3: Selo de Encerramento Códice Corporativo (9s)",
+          "cut_title": "Selo de Encerramento Códice Corporativo",
+          "time_range": "13:31 — 13:40",
+          "narration": "\"Nunca humilhe um concorrente que conhece as suas fraquezas melhor do que você mesmo. Dossiê número 02 encerrado pelo Códice Corporativo.\""
+        }
+      ]
+    }
+  ]
+}

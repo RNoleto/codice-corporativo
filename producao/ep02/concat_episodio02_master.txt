@@ -1,0 +1,5 @@
+file 'D:\Documents\Codice-Corporativo\producao\ep02\ato1\video\video_ato1_ferrari_vs_lamborghini.mp4'
+file 'D:\Documents\Codice-Corporativo\producao\ep02\ato2\video\video_ato2_ferrari_vs_lamborghini.mp4'
+file 'D:\Documents\Codice-Corporativo\producao\ep02\ato3\video\video_ato3_ferrari_vs_lamborghini.mp4'
+file 'D:\Documents\Codice-Corporativo\producao\ep02\ato4\video\video_ato4_ferrari_vs_lamborghini.mp4'
+file 'D:\Documents\Codice-Corporativo\producao\ep02\ato5\video\video_ato5_ferrari_vs_lamborghini.mp4'

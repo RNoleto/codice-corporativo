@@ -1,0 +1,2973 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Guerra do Cavalo e do Touro: Ferrari vs. Lamborghini · Roteiro Visual Completo | Códice Corporativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07090E;
+      --card-bg: rgba(14, 19, 27, 0.94);
+      --card-border: rgba(220, 38, 38, 0.28);
+      --carmine-primary: #DC2626;
+      --carmine-light: #F87171;
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dim: rgba(212, 175, 55, 0.12);
+      --amber-accent: #E5A93C;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --badge-bg: rgba(25, 33, 42, 0.95);
+      --success-green: #10B981;
+      --info-blue: #38BDF8;
+      --font-display: 'Cinzel', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.5;
+      padding: 20px;
+      box-sizing: border-box;
+      background-image: 
+        radial-gradient(circle at 12% 12%, rgba(220, 38, 38, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 88% 88%, rgba(212, 175, 55, 0.05) 0%, transparent 45%);
+      background-attachment: fixed;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 22px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--badge-bg);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    h1 span.gold {
+      color: var(--gold-primary);
+    }
+
+    h1 span.carmine {
+      color: var(--carmine-primary);
+    }
+
+    .header-sub {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin-top: 6px;
+      max-width: 800px;
+    }
+
+    .header-metrics {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .metric-pill {
+      background: var(--card-bg);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      padding: 8px 16px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    .metric-pill span:first-child {
+      color: var(--text-muted);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+    }
+
+    .metric-pill span:last-child {
+      color: var(--gold-primary);
+      font-weight: 700;
+      font-size: 13.5px;
+      font-family: var(--font-mono);
+    }
+
+    .metric-pill.green span:last-child {
+      color: var(--success-green);
+    }
+
+    /* TABS BAR */
+    .tabs-wrapper {
+      position: sticky;
+      top: 12px;
+      z-index: 100;
+      background: rgba(7, 9, 14, 0.96);
+      backdrop-filter: blur(14px);
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--card-border);
+      margin-bottom: 28px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.85);
+    }
+
+    .tabs-nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 190px;
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+      padding: 12px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .tab-btn:hover {
+      background: rgba(220, 38, 38, 0.08);
+      border-color: rgba(220, 38, 38, 0.4);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(220, 38, 38, 0.22) 0%, rgba(14, 19, 27, 0.98) 100%);
+      border-color: var(--carmine-primary);
+      color: var(--text-primary);
+      box-shadow: 0 4px 18px rgba(220, 38, 38, 0.2);
+    }
+
+    .tab-title-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .tab-btn.active .tab-title-line {
+      color: var(--gold-light);
+    }
+
+    .tab-meta-line {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+
+    .tab-btn.active .tab-meta-line {
+      color: var(--carmine-light);
+    }
+
+    .badge-status {
+      font-size: 9px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 3px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .badge-status.ready {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid var(--success-green);
+      color: var(--success-green);
+    }
+
+    /* TAB CONTENT PANELS */
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ACT BANNER */
+    .act-banner {
+      background: linear-gradient(90deg, rgba(220, 38, 38, 0.14) 0%, rgba(14, 19, 27, 0.9) 100%);
+      border: 1px solid var(--carmine-primary);
+      border-left: 6px solid var(--carmine-primary);
+      padding: 18px 24px;
+      border-radius: 8px;
+      margin-bottom: 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .act-banner-info h2 {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .act-banner-info p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .act-banner-badge {
+      background: var(--badge-bg);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+
+    /* ACT COVER SHOWCASE */
+    .act-cover-showcase {
+      background: linear-gradient(180deg, rgba(14, 19, 26, 0.98) 0%, rgba(8, 11, 16, 0.99) 100%);
+      border: 1px solid var(--card-border);
+      border-left: 5px solid var(--gold-primary);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-bottom: 30px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+    }
+
+    .act-cover-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      padding-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .act-cover-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .act-cover-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .act-cover-preview-box {
+      background: #000;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.85);
+      position: relative;
+    }
+
+    .act-cover-preview-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .act-cover-preview-box:hover img {
+      transform: scale(1.02);
+    }
+
+    .act-cover-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cover-spec-card {
+      background: rgba(20, 26, 36, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 12px 16px;
+    }
+
+    .cover-spec-card.highlight {
+      border-left: 3px solid var(--carmine-primary);
+      background: rgba(220, 38, 38, 0.08);
+    }
+
+    .cover-spec-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 11.5px;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+    }
+
+    .cover-spec-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* SCENES GRID */
+    .scenes-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .scene-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(380px, 500px) minmax(0, 1fr);
+      align-items: start;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
+      transition: border-color 0.25s, transform 0.2s, box-shadow 0.25s;
+      margin-bottom: 26px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .scene-card:hover {
+      border-color: var(--carmine-primary);
+      box-shadow: 0 12px 38px rgba(220, 38, 38, 0.22);
+    }
+
+    .scene-card.highlight-split {
+      border: 1.5px solid var(--carmine-primary);
+      box-shadow: 0 10px 35px rgba(220, 38, 38, 0.25);
+    }
+
+    /* 16:9 CINEMA MONITOR FRAME (PROPORÇÃO EXATA DO VÍDEO 1920x1080) */
+    .scene-thumb-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+      display: block;
+      border-right: 1px solid var(--card-border);
+      box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.8);
+    }
+
+    .scene-thumb {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .scene-card:hover .scene-thumb {
+      transform: scale(1.02);
+    }
+
+    /* OVERLAY CINEMATOGRÁFICO DO MONITOR DE VÍDEO */
+    .monitor-overlay-hud {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 30px 14px 10px 14px;
+      background: linear-gradient(to top, rgba(5, 7, 10, 0.95) 0%, rgba(5, 7, 10, 0.7) 60%, transparent 100%);
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .monitor-overlay-top {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .monitor-tag-rec {
+      background: rgba(220, 38, 38, 0.85);
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 3px;
+      letter-spacing: 1px;
+      font-family: var(--font-mono);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 2px 8px rgba(220, 38, 38, 0.5);
+    }
+
+    .monitor-tag-rec::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: #fff;
+      border-radius: 50%;
+      animation: blinkRec 1.5s infinite;
+    }
+
+    @keyframes blinkRec {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .monitor-tag-tc {
+      background: rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--amber-accent);
+      font-size: 10.5px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-weight: 700;
+    }
+
+    .monitor-hud-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .monitor-hud-sub {
+      font-size: 10.5px;
+      color: var(--gold-light);
+      opacity: 0.9;
+    }
+
+    .monitor-hud-tag-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+
+    .monitor-badge {
+      background: var(--carmine-primary);
+      color: #fff;
+      font-size: 8.5px;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .monitor-year {
+      color: var(--amber-accent);
+      font-size: 9.5px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+
+    .thumb-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+    }
+
+    .thumb-status-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .thumb-status-tag.rendered {
+      background: var(--success-green);
+      color: #000;
+    }
+
+    .thumb-status-tag.split {
+      background: var(--carmine-primary);
+    }
+
+    
+    /* SUBCUT INTERACTIVE BUTTONS */
+    .subcut-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-secondary);
+      font-size: 11px;
+      font-family: var(--font-mono);
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: normal;
+      text-align: left;
+    }
+
+    .subcut-btn:hover {
+      background: rgba(220, 38, 38, 0.15);
+      border-color: var(--carmine-primary);
+      color: var(--text-primary);
+    }
+
+    .subcut-btn.active {
+      background: var(--carmine-primary);
+      border-color: var(--carmine-light);
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 2px 10px rgba(220, 38, 38, 0.4);
+    }
+
+    /* SCENE DETAILS */
+    .scene-details {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+      width: 100%;
+      box-sizing: border-box;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    .scene-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .scene-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-family: var(--font-display);
+    }
+
+    .scene-title {
+      font-family: var(--font-display);
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .scene-timecode {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 4px 10px;
+      border-radius: 4px;
+      color: var(--amber-accent);
+      font-weight: 600;
+    }
+
+    
+    /* NARRATION SEGMENTS & CUT BADGES */
+    .narration-segments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .narration-cut-segment {
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.02);
+      border-left: 2.5px solid rgba(220, 38, 38, 0.45);
+      border-radius: 0 4px 4px 0;
+      transition: all 0.2s ease;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .narration-cut-segment:hover {
+      background: rgba(220, 38, 38, 0.08);
+      border-left-color: var(--carmine-primary);
+    }
+
+    .cut-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(220, 38, 38, 0.22);
+      border: 1px solid rgba(220, 38, 38, 0.45);
+      color: #FECACA;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      letter-spacing: 0.3px;
+      font-style: normal;
+      flex-wrap: wrap;
+    }
+
+    .cut-badge .badge-cut-num {
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .cut-badge .badge-time {
+      color: var(--amber-accent);
+      background: rgba(0, 0, 0, 0.55);
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-size: 10px;
+    }
+
+    .cut-badge .badge-cut-title {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .narration-text {
+      display: block;
+      color: #E2E8F0;
+      font-size: 13.5px;
+      line-height: 1.6;
+      font-style: italic;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+
+    /* NARRATION BLOCK */
+    .narration-box {
+      background: rgba(0, 0, 0, 0.4);
+      border-left: 3px solid var(--carmine-primary);
+      padding: 14px 18px;
+      border-radius: 0 4px 4px 0;
+      font-size: 13.5px;
+      color: #E2E8F0;
+      font-style: italic;
+      line-height: 1.6;
+      width: 100%;
+      box-sizing: border-box;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    .sfx-tag {
+      font-size: 11.5px;
+      color: var(--amber-accent);
+      font-style: normal;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+      font-family: var(--font-mono);
+    }
+
+    /* SUB-CUTS GALLERY (PACING ~8 A ~10S · DINAMISMO & RETENÇÃO) */
+    .subcuts-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 10px 12px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .subcuts-label {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      white-space: nowrap;
+    }
+
+    .subcut-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-family: var(--font-mono);
+    }
+
+    .subcut-item span {
+      color: var(--carmine-light);
+      font-weight: 700;
+    }
+
+    /* HUD PREVIEW CARD */
+    .hud-preview {
+      background: rgba(14, 19, 26, 0.95);
+      border: 1px solid rgba(220, 38, 38, 0.35);
+      border-left: 4px solid var(--carmine-primary);
+      padding: 12px 16px;
+      border-radius: 4px;
+    }
+
+    .hud-preview-label {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .hud-header-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .hud-tag {
+      background: var(--badge-bg);
+      border: 1px solid var(--carmine-primary);
+      color: var(--carmine-light);
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 2px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .hud-year {
+      color: var(--amber-accent);
+      font-size: 11px;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+
+    .hud-main {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .hud-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .motion-note {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+    }
+
+    .motion-icon {
+      color: var(--gold-primary);
+    }
+
+    /* PACKAGING TAB */
+    .packaging-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .packaging-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+
+    .packaging-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--gold-primary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      padding-bottom: 10px;
+    }
+
+    .thumb-preview-box {
+      border: 1px solid var(--gold-primary);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    }
+
+    .thumb-preview-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .copy-block {
+      background: #05070A;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 14px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #CBD5E1;
+      white-space: pre-wrap;
+      line-height: 1.5;
+      max-height: 480px;
+      overflow-y: auto;
+    }
+
+    .title-variant-pill {
+      background: rgba(220, 38, 38, 0.1);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      font-size: 13.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .title-variant-pill.best {
+      border-color: var(--success-green);
+      background: rgba(16, 185, 129, 0.12);
+      font-weight: 700;
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 45px;
+      padding-top: 22px;
+      border-top: 1px solid var(--card-border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-family: var(--font-mono);
+    }
+
+    /* RESPONSIVE & WIDESCREEN CINEMA MONITOR */
+    @media (max-width: 1150px) {
+      .scene-card {
+        grid-template-columns: 1fr;
+      }
+      .scene-thumb-container {
+        border-right: none;
+        border-bottom: 1px solid var(--card-border);
+        width: 100%;
+      }
+      .scene-details {
+        padding: 18px 20px;
+      }
+      .act-cover-grid, .packaging-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div>
+      <div class="header-badge">🏛️ CÓDICE CORPORATIVO · DOCUMENTÁRIO INVESTIGATIVO</div>
+      <h1>A GUERRA DO CAVALO E DO TOURO: <span class="carmine">FERRARI</span> VS. <span class="gold">LAMBORGHINI</span></h1>
+      <p class="header-sub">Roteiro Visual Completo de Produção · A história de como um defeito crônico de embreagem e a arrogância de Enzo Ferrari forjaram o primeiro supercarro da história.</p>
+    </div>
+    <div class="header-metrics">
+      <div class="metric-pill">
+        <span>Duração Total</span>
+        <span>12m37s</span>
+      </div>
+      <div class="metric-pill">
+        <span>Estrutura</span>
+        <span>5 Atos</span>
+      </div>
+      <div class="metric-pill">
+        <span>Cenas Totais</span>
+        <span>16 Cenas</span>
+      </div>
+      <div class="metric-pill">
+        <span>Pacing de Retenção</span>
+        <span>~8 a ~10s</span>
+      </div>
+      <div class="metric-pill gold">
+        <span>Acervo Visual</span>
+        <span>86 Cortes Únicos (0 Repetições)</span>
+      </div>
+      <div class="metric-pill green">
+        <span>Status da Esteira</span>
+        <span>✓ 100% Renderizado</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY TABS -->
+  <div class="tabs-wrapper">
+    <nav class="tabs-nav">
+      <button class="tab-btn active" onclick="switchTab(0)">
+        <div class="tab-title-line">
+          <span>Ato 1 · O Insulto</span>
+          <span class="badge-status ready">✓ 1080p</span>
+        </div>
+        <div class="tab-meta-line">00:00 — 02:30 · 3 Cenas</div>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab(1)">
+        <div class="tab-title-line">
+          <span>Ato 2 · O Mago dos Tratores</span>
+          <span class="badge-status ready">✓ 1080p</span>
+        </div>
+        <div class="tab-meta-line">02:30 — 05:15 · 3 Cenas</div>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab(2)">
+        <div class="tab-title-line">
+          <span>Ato 3 · A Vingança</span>
+          <span class="badge-status ready">✓ 1080p</span>
+        </div>
+        <div class="tab-meta-line">05:15 — 08:20 · 3 Cenas</div>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab(3)">
+        <div class="tab-title-line">
+          <span>Ato 4 · O Milagre do Miura</span>
+          <span class="badge-status ready">✓ 1080p</span>
+        </div>
+        <div class="tab-meta-line">08:20 — 11:10 · 3 Cenas</div>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab(4)">
+        <div class="tab-title-line">
+          <span>Ato 5 · A Lição Moral</span>
+          <span class="badge-status ready">✓ 1080p</span>
+        </div>
+        <div class="tab-meta-line">11:10 — 13:40 · 4 Cenas</div>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab(5)">
+        <div class="tab-title-line">
+          <span>📦 Embalagem & CTR</span>
+          <span class="badge-status ready">YouTube</span>
+        </div>
+        <div class="tab-meta-line">Thumb, Títulos & Metadados</div>
+      </button>
+    </nav>
+  </div>
+
+  <!-- TAB 0: ATO 1 -->
+  <div class="tab-content active" id="tab-0">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>ATO 1 · O GANCHO FATAL & O INSULTO DE MARANELLO (1962)</h2>
+        <p>A embreagem de 10 liras na Ferrari de luxo, a ida a Maranello e a ofensa imperdoável de Enzo Ferrari que acendeu a maior guerra de marcas automotivas.</p>
+      </div>
+      <div class="act-banner-badge">TIMECODE: 00:00 — 02:30</div>
+    </div>
+
+    <!-- COVER SHOWCASE -->
+    <div class="act-cover-showcase">
+      <div class="act-cover-header">
+        <h3 class="act-cover-title">🎨 CAPA CAPITULAR OFICIAL · ATO 1</h3>
+        <span class="badge-status ready">Transição Capitular Oficial</span>
+      </div>
+      <div class="act-cover-grid">
+        <div class="act-cover-preview-box">
+          <img src="producao/ep02/ato1/imagens/capa_ato1.jpg" alt="Capa Capitular Oficial Ato 1">
+        </div>
+        <div class="act-cover-specs">
+          <div class="cover-spec-card highlight">
+            <h4>📐 Especificações do Montador (Hermes)</h4>
+            <p><strong>Entrada:</strong> 00:00:00 · <strong>Duração:</strong> 04.5 segundos · <strong>Transição:</strong> Fade-in com flash cinematográfico e som de impacto grave.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🏷️ Elementos Gráficos Obrigatórios</h4>
+            <p>Cantoneiras táticas douradas (80px), cabeçalho <em>DOSSIÊ DE INVESTIGAÇÃO CORPORATIVA</em>, badge de transição, título serifado 'O INSULTO DE MARANELLO' e ano histórico '1962'.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🎵 Sound Design</h4>
+            <p>Swoosh de baixa frequência seguido de eco industrial seco e entrada da locução dramática.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENES -->
+    <div class="scenes-grid">
+      <!-- Cena 01 · Gancho de Retenção -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s1_1_img" src="producao/ep02/ato1/imagens/c1_a_ferrari_estrada.jpg" alt="A Fita Métrica do Orgulho">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">00:00</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">ESTRADA DE MARANELLO</span>
+              <span class="monitor-year">1962</span>
+            </div>
+            <div class="monitor-hud-title">FERRARI 250 GT & MOTOR COLOMBO V12</div>
+            <div class="monitor-hud-sub">A falha mecânica crônica que desencadeou o maior duelo da história automotiva</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 01 · Gancho de Retenção</span>
+              <h3 class="scene-title">A Fita Métrica do Orgulho</h3>
+            </div>
+            <span class="scene-timecode">00:00 — 00:50 (50s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Cordas graves em crescendo, chuva suave e o ronco rouco de um motor V12 ao longe.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">00:00 — 00:10</span>
+                  <span class="badge-cut-title">Ferrari 250 GT na Estrada</span>
+                </span>
+                <span class="narration-text">"Há momentos na história do capitalismo em que uma única frase dita com arrogância é capaz de incendiar um império e criar, do mais absoluto nada, o seu maior pesadelo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">00:10 — 00:20</span>
+                  <span class="badge-cut-title">Motor Colombo V12 Detalhe</span>
+                </span>
+                <span class="narration-text">"No início dos anos 60, o motor Colombo V12 era o coração lendário e intocável das máquinas mais velozes da Itália."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">00:20 — 00:30</span>
+                  <span class="badge-cut-title">Camponeses com Arado vs Ferrari</span>
+                </span>
+                <span class="narration-text">"As estradas de terra batida da Emilia-Romagna eram o palco de um contraste bizarro: de um lado camponeses puxando arados, do outro aristocratas acelerando barulhentas Ferraris."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">00:30 — 00:40</span>
+                  <span class="badge-cut-title">Ferruccio ao Volante Irritado</span>
+                </span>
+                <span class="narration-text">"Mas havia um homem próspero na região que não se curvava à lenda intocável de Maranello."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">00:40 — 00:50</span>
+                  <span class="badge-cut-title">Estrada & Placa para Maranello</span>
+                </span>
+                <span class="narration-text">"O seu nome era Ferruccio Lamborghini. E ele estava furioso com a fragilidade daquelas máquinas."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 5 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s1_1_img', 'producao/ep02/ato1/imagens/c1_a_ferrari_estrada.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Ferrari 250 GT na Estrada (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_1_img', 'producao/ep02/ato1/imagens/c1_b_motor_v12.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Motor Colombo V12 Detalhe (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_1_img', 'producao/ep02/ato1/imagens/c1_c_contraste_camponeses_ferrari.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Camponeses com Arado vs Ferrari (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_1_img', 'producao/ep02/ato1/imagens/c1_c_ferruccio_furioso.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Ferruccio ao Volante Irritado (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_1_img', 'producao/ep02/ato1/imagens/c1_e_placa_estrada_maranello.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Estrada & Placa para Maranello (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Ken Burns sutil (Zoom-in 1.0 -> 1.08) com preservação de enquadramento cinematográfico.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 02 · A Evidência Mecânica -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s1_2_img" src="producao/ep02/ato1/imagens/c2_a_oficina_tratores.jpg" alt="A Embreagem de 10 Liras">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">SPLIT-SCREEN TÉCNICO 16:9</span>
+            <span class="monitor-tag-tc">00:50</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">ANÁLISE DE ENGENHARIA</span>
+              <span class="monitor-year">1962</span>
+            </div>
+            <div class="monitor-hud-title">DISCO DE FRICÇÃO COMERCIAL BORG & BECK</div>
+            <div class="monitor-hud-sub">Peça idêntica vendida por 10 liras em tratores rurais e cobrada por 1.000 liras pela Ferrari</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 02 · A Evidência Mecânica</span>
+              <h3 class="scene-title">A Embreagem de 10 Liras</h3>
+            </div>
+            <span class="scene-timecode">00:50 — 01:40 (50s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Ruído de ferramentas na bancada, desmontagem mecânica e tilintar de peças de aço.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">00:50 — 01:00</span>
+                  <span class="badge-cut-title">Oficina de Tratores Cento</span>
+                </span>
+                <span class="narration-text">"Ferruccio era o fabricante de tratores mais próspero da Itália pós-guerra. Ele entendia de engrenagens e resistência de materiais como poucos homens vivos."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">01:00 — 01:10</span>
+                  <span class="badge-cut-title">Ferrari 250 GT: Motor Colombo V12 & Câmbio Frágil</span>
+                </span>
+                <span class="narration-text">"Apaixonado por velocidade, comprou quatro Ferraris. Mas a embreagem quebrava repetidamente em viagens normais."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">01:10 — 01:20</span>
+                  <span class="badge-cut-title">Mecânicos Desmontando o Câmbio</span>
+                </span>
+                <span class="narration-text">"Cansado de consertos que demoravam semanas em Maranello, mandou seus próprios mecânicos de tratores abrirem a transmissão do esportivo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">01:20 — 01:30</span>
+                  <span class="badge-cut-title">Disco Borg & Beck: 10 vs 1.000 Liras</span>
+                </span>
+                <span class="narration-text">"O choque foi imediato: a embreagem pela qual a Ferrari cobrava mil liras era exatamente o mesmo componente comercial dos seus tratores de dez liras."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">01:30 — 01:40</span>
+                  <span class="badge-cut-title">Split-Screen Técnico: Trator vs Ferrari 10 vs 1.000 Liras</span>
+                </span>
+                <span class="narration-text">"Segurando a peça defeituosa, Ferruccio decidiu que Enzo Ferrari precisava ouvir pessoalmente uma lição prática de engenharia."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 5 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s1_2_img', 'producao/ep02/ato1/imagens/c2_a_oficina_tratores.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Oficina de Tratores Cento (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_2_img', 'producao/ep02/acervo_bruto/ferrari_250gt_engine.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Ferrari 250 GT: Motor Colombo V12 & Câmbio Frágil (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_2_img', 'producao/ep02/ato1/imagens/c2_c_mecanicos_desmontando_transmissao.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Mecânicos Desmontando o Câmbio (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_2_img', 'producao/ep02/ato1/imagens/c2_d_disco_borg_beck_10_liras.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Disco Borg & Beck: 10 vs 1.000 Liras (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_2_img', 'producao/ep02/ato1/imagens/c2_b_split_embreagem.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Split-Screen Técnico: Trator vs Ferrari 10 vs 1.000 Liras (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Split-Screen Oficial dividindo a oficina e a embreagem com linha divisória carmim e enquadramento limpo.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 03 · O Clímax do Incidente -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s1_3_img" src="producao/ep02/acervo_completo_roteiro/01_ato1_insulto_maranello/07_escritorio_enzo_ferrari_confronto.jpg" alt="O Portão de Maranello & O Desdém de Enzo">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">DUELO HISTÓRICO 50/50</span>
+            <span class="monitor-tag-tc">01:40</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">O CONFRONTO DE MARANELLO</span>
+              <span class="monitor-year">1962</span>
+            </div>
+            <div class="monitor-hud-title">ENZO FERRARI VS. FERRUCCIO LAMBORGHINI</div>
+            <div class="monitor-hud-sub">"Você é apenas um fabricante de tratores que não sabe guiar uma Ferrari."</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 03 · O Clímax do Incidente</span>
+              <h3 class="scene-title">O Portão de Maranello & O Desdém de Enzo</h3>
+            </div>
+            <span class="scene-timecode">01:40 — 02:30 (50s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Silêncio tenso, tique-taque de relógio antigo, eco solene da ofensa de Enzo.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">01:40 — 01:50</span>
+                  <span class="badge-cut-title">Escritório de Enzo em Maranello</span>
+                </span>
+                <span class="narration-text">"Naquela manhã de 1962, os dois maiores titãs industriais da Itália sentaram-se frente a frente no austero escritório de Maranello."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">01:50 — 02:00</span>
+                  <span class="badge-cut-title">Enzo Ferrari: O Desdém com Óculos Escuros</span>
+                </span>
+                <span class="narration-text">"Enzo Ferrari, o monarca absoluto das pistas de corrida, olhou para Ferruccio com o desdém de quem jamais tolerava críticas de clientes."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">02:00 — 02:10</span>
+                  <span class="badge-cut-title">Ferruccio: Resposta e Choque</span>
+                </span>
+                <span class="narration-text">"Ferruccio expôs a falha da embreagem. Enzo disparou as palavras fatais: 'A embreagem está perfeita. O problema é você, que é apenas um fabricante de tratores que não sabe guiar uma Ferrari!'"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">02:10 — 02:20</span>
+                  <span class="badge-cut-title">Split Confronto Fatal Enzo vs Ferruccio</span>
+                </span>
+                <span class="narration-text">"'Volte para os seus campos e me deixe construir carros de corrida!' O silêncio que se seguiu quebrou qualquer possibilidade de diplomacia."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">02:20 — 02:30</span>
+                  <span class="badge-cut-title">Ferruccio Saindo pelo Portão de Maranello</span>
+                </span>
+                <span class="narration-text">"Ferruccio atravessou os portões de Maranello em silêncio mortal. Naquele exato segundo, a história automotiva mundial mudava para sempre."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 5 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s1_3_img', 'producao/ep02/acervo_completo_roteiro/01_ato1_insulto_maranello/07_escritorio_enzo_ferrari_confronto.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Escritório de Enzo em Maranello (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_3_img', 'producao/ep02/ato1/imagens/c3_b_enzo_desdem.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Enzo Ferrari: O Desdém com Óculos Escuros (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_3_img', 'producao/ep02/ato1/imagens/c3_c_ferruccio_resposta.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Ferruccio: Resposta e Choque (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_3_img', 'producao/ep02/ato1/imagens/c3_a_split_confronto_maranello.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Split Confronto Fatal Enzo vs Ferruccio (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s1_3_img', 'producao/ep02/ato1/imagens/c3_e_ferruccio_saindo_portao_maranello.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Ferruccio Saindo pelo Portão de Maranello (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Split-Screen Oficial 50/50 com enquadramento Face-First sem corte nos rostos e iluminação cinematográfica.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 1: ATO 2 -->
+  <div class="tab-content" id="tab-1">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>ATO 2 · A GÊNESE DO MAGO DOS TRATORES (1916 — 1962)</h2>
+        <p>A juventude forjada na escassez da guerra, a invenção do lendário Trator Carioca e a construção de uma fortuna industrial bilionária.</p>
+      </div>
+      <div class="act-banner-badge">TIMECODE: 02:30 — 05:15</div>
+    </div>
+
+    <!-- COVER SHOWCASE -->
+    <div class="act-cover-showcase">
+      <div class="act-cover-header">
+        <h3 class="act-cover-title">🎨 CAPA CAPITULAR OFICIAL · ATO 2</h3>
+        <span class="badge-status ready">Transição Capitular Oficial</span>
+      </div>
+      <div class="act-cover-grid">
+        <div class="act-cover-preview-box">
+          <img src="producao/ep02/ato2/imagens/capa_ato2.jpg" alt="Capa Capitular Oficial Ato 2">
+        </div>
+        <div class="act-cover-specs">
+          <div class="cover-spec-card highlight">
+            <h4>📐 Especificações do Montador (Hermes)</h4>
+            <p><strong>Entrada:</strong> 02:30:00 · <strong>Duração:</strong> 05.0 segundos · <strong>Transição:</strong> Dissolução cruzada com ritmo de marcha industrial acelerada.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🏷️ Elementos Gráficos Obrigatórios</h4>
+            <p>Cantoneiras táticas douradas, selo capitular, título serifado 'A GÊNESE DO MAGO DOS TRATORES' e período histórico '1916 — 1962'.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENES -->
+    <div class="scenes-grid">
+      <!-- Cena 01 · As Raízes & A Forja -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s2_1_img" src="producao/ep02/ato2/imagens/c1_a_ferruccio_oculos_16x9.jpg" alt="A Lama de Renazzo & A Forja da Guerra">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">02:30</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">ORIGENS & GUERRA</span>
+              <span class="monitor-year">1916 — 1943</span>
+            </div>
+            <div class="monitor-hud-title">FERRUCCIO LAMBORGHINI · REGIA AERONAUTICA</div>
+            <div class="monitor-hud-sub">A forja mecânica através da recuperação de veículos de combate na ilha de Rodes</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 01 · As Raízes & A Forja</span>
+              <h3 class="scene-title">A Lama de Renazzo & A Forja da Guerra</h3>
+            </div>
+            <span class="scene-timecode">02:30 — 03:25 (55s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Acordeão italiano nostálgico, vento suave no campo, engrenagens velhas girando.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">02:30 — 02:39</span>
+                  <span class="badge-cut-title">Retrato Histórico: Ferruccio Lamborghini de Óculos</span>
+                </span>
+                <span class="narration-text">"Para entender a fúria e a determinação inabalável de Ferruccio, é preciso voltar à terra."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">02:39 — 02:48</span>
+                  <span class="badge-cut-title">Família de Viticultores & Lavoura de Renazzo (1916)</span>
+                </span>
+                <span class="narration-text">"Nascido em 1916 em Renazzo di Cento, filho de viticultores, ele odiava a monotonia da enxada e era fascinado pelo motor a combustão."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">02:48 — 02:57</span>
+                  <span class="badge-cut-title">Base da Regia Aeronautica em Rodes (1943)</span>
+                </span>
+                <span class="narration-text">"Na Segunda Guerra Mundial, foi convocado para a ilha de Rodes como chefe de mecânica da Força Aérea Italiana."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">02:57 — 03:06</span>
+                  <span class="badge-cut-title">Hangar Militar de Rodes com Macchi C.202</span>
+                </span>
+                <span class="narration-text">"Isolado no Mediterrâneo com suprimentos racionados, mantinha caças e motores de combate operando contra todas as probabilidades."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">03:06 — 03:16</span>
+                  <span class="badge-cut-title">Pátio de Sucata Militar Aliada em Cento</span>
+                </span>
+                <span class="narration-text">"Sob escassez absoluta de peças sobressalentes, desenvolveu o dom supremo: fazer máquinas perfeitas funcionarem a partir de sucata bélica."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">03:16 — 03:25</span>
+                  <span class="badge-cut-title">Ferruccio Soldando Sucata com Maçarico (1946)</span>
+                </span>
+                <span class="narration-text">"Ao retornar para a Itália destruída em 1946, ele não era mais apenas um mecânico do campo; era um mestre da forja industrial."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_a_ferruccio_oculos_16x9.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Retrato de Ferruccio Lamborghini de Óculos (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_b_renazzo_viticultura_1916.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Família de Viticultores em Renazzo (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_b_oficina_guerra.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Base da Regia Aeronautica em Rodes (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_d_hangar_militar_rodes.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Hangar Militar de Rodes com Macchi C.202 (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_c_mestria_sucata.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Pátio de Sucata Militar Aliada em Cento (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_1_img', 'producao/ep02/ato2/imagens/c1_f_ferruccio_soldando_sucata.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Ferruccio Soldando Sucata com Maçarico (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Face-First framing em fotos de época com fundo Documentary Ambient Canvas em 16:9.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 02 · A Grande Invenção -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s2_2_img" src="producao/ep02/ato2/imagens/c2_a_ferruccio_patio_tratores.jpg" alt="O Trator Carioca & A Reconstrução da Itália">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">03:25</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">PATENTE INDUSTRIAL</span>
+              <span class="monitor-year">1948</span>
+            </div>
+            <div class="monitor-hud-title">TRATOR CARIOCA & VAPORIZADOR LAMBORGHINI</div>
+            <div class="monitor-hud-sub">A transformação de sucata bélica aliada no maior império de tratores da Itália</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 02 · A Grande Invenção</span>
+              <h3 class="scene-title">O Trator Carioca & A Reconstrução da Itália</h3>
+            </div>
+            <span class="scene-timecode">03:25 — 04:20 (55s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Batida de martelo em bigorna, arranque rústico de motor Morris a diesel, risadas operárias.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">03:25 — 03:34</span>
+                  <span class="badge-cut-title">Ferruccio na Fábrica entre Fileiras de Tratores</span>
+                </span>
+                <span class="narration-text">"Em 1945, a Itália acordou das cinzas faminta por reconstrução. Os camponeses precisavam mecanizar o campo com urgência."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">03:34 — 03:43</span>
+                  <span class="badge-cut-title">A Crise no Campo: Camponeses com Arado Rudimentar (1946)</span>
+                </span>
+                <span class="narration-text">"Porém, tratores importados americanos eram caros demais. Ferruccio comprou carcaças de tanques e caminhões Morris abandonados pelos Aliados."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">03:43 — 03:52</span>
+                  <span class="badge-cut-title">Patente Técnica do Vaporizador Lamborghini 1948</span>
+                </span>
+                <span class="narration-text">"E inventou uma revolução: um vaporizador patenteado que dava a partida com gasolina e rodava continuamente com óleo pesado barato."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">03:52 — 04:01</span>
+                  <span class="badge-cut-title">Dispositivo Mecânico do Motor Dual-Fuel Morris a Óleo</span>
+                </span>
+                <span class="narration-text">"A solução cortava os custos de combustível dos fazendeiros pela metade, criando uma corrida de compras sem precedentes."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">04:01 — 04:11</span>
+                  <span class="badge-cut-title">O Mítico Trator Carioca 1948 Original</span>
+                </span>
+                <span class="narration-text">"Nascia o mítico Trator Carioca. O sucesso comercial estrondoso transformou a oficina na gigante Lamborghini Trattori."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">04:11 — 04:20</span>
+                  <span class="badge-cut-title">Trator Lamborghini Lamborghinetta 1958 Original</span>
+                </span>
+                <span class="narration-text">"Nos anos seguintes, os tratores Lamborghini tornaram-se o motor definitivo da agricultura moderna na Europa Ocidental."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_a_ferruccio_patio_tratores.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Ferruccio na Fábrica entre Fileiras de Tratores (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_b_camponeses_arado_1946.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: A Crise no Campo: Camponeses com Arado Rudimentar (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_b_vaporizador_patente.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Patente Técnica do Vaporizador Lamborghini (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_d_motor_vaporizador_mecanico.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Dispositivo Mecânico do Motor Dual-Fuel (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_e_trator_carioca_historico.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: O Mítico Trator Carioca 1948 Original (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_2_img', 'producao/ep02/ato2/imagens/c2_f_trator_lamborghinetta_1958.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Trator Lamborghini Lamborghinetta 1958 (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Pan diagonal sobre o trator rústico com zoom dinâmico na patente técnica.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 03 · O Magnata -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s2_3_img" src="producao/ep02/ato2/imagens/c3_a_imperio_bruciatori.jpg" alt="O Magnata das Chamas: Lamborghini Bruciatori">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">04:20</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">EXPANSÃO BILIONÁRIA</span>
+              <span class="monitor-year">1955 — 1960</span>
+            </div>
+            <div class="monitor-hud-title">LAMBORGHINI BRUCIATORI & COLEÇÃO DE ESPORTIVOS</div>
+            <div class="monitor-hud-sub">O império de aquecimento que financiou o sonho dos carros de luxo</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 03 · O Magnata</span>
+              <h3 class="scene-title">O Magnata das Chamas: Lamborghini Bruciatori</h3>
+            </div>
+            <span class="scene-timecode">04:20 — 05:15 (55s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Chamas de caldeira acendendo, música de salão dos anos 50 e aceleração em garagem privada.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">04:20 — 04:29</span>
+                  <span class="badge-cut-title">Fábrica Lamborghini Bruciatori em Bolonha</span>
+                </span>
+                <span class="narration-text">"Ferruccio não parou nos tratores. Visionário, fundou a Lamborghini Bruciatori em Bolonha para fabricar sistemas de aquecimento e queima de óleo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">04:29 — 04:38</span>
+                  <span class="badge-cut-title">Catálogo Técnico: Queimador Industrial Serie L (1955)</span>
+                </span>
+                <span class="narration-text">"No rigoroso inverno europeu da década de 50, caldeiras e aquecedores a óleo tornaram-se itens obrigatórios em residências e indústrias."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">04:38 — 04:47</span>
+                  <span class="badge-cut-title">O Sucesso Industrial em Cento: Capa Capitular de Vitória</span>
+                </span>
+                <span class="narration-text">"Aos 40 anos, Ferruccio era um multimilionário que não dependia de bancos nem de investidores para erguer projetos monumentais."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">04:47 — 04:56</span>
+                  <span class="badge-cut-title">Garagem Privada: Ferrari 250 GT Coupe de Ferruccio</span>
+                </span>
+                <span class="narration-text">"Com caixa transbordando, comprou os melhores carros do planeta: Mercedes 300 SL, Maseratis e sua coleção de quatro Ferraris."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">04:56 — 05:06</span>
+                  <span class="badge-cut-title">Ferrari 250 GT California Spider na Estrada</span>
+                </span>
+                <span class="narration-text">"Ele admirava o design italiano, mas odiava a falta de acabamento interno e o serviço pós-venda arrogante praticado em Maranello."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">05:06 — 05:15</span>
+                  <span class="badge-cut-title">Enzo Ferrari em Maranello & O Confronto Inevitável</span>
+                </span>
+                <span class="narration-text">"Enzo Ferrari achava que estava lidando com um camponês ingênuo. Mal sabia que havia ofendido o único homem na Itália com dinheiro e coragem para destruí-lo."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s2_3_img', 'producao/ep02/ato2/imagens/c3_a_imperio_bruciatori.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Fábrica de Caldeiras Bruciatori (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_3_img', 'producao/ep02/ato2/imagens/c3_b_queimador_caldeira_1955.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Queimador Industrial a Óleo Serie L (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_3_img', 'producao/ep02/acervo_completo_roteiro/02_ato2_genese_tratores/09_capa_oficial_ato2.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: O Sucesso Industrial em Cento (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_3_img', 'producao/ep02/ato2/imagens/c3_d_ferrari_250gt_garagem.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Garagem Privada: Ferrari 250 GT Coupe (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_3_img', 'producao/ep02/ato2/imagens/c3_e_ferrari_250_california.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Ferrari 250 GT California Spider na Estrada (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s2_3_img', 'producao/ep02/ato2/imagens/c3_f_enzo_ferrari_maranello_16x9.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Enzo Ferrari em Maranello: Il Commendatore (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Slow pan horizontal cobrindo a coleção de 4 Ferraris reluzentes na garagem de Ferruccio.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: ATO 3 -->
+  <div class="tab-content" id="tab-2">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>ATO 3 · A VINGANÇA DE SANT'AGATA (1963 — 1964)</h2>
+        <p>A fábrica erguida a 30 km de Maranello, a contratação dos cérebros desertores da Ferrari (Bizzarrini e Dallara) e o nascimento do Touro Indomável.</p>
+      </div>
+      <div class="act-banner-badge">TIMECODE: 05:15 — 08:20</div>
+    </div>
+
+    <!-- COVER SHOWCASE -->
+    <div class="act-cover-showcase">
+      <div class="act-cover-header">
+        <h3 class="act-cover-title">🎨 CAPA CAPITULAR OFICIAL · ATO 3</h3>
+        <span class="badge-status ready">Transição Capitular Oficial</span>
+      </div>
+      <div class="act-cover-grid">
+        <div class="act-cover-preview-box">
+          <img src="producao/ep02/ato3/imagens/capa_ato3.jpg" alt="Capa Capitular Oficial Ato 3">
+        </div>
+        <div class="act-cover-specs">
+          <div class="cover-spec-card highlight">
+            <h4>📐 Especificações do Montador (Hermes)</h4>
+            <p><strong>Entrada:</strong> 05:15:00 · <strong>Duração:</strong> 05.0 segundos · <strong>Transição:</strong> Fade sonoro com batida metálica e reverberação.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🏷️ Elementos Gráficos Obrigatórios</h4>
+            <p>Cantoneiras táticas douradas, cabeçalho de investigação, título serifado 'A VINGANÇA DE SANT'AGATA' e ano histórico '1963 — 1964'.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENES -->
+    <div class="scenes-grid">
+      <!-- Cena 01 · A Afronta Territorial -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s3_1_img" src="producao/ep02/ato3/imagens/c1_a_fabrica_sant_agata.jpg" alt="A Fábrica no Quintal de Maranello">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">05:15</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">FUNDAÇÃO INDUSTRIAL</span>
+              <span class="monitor-year">1963</span>
+            </div>
+            <div class="monitor-hud-title">AUTOMOBILI FERRUCCIO LAMBORGHINI S.P.A.</div>
+            <div class="monitor-hud-sub">Complexo fabril erguido a 30 km do quartel-general de Enzo Ferrari</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 01 · A Afronta Territorial</span>
+              <h3 class="scene-title">A Fábrica no Quintal de Maranello</h3>
+            </div>
+            <span class="scene-timecode">05:15 — 06:15 (60s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Percussão industrial tensa, som estridente de solda elétrica e britadeiras no concreto.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">05:15 — 05:25</span>
+                  <span class="badge-cut-title">Fachada Modernista Sant'Agata 1963</span>
+                </span>
+                <span class="narration-text">"Em maio de 1963, a placa oficial de bronze foi fixada: nascia a Automobili Ferruccio Lamborghini."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">05:25 — 05:35</span>
+                  <span class="badge-cut-title">Complexo Industrial Iluminado</span>
+                </span>
+                <span class="narration-text">"O local escolhido foi uma provocação calculada: um terreno plano de 50.000 metros quadrados em Sant’Agata Bolognese, a meros 25 quilômetros de Maranello."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">05:35 — 05:45</span>
+                  <span class="badge-cut-title">Construção Acelerada da Fábrica 1963</span>
+                </span>
+                <span class="narration-text">"Enquanto Enzo mantinha oficinas antigas e sombrias, Ferruccio ergueu um templo envidraçado com iluminação cirúrgica e piso claro."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">05:45 — 05:55</span>
+                  <span class="badge-cut-title">Arquitetura Modernista de Vidro e Concreto</span>
+                </span>
+                <span class="narration-text">"A mensagem visual aos fornecedores da região era transparente: a era da fabricação artesanal improvisada havia chegado ao fim."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">05:55 — 06:05</span>
+                  <span class="badge-cut-title">Piso Industrial e Montagem dos Motores V12</span>
+                </span>
+                <span class="narration-text">"Ele montou uma linha contínua de montagem onde blocos e cabeçotes eram testados individualmente com tolerâncias aeroespaciais."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">06:05 — 06:15</span>
+                  <span class="badge-cut-title">Ferruccio Inspecionando o Chão de Fábrica</span>
+                </span>
+                <span class="narration-text">"Ferruccio caminhava entre as bancadas todos os dias, garantindo pessoalmente que nenhum defeito mecânico passaria pelos portões."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s3_1_img', 'producao/ep02/ato3/imagens/c1_a_fabrica_sant_agata.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Fachada Modernista Sant'Agata 1963 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_1_img', 'producao/ep02/ato3/imagens/c1_b_complexo_industrial.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Complexo Industrial Iluminado (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_1_img', 'producao/ep02/ato3/imagens/c1_c_construcao_sant_agata_1963.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Construção Acelerada da Fábrica 1963 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_1_img', 'producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/01_fabrica_sant_agata_modernista_1963.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Arquitetura Modernista de Vidro e Concreto (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_1_img', 'producao/ep02/ato3/imagens/c1_e_piso_industrial_montagem_v12.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Piso Industrial e Montagem dos Motores V12 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_1_img', 'producao/ep02/ato3/imagens/c1_f_ferruccio_inspecionando_fabrica.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Ferruccio Inspecionando o Chão de Fábrica (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Pan horizontal amplo revelando a grandiosidade da fábrica com efeito Ken Burns cinematográfico.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 02 · A Desertação Técnica -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s3_2_img" src="producao/ep02/ato3/imagens/c2_c_split_fuga_cerebros.jpg" alt="A Traição dos Cérebros: Giotto Bizzarrini & Dallara">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">SPLIT-SCREEN CÉREBROS 50/50</span>
+            <span class="monitor-tag-tc">06:15</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">ENGENHARIA REVOLUCIONÁRIA</span>
+              <span class="monitor-year">1963</span>
+            </div>
+            <div class="monitor-hud-title">GIOTTO BIZZARRINI & GIAN PAOLO DALLARA</div>
+            <div class="monitor-hud-sub">A contratação dos maiores dissidentes de Maranello para criar o V12 de 360 cv</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 02 · A Desertação Técnica</span>
+              <h3 class="scene-title">A Traição dos Cérebros: Giotto Bizzarrini & Dallara</h3>
+            </div>
+            <span class="scene-timecode">06:15 — 07:20 (65s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Desenho a grafite em pranchetas de desenho técnico, ronco de motor V12 em bancada de dinamômetro.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">06:15 — 06:24</span>
+                  <span class="badge-cut-title">Split Giotto Bizzarrini & Gian Paolo Dallara</span>
+                </span>
+                <span class="narration-text">"O golpe mais devastador contra Enzo Ferrari veio de dentro de sua própria fortaleza técnica."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">06:24 — 06:33</span>
+                  <span class="badge-cut-title">Bizzarrini na Prancheta Desenhando o V12</span>
+                </span>
+                <span class="narration-text">"Giotto Bizzarrini, o gênio que havia criado a mitológica Ferrari 250 GTO, abandonou Enzo após atritos internos e foi contratado a peso de ouro por Lamborghini."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">06:33 — 06:43</span>
+                  <span class="badge-cut-title">Giotto Bizzarrini: Retrato Histórico</span>
+                </span>
+                <span class="narration-text">"A missão dada a ele era direta: 'Construa um motor V12 muito superior ao da Ferrari, e eu pago um bônus por cada cavalo de potência a mais que você extrair.'"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">06:43 — 06:52</span>
+                  <span class="badge-cut-title">Gian Paolo Dallara: Prodígio dos Chassis</span>
+                </span>
+                <span class="narration-text">"Para o chassi, Ferruccio recrutou um jovem prodígio aeronáutico de apenas 24 anos: Gian Paolo Dallara."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">06:52 — 07:01</span>
+                  <span class="badge-cut-title">Dallara & Projeto Estrutural do Chassi</span>
+                </span>
+                <span class="narration-text">"Dallara aliou-se a Paolo Stanzani e Bob Wallace para conceber suspensões independentes e estabilidade em curvas nunca antes vistas."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">07:01 — 07:11</span>
+                  <span class="badge-cut-title">Motor V12 de Bizzarrini em Detalhes</span>
+                </span>
+                <span class="narration-text">"O resultado foi um V12 de 3,5 litros com quatro comandos de válvulas no cabeçote capaz de gerar assombrosos 360 cavalos a 9.000 rotações por minuto."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 7</span>
+                  <span class="badge-time">07:11 — 07:20</span>
+                  <span class="badge-cut-title">Enzo Ferrari Isolado em Maranello</span>
+                </span>
+                <span class="narration-text">"Enzo Ferrari observava de longe, atônito, seus maiores talentos criando um monstro mecânico no quintal ao lado."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 7 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s3_2_img', 'producao/ep02/ato3/imagens/c2_c_split_fuga_cerebros.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Split Giotto Bizzarrini & Gian Paolo Dallara (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/ato3/imagens/c2_b_bizzarrini_prancheta_v12.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Bizzarrini na Prancheta Desenhando o V12 (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/ato3/imagens/c2_a_giotto_bizzarrini.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Giotto Bizzarrini: Retrato Histórico (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/ato3/imagens/c2_b_gian_paolo_dallara.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Gian Paolo Dallara: Prodígio dos Chassis (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/04_gian_paolo_dallara_genio_chassis.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Dallara & Projeto Estrutural do Chassi (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/ato3/imagens/c2_f_motor_bizzarrini_v12_detalhe.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Motor V12 de Bizzarrini em Detalhes (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_2_img', 'producao/ep02/acervo_bruto/enzo_ferrari_portrait.jpg', this)">
+                <span class="cut-num">●</span> Corte 7: Enzo Ferrari Isolado em Maranello (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Split-Screen Oficial Bizzarrini (Motor) e Dallara (Chassi) com tipografia técnica 100% legível.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 03 · O Choque de Turim -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s3_3_img" src="producao/ep02/ato3/imagens/c3_a_simbolo_touro_miura.jpg" alt="O Touro contra o Cavalo & O Salão de Turim">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">07:20</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">SALÃO DO AUTOMÓVEL DE TURIM</span>
+              <span class="monitor-year">1963 — 1964</span>
+            </div>
+            <div class="monitor-hud-title">LAMBORGHINI 350 GTV & O EMBLEMA DO TOURO</div>
+            <div class="monitor-hud-sub">V12 de 360 cavalos superando a velocidade máxima de todas as Ferraris contemporâneas</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 03 · O Choque de Turim</span>
+              <h3 class="scene-title">O Touro contra o Cavalo & O Salão de Turim</h3>
+            </div>
+            <span class="scene-timecode">07:20 — 08:20 (60s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Clarins triunfais, flashes estalando dos fotógrafos de Turim e aplauso extasiado do público.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">07:20 — 07:30</span>
+                  <span class="badge-cut-title">Emblema do Touro Miura em Bronze</span>
+                </span>
+                <span class="narration-text">"Para o emblema da sua marca, Ferruccio dispensou heraldismos e brasões aristocráticos."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">07:30 — 07:40</span>
+                  <span class="badge-cut-title">Escudo de Armas do Touro Dourado</span>
+                </span>
+                <span class="narration-text">"Nascido sob o signo zodiacal de Touro e impressionado pela ferocidade dos animais criados por Don Eduardo Miura em Sevilha, ele escolheu o Touro Indomável."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">07:40 — 07:50</span>
+                  <span class="badge-cut-title">Protótipo 350 GTV em Turim 1963</span>
+                </span>
+                <span class="narration-text">"Em outubro de 1963, no Salão do Automóvel de Turim, ele apresentou o primeiro fruto da sua vingança: o Lamborghini 350 GTV."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">07:50 — 08:00</span>
+                  <span class="badge-cut-title">Apresentação e Flashes no Salão de Turim</span>
+                </span>
+                <span class="narration-text">"A imprensa automotiva mundial ficou em choque com a modernidade das linhas e a audácia mecânica apresentada pelo novato."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">08:00 — 08:10</span>
+                  <span class="badge-cut-title">Lamborghini 350 GT de Produção 1964</span>
+                </span>
+                <span class="narration-text">"No ano seguinte, a versão de série 350 GT começou a ser entregue a clientes seletos, com conforto acústico e embreagem inquebrável."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">08:10 — 08:20</span>
+                  <span class="badge-cut-title">Duelo Histórico: O Touro de Sant'Agata vs o Cavallino de Maranello</span>
+                </span>
+                <span class="narration-text">"Pela primeira vez na história, o Cavallino Rampante de Enzo Ferrari encontrava um adversário à sua altura no solo sagrado da Itália."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s3_3_img', 'producao/ep02/ato3/imagens/c3_a_simbolo_touro_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Emblema do Touro Miura em Bronze (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_3_img', 'producao/ep02/ato3/imagens/c3_b_don_eduardo_miura_touros_sevilha.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Escudo de Armas do Touro Dourado (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_3_img', 'producao/ep02/ato3/imagens/c3_b_lamborghini_350gtv_turim.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Protótipo 350 GTV em Turim 1963 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_3_img', 'producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/07_lamborghini_350gtv_turim_1963.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Apresentação e Flashes no Salão de Turim (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_3_img', 'producao/ep02/acervo_completo_roteiro/03_ato3_vinganca_sant_agata/08_lamborghini_350gt_producao_1964.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Lamborghini 350 GT de Produção 1964 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s3_3_img', 'producao/ep02/ato3/imagens/c3_f_split_touro_vs_cavallino_marcas.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Duelo Histórico: O Touro de Sant'Agata vs o Cavallino de Maranello (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Zoom dramático no escudo do Touro Miura transicionando para a silhueta cromada do 350 GTV.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: ATO 4 -->
+  <div class="tab-content" id="tab-3">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>ATO 4 · O MILAGRE DO MIURA & O TERROR DE ENZO (1966 — 1971)</h2>
+        <p>A conspiração noturna do Projeto P400, o gênio estilístico de Marcello Gandini e a consagração do primeiro supercarro da história da humanidade.</p>
+      </div>
+      <div class="act-banner-badge">TIMECODE: 08:20 — 11:10</div>
+    </div>
+
+    <!-- COVER SHOWCASE -->
+    <div class="act-cover-showcase">
+      <div class="act-cover-header">
+        <h3 class="act-cover-title">🎨 CAPA CAPITULAR OFICIAL · ATO 4</h3>
+        <span class="badge-status ready">Transição Capitular Oficial</span>
+      </div>
+      <div class="act-cover-grid">
+        <div class="act-cover-preview-box">
+          <img src="producao/ep02/ato4/imagens/capa_ato4.jpg" alt="Capa Capitular Oficial Ato 4">
+        </div>
+        <div class="act-cover-specs">
+          <div class="cover-spec-card highlight">
+            <h4>📐 Especificações do Montador (Hermes)</h4>
+            <p><strong>Entrada:</strong> 08:20:00 · <strong>Duração:</strong> 04.5 segundos · <strong>Transição:</strong> Corte rápido sincronizado com aceleração máxima de V12.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🏷️ Elementos Gráficos Obrigatórios</h4>
+            <p>Cantoneiras táticas douradas, selo capitular, título serifado 'O MILAGRE DO MIURA' e período '1966 — 1971'.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENES -->
+    <div class="scenes-grid">
+      <!-- Cena 01 · A Conspiração Noturna -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s4_1_img" src="producao/ep02/ato4/imagens/c1_a_conspiracao_noturna_dallara.jpg" alt="A Conspiração Noturna de Dallara e Gandini">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">08:20</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">PROJETO SECRETO P400</span>
+              <span class="monitor-year">1965</span>
+            </div>
+            <div class="monitor-hud-title">MARCELLO GANDINI & CARROZZERIA BERTONE</div>
+            <div class="monitor-hud-sub">O chassi com motor central transversal que revolucionou a aerodinâmica</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 01 · A Conspiração Noturna</span>
+              <h3 class="scene-title">A Conspiração Noturna de Dallara e Gandini</h3>
+            </div>
+            <span class="scene-timecode">08:20 — 09:15 (55s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Som de compasso riscando papel vegetal, sussurros na fábrica vazia e solda metálica.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">08:20 — 08:29</span>
+                  <span class="badge-cut-title">Conspiração Noturna: Dallara, Stanzani & Wallace</span>
+                </span>
+                <span class="narration-text">"Mas o míssil definitivo contra Enzo foi concebido às escondidas. Nas madrugadas frias de 1965, Dallara, Stanzani e Bob Wallace reuniam-se em segredo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">08:29 — 08:38</span>
+                  <span class="badge-cut-title">Chassi Tubular Nu P400 com Motor Central</span>
+                </span>
+                <span class="narration-text">"Eles queriam colocar o motor V12 no meio do carro, transversalmente atrás do piloto, como nos protótipos de corrida de Le Mans."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">08:38 — 08:47</span>
+                  <span class="badge-cut-title">Chassi P400 Revelado em Turim 1965</span>
+                </span>
+                <span class="narration-text">"Ferruccio aprovou o chassi P400 para Turim acreditando ser apenas uma ferramenta de marketing: 'Não venderemos cinquenta, mas será uma grande publicidade.'"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">08:47 — 08:56</span>
+                  <span class="badge-cut-title">Nuccio Bertone & Ferruccio: A Parceria Histórica</span>
+                </span>
+                <span class="narration-text">"No Salão de Turim, Nuccio Bertone viu o chassi nu e cravou a frase lendária: 'Eu sou aquele que pode fazer o sapato perfeito para este pé!'"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">08:56 — 09:05</span>
+                  <span class="badge-cut-title">Marcello Gandini Esculpindo o Miura em Argila</span>
+                </span>
+                <span class="narration-text">"Bertone entregou o chassi ao seu jovem designer chefe de 27 anos, Marcello Gandini, que passou meses esculpindo as formas mais sensuais da história."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">09:05 — 09:15</span>
+                  <span class="badge-cut-title">Nuccio Bertone e a Carrozzeria do Ícone</span>
+                </span>
+                <span class="narration-text">"Juntos, Gandini e Bertone criaram uma silhueta tão baixa e agressiva que desafiava a física e redefinia o próprio conceito de automóvel."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s4_1_img', 'producao/ep02/ato4/imagens/c1_a_conspiracao_noturna_dallara.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Conspiração Noturna: Dallara, Stanzani & Wallace (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_1_img', 'producao/ep02/ato4/imagens/c1_b_blueprint_chassi_p400_transversal.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Chassi Tubular Nu P400 com Motor Central (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_1_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/01_chassi_nu_p400_turim_1965.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Chassi P400 Revelado em Turim 1965 (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_1_img', 'producao/ep02/ato4/imagens/c1_d_nuccio_bertone_ferruccio_parceria.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Nuccio Bertone & Ferruccio: A Parceria Histórica (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_1_img', 'producao/ep02/ato4/imagens/c1_e_gandini_esculpindo_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Marcello Gandini Esculpindo o Miura em Argila (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_1_img', 'producao/ep02/ato4/imagens/c1_c_nuccio_bertone_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Nuccio Bertone e a Carrozzeria do Ícone (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Ken Burns Face-First em Marcello Gandini transicionando para a silhueta predatória do chassi.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 02 · A Revolução de Genebra -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s4_2_img" src="producao/ep02/ato4/imagens/c2_a_salao_genebra_miura.jpg" alt="O Salão de Genebra de 1966: Nasce o Supercarro">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">09:15</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">SALÃO INTERNACIONAL DE GENEBRA</span>
+              <span class="monitor-year">MARÇO DE 1966</span>
+            </div>
+            <div class="monitor-hud-title">LAMBORGHINI MIURA P400 (280 KM/H)</div>
+            <div class="monitor-hud-sub">O nascimento histórico do conceito de "Supercarro" no automobilismo mundial</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 02 · A Revolução de Genebra</span>
+              <h3 class="scene-title">O Salão de Genebra de 1966: Nasce o Supercarro</h3>
+            </div>
+            <span class="scene-timecode">09:15 — 10:10 (55s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Salão lotado em silêncio de choque, pano caindo, aplausos extasiados e aceleração V12 a 280 km/h.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">09:15 — 09:24</span>
+                  <span class="badge-cut-title">Multidão em Torno do Miura em Genebra 1966</span>
+                </span>
+                <span class="narration-text">"O que aconteceu no Salão de Genebra de março de 1966 entrou para a lenda viva da indústria automotiva."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">09:24 — 09:33</span>
+                  <span class="badge-cut-title">Detalhes Esculturais da Carroceria Gandini</span>
+                </span>
+                <span class="narration-text">"Quando o pano de seda caiu revelando o Lamborghini Miura P400 amarelo, o público presente parou em completo estado de torpor."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">09:33 — 09:42</span>
+                  <span class="badge-cut-title">A Criação Formal do Termo Supercarro</span>
+                </span>
+                <span class="narration-text">"Jornalistas britânicos cunharam ali mesmo pela primeira vez uma nova palavra no vocabulário mundial: o termo 'Supercar'."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">09:42 — 09:51</span>
+                  <span class="badge-cut-title">Revelação do Miura em Genebra sob Aplausos</span>
+                </span>
+                <span class="narration-text">"Ele atingia impressionantes 280 km/h, tornando-se instantaneamente o veículo de produção em série mais veloz do planeta Terra."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">09:51 — 10:01</span>
+                  <span class="badge-cut-title">Miura P400 Amarelo Giallo Miura Completo</span>
+                </span>
+                <span class="narration-text">"Clientes endinheirados faziam cheques em branco no próprio balcão do estande para furar a fila de espera do novo touro."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">10:01 — 10:10</span>
+                  <span class="badge-cut-title">Traseira Aberta com Motor V12 Transversal</span>
+                </span>
+                <span class="narration-text">"A abertura em concha de toda a parte traseira exibia o V12 como uma obra de arte na galeria mais exclusiva do mundo."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s4_2_img', 'producao/ep02/ato4/imagens/c2_a_salao_genebra_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Multidão em Torno do Miura em Genebra 1966 (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_2_img', 'producao/ep02/ato4/imagens/c2_b_miura_cilios_farol_gandini.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Detalhes Esculturais da Carroceria Gandini (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_2_img', 'producao/ep02/ato4/imagens/c2_c_manchete_supercar_1966.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: A Criação Formal do Termo Supercarro (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_2_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/04_salao_genebra_1966_revelacao_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Revelação do Miura em Genebra sob Aplausos (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_2_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/05_lamborghini_miura_p400_amarelo.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Miura P400 Amarelo Giallo Miura Completo (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_2_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/06_miura_traseira_aberta_motor_v12.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Traseira Aberta com Motor V12 Transversal (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Panning horizontal suave acompanhando as curvas do Miura e os faróis escamoteáveis.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 03 · O Golpe em Maranello -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s4_3_img" src="producao/ep02/ato4/imagens/c3_a_frank_sinatra_miura.jpg" alt="Sinatra, o Rock and Roll e o Pânico em Maranello">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">SPLIT SINATRA VS ENZO 50/50</span>
+            <span class="monitor-tag-tc">10:10</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">A HUMILHAÇÃO DE MARANELLO</span>
+              <span class="monitor-year">1966 — 1971</span>
+            </div>
+            <div class="monitor-hud-title">FRANK SINATRA VS. ENZO FERRARI</div>
+            <div class="monitor-hud-sub">"Você compra uma Ferrari quando quer ser alguém. Você compra um Lamborghini quando já é alguém."</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 03 · O Golpe em Maranello</span>
+              <h3 class="scene-title">Sinatra, o Rock and Roll e o Pânico em Maranello</h3>
+            </div>
+            <span class="scene-timecode">10:10 — 11:10 (60s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Rock progressivo épico, flashes de fotógrafos de Hollywood e o ronco enraivecido de Maranello.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">10:10 — 10:20</span>
+                  <span class="badge-cut-title">Frank Sinatra com seu Miura em Hollywood</span>
+                </span>
+                <span class="narration-text">"Em semanas, as elegantes Ferraris de motor dianteiro começaram a parecer pesadas, obsoletas e aristocráticas demais."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">10:20 — 10:30</span>
+                  <span class="badge-cut-title">Split Sinatra Miura vs Enzo Ferrari</span>
+                </span>
+                <span class="narration-text">"Frank Sinatra, Miles Davis, Rod Stewart e o Xá do Irã tornaram-se proprietários do Miura. Sinatra disparou a célebre frase:"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">10:30 — 10:40</span>
+                  <span class="badge-cut-title">O Impacto Cultural da Frase de Sinatra</span>
+                </span>
+                <span class="narration-text">"'Você compra uma Ferrari quando quer ser alguém na vida. Você compra um Lamborghini quando você já é alguém!'"</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">10:40 — 10:50</span>
+                  <span class="badge-cut-title">Ferrari Dino 246 GT em Resposta Rápida</span>
+                </span>
+                <span class="narration-text">"Em Maranello, o pânico instalou-se. Enzo Ferrari foi obrigado a engolir o orgulho e autorizar às pressas o projeto de carros com motor central."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">10:50 — 11:00</span>
+                  <span class="badge-cut-title">Dino 246 GT Acelerando nas Pistas</span>
+                </span>
+                <span class="narration-text">"Lançou a linha Dino com motor V6 traseiro para tentar conter a sangria de clientes jovens em direção a Sant'Agata."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 6</span>
+                  <span class="badge-time">11:00 — 11:10</span>
+                  <span class="badge-cut-title">Ferrari 365 GT4 Berlinetta Boxer</span>
+                </span>
+                <span class="narration-text">"E anos mais tarde, capitulou definitivamente com a 365 GT4 Berlinetta Boxer de doze cilindros centrais. O fabricante de tratores havia vencido."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 6 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s4_3_img', 'producao/ep02/ato4/imagens/c3_a_frank_sinatra_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Frank Sinatra com seu Miura em Hollywood (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_3_img', 'producao/ep02/ato4/imagens/c3_b_split_sinatra_enzo.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Split Sinatra Miura vs Enzo Ferrari (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_3_img', 'producao/ep02/ato4/imagens/c3_c_frank_sinatra_miura_hollywood_16x9.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: O Impacto Cultural da Frase de Sinatra (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_3_img', 'producao/ep02/ato4/imagens/c3_c_panico_maranello_dino.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Ferrari Dino 246 GT em Resposta Rápida (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_3_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/09_resposta_maranello_ferrari_dino_246gt.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Dino 246 GT Acelerando nas Pistas (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s4_3_img', 'producao/ep02/acervo_completo_roteiro/04_ato4_milagre_miura/10_resposta_maranello_berlinetta_boxer.jpg', this)">
+                <span class="cut-num">●</span> Corte 6: Ferrari 365 GT4 Berlinetta Boxer (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Split-Screen Oficial Sinatra e Enzo com enquadramento frontal estrito e visual de época.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 4: ATO 5 -->
+  <div class="tab-content" id="tab-4">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>ATO 5 · O RETIRO DO PATRIARCA & A LIÇÃO MORAL (1973 — PRESENTE)</h2>
+        <p>A crise do petróleo de 1973, o adeus honrado sem deixar dívidas, as vinhas serenas de La Fiorita e o veredito definitivo sobre a soberba corporativa.</p>
+      </div>
+      <div class="act-banner-badge">TIMECODE: 11:10 — 13:40</div>
+    </div>
+
+    <!-- COVER SHOWCASE -->
+    <div class="act-cover-showcase">
+      <div class="act-cover-header">
+        <h3 class="act-cover-title">🎨 CAPA CAPITULAR OFICIAL · ATO 5</h3>
+        <span class="badge-status ready">Transição Capitular Oficial</span>
+      </div>
+      <div class="act-cover-grid">
+        <div class="act-cover-preview-box">
+          <img src="producao/ep02/ato5/imagens/capa_ato5.jpg" alt="Capa Capitular Oficial Ato 5">
+        </div>
+        <div class="act-cover-specs">
+          <div class="cover-spec-card highlight">
+            <h4>📐 Especificações do Montador (Hermes)</h4>
+            <p><strong>Entrada:</strong> 11:10:00 · <strong>Duração:</strong> 05.0 segundos · <strong>Transição:</strong> Violino solene e elegante com fade-out capitular.</p>
+          </div>
+          <div class="cover-spec-card">
+            <h4>🏷️ Elementos Gráficos Obrigatórios</h4>
+            <p>Cantoneiras douradas, cabeçalho de encerramento, título 'O RETIRO DO PATRIARCA & A LIÇÃO MORAL' e período '1973 — PRESENTE'.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENES -->
+    <div class="scenes-grid">
+      <!-- Cena 01 · A Tempestade Geopolítica -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s5_1_img" src="producao/ep02/ato5/imagens/c1_a_crise_petroleo_1973.jpg" alt="A Tormenta de 1973 & O Adeus sem Dívidas">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">11:10</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">CRISE GLOBAL DO PETRÓLEO</span>
+              <span class="monitor-year">1973 — 1974</span>
+            </div>
+            <div class="monitor-hud-title">A VENDA DA AUTOMOBILI & O LANÇAMENTO DO COUNTACH</div>
+            <div class="monitor-hud-sub">A saída honrosa de Ferruccio quitando integralmente todos os seus credores</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 01 · A Tempestade Geopolítica</span>
+              <h3 class="scene-title">A Tormenta de 1973 & O Adeus sem Dívidas</h3>
+            </div>
+            <span class="scene-timecode">11:10 — 12:00 (50s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Som distante de sirenes, buzinas em filas de postos de gasolina, caneta assinando papel de cessão.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">11:10 — 11:20</span>
+                  <span class="badge-cut-title">Postos Desertos na Crise do Petróleo 1973</span>
+                </span>
+                <span class="narration-text">"Mas o mundo dos negócios não perdoa reviravoltas geopolíticas. Em outubro de 1973, a Guerra do Yom Kippur deflagrou a primeira grande crise mundial do petróleo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">11:20 — 11:30</span>
+                  <span class="badge-cut-title">Greve Operária dos Metalúrgicos na Itália</span>
+                </span>
+                <span class="narration-text">"Os combustíveis foram racionados, a inflação disparou e a Itália entrou nos conturbados 'Anos de Chumbo', com greves sindicais paralisando a indústria do norte."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">11:30 — 11:40</span>
+                  <span class="badge-cut-title">Ferruccio Assinando a Venda com Honra e Sem Dívidas</span>
+                </span>
+                <span class="narration-text">"Em vez de acumular dívidas impagáveis ou demitir em massa, Ferruccio tomou uma decisão de pura dignidade: vendeu suas ações restantes a investidores suíços, pagando cada operário e credor até o último centavo."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">11:40 — 11:50</span>
+                  <span class="badge-cut-title">Protótipo Futurista Countach LP400</span>
+                </span>
+                <span class="narration-text">"Mas antes de se afastar, deixou pronto seu último presente para a humanidade: o espetacular protótipo Lamborghini Countach com portas tesoura."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">11:50 — 12:00</span>
+                  <span class="badge-cut-title">Countach LP400 Periscópio Sant'Agata</span>
+                </span>
+                <span class="narration-text">"Uma nave espacial sobre rodas que dominaria os sonhos e pôsteres de quartos da juventude pelas duas décadas seguintes."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 5 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s5_1_img', 'producao/ep02/ato5/imagens/c1_a_crise_petroleo_1973.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Postos Desertos na Crise do Petróleo 1973 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_1_img', 'producao/ep02/ato5/imagens/c1_b_greve_operaria_anos70.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Greve Operária dos Metalúrgicos na Itália (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_1_img', 'producao/ep02/ato5/imagens/c1_c_ferruccio_assinando_sem_dividas.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Ferruccio Assinando a Venda com Honra e Sem Dívidas (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_1_img', 'producao/ep02/ato5/imagens/c1_d_countach_lp500_portas_tesoura_1971.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: Protótipo Futurista Countach LP400 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_1_img', 'producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/02_lamborghini_countach_lp400_periscopio.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Countach LP400 Periscópio Sant'Agata (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Ken Burns dramático em manchetes de época e no design futurista de portas em tesoura do Countach.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 02 · A Paz da Terra -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s5_2_img" src="producao/ep02/ato5/imagens/c2_a_tenuta_la_fiorita.jpg" alt="As Vinhas de La Fiorita & O Sangue di Miura">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">12:00</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">O RETIRO DO PATRIARCA</span>
+              <span class="monitor-year">1974 — 1993</span>
+            </div>
+            <div class="monitor-hud-title">FERRUCCIO LAMBORGHINI & O VINHO SANGUE DI MIURA</div>
+            <div class="monitor-hud-sub">O retorno à terra natal e o funeral histórico puxado por um trator Carioca de 1948</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 02 · A Paz da Terra</span>
+              <h3 class="scene-title">As Vinhas de La Fiorita & O Sangue di Miura</h3>
+            </div>
+            <span class="scene-timecode">12:00 — 12:45 (45s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Vento suave nas folhas de videira, pássaros da Úmbria, vinho tinto sendo vertido em taça de cristal.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">12:00 — 12:09</span>
+                  <span class="badge-cut-title">Paisagem Rural de Tenuta La Fiorita na Úmbria</span>
+                </span>
+                <span class="narration-text">"Ferruccio retirou-se para uma propriedade paradisíaca de 32 hectares chamada La Fiorita, às margens do sereno Lago Trasimeno."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">12:09 — 12:18</span>
+                  <span class="badge-cut-title">Ferruccio Idoso com Vinho Sangue di Miura</span>
+                </span>
+                <span class="narration-text">"Voltou às suas raízes ancestrais de agricultor. Passou os últimos vinte anos de sua vida cultivando uvas e produzindo vinhos de altíssima qualidade."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">12:18 — 12:27</span>
+                  <span class="badge-cut-title">Vinhedos Nobres da Úmbria ao Pôr do Sol</span>
+                </span>
+                <span class="narration-text">"Ele mesmo batizou seu melhor rótulo tinto com o nome definitivo: 'Sangue di Miura', engarrafando seu legado com o brasão do touro indomável."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 4</span>
+                  <span class="badge-time">12:27 — 12:36</span>
+                  <span class="badge-cut-title">A Tradição Vinícola da Família Lamborghini</span>
+                </span>
+                <span class="narration-text">"Diferente de Enzo, que viveu isolado e atormentado pela política das pistas até o fim, Ferruccio desfrutou cada dia com amigos, boa comida e espírito em paz."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 5</span>
+                  <span class="badge-time">12:36 — 12:45</span>
+                  <span class="badge-cut-title">Lago Trasimeno e o Pôr do Sol do Retiro</span>
+                </span>
+                <span class="narration-text">"Ele cumpriu exatamente a promessa feita em 1962: provou que um fabricante de tratores sabia criar o carro mais perfeito do mundo."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 5 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s5_2_img', 'producao/ep02/ato5/imagens/c2_a_tenuta_la_fiorita.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Paisagem Rural de Tenuta La Fiorita na Úmbria (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_2_img', 'producao/ep02/ato5/imagens/c2_b_sangue_di_miura_retiro.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Ferruccio Idoso com Vinho Sangue di Miura (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_2_img', 'producao/ep02/ato5/imagens/c2_c_adega_vinho_sangue_di_miura.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Vinhedos Nobres da Úmbria ao Pôr do Sol (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_2_img', 'producao/ep02/ato5/imagens/c2_d_ferruccio_brindando_amigos_la_fiorita.jpg', this)">
+                <span class="cut-num">●</span> Corte 4: A Tradição Vinícola da Família Lamborghini (9s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_2_img', 'producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/04_lago_trasimeno_paisagem_retiro.jpg', this)">
+                <span class="cut-num">●</span> Corte 5: Lago Trasimeno e o Pôr do Sol do Retiro (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Documentary Ambient Canvas com Ferruccio idoso sereno e sol dourado poente em 16:9.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 03 · O Legado Cinematográfico -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s5_3_img" src="producao/ep02/ato5/imagens/c3_a_poster_filme_lamborghini_2022.jpg" alt="O Caso nas Telas & A Ironia dos Bilhões">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">● 1080P · 16:9</span>
+            <span class="monitor-tag-tc">12:45</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">CINEMA & MERCADO MODERNO</span>
+              <span class="monitor-year">2022 — HOJE</span>
+            </div>
+            <div class="monitor-hud-title">A IRONIA DOS BILHÕES & O GRUPO VOLKSWAGEN</div>
+            <div class="monitor-hud-sub">Enzo vendeu à Fiat para não quebrar; a Lamborghini virou uma potência global de luxo</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 03 · O Legado Cinematográfico</span>
+              <h3 class="scene-title">O Caso nas Telas & A Ironia dos Bilhões</h3>
+            </div>
+            <span class="scene-timecode">12:45 — 13:15 (30s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Trilha de suspense cinematográfico moderno, som de celuloide e duelo no asfalto.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">12:45 — 12:55</span>
+                  <span class="badge-cut-title">Cartaz e Duelo no Filme de Cinema 2022</span>
+                </span>
+                <span class="narration-text">"Esse choque monumental foi imortalizado no filme de 2022 'Lamborghini: O Homem por Trás da Lenda', com Frank Grillo e Gabriel Byrne."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">12:55 — 13:05</span>
+                  <span class="badge-cut-title">Dramatização Cinematográfica do Confronto</span>
+                </span>
+                <span class="narration-text">"A produção capturou com fidelidade cirúrgica a tensão do insulto de 1962 e a corrida desenfreada de Sant'Agata para bater a Ferrari em Genebra."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">13:05 — 13:15</span>
+                  <span class="badge-cut-title">Império Audi / Volkswagen & Sant'Agata Hoje</span>
+                </span>
+                <span class="narration-text">"A ironia final do capitalismo é poética: Enzo teve que vender a Ferrari à Fiat para não falir; a Lamborghini, resgatada pelo Grupo Volkswagen e Audi, transformou-se em uma lenda bilionária que quebra recordes globais ano após ano."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 3 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s5_3_img', 'producao/ep02/ato5/imagens/c3_a_poster_filme_lamborghini_2022.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Cartaz e Duelo no Filme de Cinema 2022 (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_3_img', 'producao/ep02/ato5/imagens/cena_03_caso_nas_telas_filme.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: Dramatização Cinematográfica do Confronto (10s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_3_img', 'producao/ep02/ato5/imagens/c3_b_audi_vw_imperios.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Império Audi / Volkswagen & Sant'Agata Hoje (10s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Panning dinâmico nas cenas do filme e na evolução dos supercarros modernos.
+          </div>
+        </div>
+      </div>
+      <!-- Cena 04 · Veredito Corporativo -->
+      <div class="scene-card">
+        <div class="scene-thumb-container">
+          <img class="scene-thumb" id="s5_4_img" src="producao/ep02/ato5/imagens/c4_a_licao_soberba_derrota.jpg" alt="A Lição Moral & Encerramento">
+          <div class="monitor-overlay-top">
+            <span class="monitor-tag-rec">VEREDITO MORAL 50/50</span>
+            <span class="monitor-tag-tc">13:15</span>
+          </div>
+          <div class="monitor-overlay-hud">
+            <div class="monitor-hud-tag-line">
+              <span class="monitor-badge">A LIÇÃO DO CÓDICE</span>
+              <span class="monitor-year">CONCLUSÃO</span>
+            </div>
+            <div class="monitor-hud-title">"A ARROGÂNCIA CEGA FINANCIA O ARQUITETO DA SUA DERROTA"</div>
+            <div class="monitor-hud-sub">Códice Corporativo · O Dossiê Secreto dos Maiores Impérios do Mundo</div>
+          </div>
+        </div>
+        <div class="scene-details">
+          <div class="scene-header">
+            <div>
+              <span class="scene-num">Cena 04 · Veredito Corporativo</span>
+              <h3 class="scene-title">A Lição Moral & Encerramento</h3>
+            </div>
+            <span class="scene-timecode">13:15 — 13:40 (25s)</span>
+          </div>
+                    <div class="narration-box">
+            <span class="sfx-tag">🎧 SFX: Acorde orquestral final majestoso, grave profundo e carimbo oficial ecoando no silêncio.</span>
+            <div class="narration-segments-list">
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 1</span>
+                  <span class="badge-time">13:15 — 13:23</span>
+                  <span class="badge-cut-title">Split Moral: A Soberba que Gerou o Pesadelo</span>
+                </span>
+                <span class="narration-text">"A história de Enzo Ferrari e Ferruccio Lamborghini ensina uma regra inviolável nos negócios: a arrogância corporativa é a semente mais fértil para a criação do seu pior rival."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 2</span>
+                  <span class="badge-time">13:23 — 13:31</span>
+                  <span class="badge-cut-title">O Museu Ferruccio Lamborghini em Bolonha</span>
+                </span>
+                <span class="narration-text">"Se Enzo tivesse simplesmente escutado o cliente e corrigido a embreagem de dez liras, a Lamborghini como marca de supercarros jamais teria existido."</span>
+              </div>
+              <div class="narration-cut-segment">
+                <span class="cut-badge">
+                  <span class="badge-cut-num">● Corte 3</span>
+                  <span class="badge-time">13:31 — 13:40</span>
+                  <span class="badge-cut-title">Selo de Encerramento Códice Corporativo</span>
+                </span>
+                <span class="narration-text">"Nunca humilhe um concorrente que conhece as suas fraquezas melhor do que você mesmo. Dossiê número 02 encerrado pelo Códice Corporativo."</span>
+              </div>
+            </div>
+          </div>
+          <div class="subcuts-bar">
+            <span class="subcuts-label">🎬 Ângulos & Cortes do Roteiro (Pacing ~8 a ~10s · 3 cortes únicos sem repetição):</span>
+            <div class="subcuts-buttons-wrap" style="display: flex; flex-wrap: wrap; gap: 8px; width: 100%;">
+              <button class="subcut-btn active" onclick="setSceneCut('s5_4_img', 'producao/ep02/ato5/imagens/c4_a_licao_soberba_derrota.jpg', this)">
+                <span class="cut-num">●</span> Corte 1: Split Moral: A Soberba que Gerou o Pesadelo (8s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_4_img', 'producao/ep02/acervo_completo_roteiro/05_ato5_retiro_licao_moral/06_museo_ferruccio_lamborghini_bologna.jpg', this)">
+                <span class="cut-num">●</span> Corte 2: O Museu Ferruccio Lamborghini em Bolonha (8s)
+              </button>
+              <button class="subcut-btn" onclick="setSceneCut('s5_4_img', 'producao/ep02/ato5/imagens/c4_b_codice_corporativo_cta.jpg', this)">
+                <span class="cut-num">●</span> Corte 3: Selo de Encerramento Códice Corporativo (9s)
+              </button>
+            </div>
+          </div>
+          <div class="motion-note">
+            <span class="motion-icon">🎥</span> Motion: Split-Screen do Touro Dourado e Cavalo Rampante com vinheta de carimbo 'CLASSIFIED' final.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 5: EMBALAGEM & CTR -->
+  <div class="tab-content" id="tab-5">
+    <div class="act-banner">
+      <div class="act-banner-info">
+        <h2>📦 EMBALAGEM, METADADOS & ESTRATÉGIA DE CTR (YOUTUBE)</h2>
+        <p>A miniatura de alto contraste, a engenharia de títulos testados para cliques e a descrição completa com minutagem oficial.</p>
+      </div>
+      <div class="act-banner-badge">YOUTUBE STUDIO READY</div>
+    </div>
+
+    <div class="packaging-grid">
+      <!-- ESQUERDA: THUMBNAIL & TÍTULOS -->
+      <div class="packaging-card">
+        <h3>🎨 Miniatura Oficial do Episódio (Thumbnail)</h3>
+        <div class="thumb-preview-box">
+          <img src="thumbnail_ep02_youtube.jpg" alt="Thumbnail YouTube Ferrari vs Lamborghini">
+        </div>
+        <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.5;">
+          <strong>Psicologia Visual:</strong> Alto contraste com divisão vertical Ferrari vs Lamborghini. Expressão facial de tensão extrema entre Enzo Ferrari e Ferruccio, realce no motor V12 e tipografia bold em amarelo de alta retenção no feed móvel do YouTube.
+        </p>
+
+        <h3 style="margin-top: 24px;">🏷️ Títulos Testados para CTR (A/B Test)</h3>
+        <div class="title-variant-pill best">
+          <span><strong>1.</strong> A VINGANÇA DO FABRICANTE DE TRATORES: Como o Insulto da Ferrari Criou a Lamborghini</span>
+          <span style="font-size: 10px; color: var(--success-green); font-weight: 800; text-transform: uppercase;">(VENCEDOR CTR)</span>
+        </div>
+        <div class="title-variant-pill">
+          <span><strong>2.</strong> "VOCÊ SÓ SABE GUIAR TRATOR": O Maior Erro da História de Enzo Ferrari</span>
+          <span style="font-size: 10px; color: var(--text-muted);">Variante B</span>
+        </div>
+        <div class="title-variant-pill">
+          <span><strong>3.</strong> A Guerra do Cavalo e do Touro: O Duelo Secreto que Mudou os Supercarros</span>
+          <span style="font-size: 10px; color: var(--text-muted);">Variante C</span>
+        </div>
+      </div>
+
+      <!-- DIREITA: METADADOS & TIMESTAMPS -->
+      <div class="packaging-card">
+        <h3>📝 Descrição Oficial com Capítulos (YouTube)</h3>
+        <div class="copy-block">FERRARI VS. LAMBORGHINI: A Vingança dos Tratores que Mudou a História
+
+Em 1962, um homem foi até Maranello reclamar de um defeito crônico na embreagem de sua Ferrari esportiva. Ele não era um mecânico qualquer: era Ferruccio Lamborghini, um dos maiores fabricantes de tratores da Europa. 
+
+Ao ouvir a reclamação, Enzo Ferrari disparou o insulto que ecoaria para sempre no capitalismo: "O problema não é o carro, Lamborghini. É você, que só sabe guiar tratores!"
+
+Naquele segundo exato, nascia a maior rivalidade do automobilismo mundial. Descubra os bastidores reais, a contratação secreta dos cérebros de Maranello e a criação do lendário Lamborghini Miura — o primeiro supercarro da história.
+
+📌 Capítulos do Documentário:
+00:00 - O Gancho Fatal & O Insulto de Maranello
+00:50 - A Embreagem de 10 Liras
+01:40 - O Confronto Frente a Frente com Enzo
+02:30 - As Origens na Lama & O Trator Carioca de 1948
+04:20 - O Império Bruciatori & As 4 Ferraris
+05:15 - A Fábrica a 30 km de Maranello
+06:15 - A Traição dos Cérebros: Bizzarrini & Dallara
+07:20 - O Nascimento do Touro Miura & O Choque de Turim
+08:20 - A Conspiração Secreta do Projeto P400
+09:15 - Salão de Genebra 1966: Nasce o Supercarro
+10:10 - Frank Sinatra e o Pânico em Maranello
+11:10 - A Crise do Petróleo de 1973 & O Countach
+12:00 - As Vinhas de La Fiorita & O Sangue di Miura
+12:45 - O Caso nas Telas & A Ironia dos Bilhões
+13:15 - A Lição Moral: A Soberba Financia sua Derrota
+
+🏛️ Códice Corporativo: Onde os bastidores dos maiores impérios do mundo são desvendados.
+Inscreva-se e ative as notificações para novos dossiês toda semana.
+
+#Ferrari #Lamborghini #CodiceCorporativo #Documentario #Empreendedorismo #Historia</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    CÓDICE CORPORATIVO · SISTEMA DE PRODUÇÃO MULTIMÍDIA · EPISÓDIO 02 · SQUAD: BOSS (MAESTRO), CRONISTA, RADAR, VITRINE, CENA & HERMES
+  </footer>
+
+</div>
+
+<script>
+  
+  function setSceneCut(imgId, newSrc, btn) {
+    const img = document.getElementById(imgId);
+    if (img) {
+      img.style.opacity = '0.3';
+      setTimeout(() => {
+        img.src = newSrc;
+        img.style.opacity = '1';
+      }, 120);
+    }
+    if (btn && btn.parentElement) {
+      btn.parentElement.querySelectorAll('.subcut-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  }
+
+  function switchTab(index) {
+    const tabs = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach((tab, i) => {
+      if (i === index) {
+        tab.classList.add('active');
+      } else {
+        tab.classList.remove('active');
+      }
+    });
+
+    contents.forEach((content, i) => {
+      if (i === index) {
+        content.classList.add('active');
+      } else {
+        content.classList.remove('active');
+      }
+    });
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>

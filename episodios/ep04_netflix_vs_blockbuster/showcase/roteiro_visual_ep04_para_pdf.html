@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix vs. Blockbuster · Dossiê Visual Completo · Códice Corporativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07090E;
+      --card-bg: #0D1117;
+      --card-border: rgba(220, 38, 38, 0.35);
+      --carmine-primary: #DC2626;
+      --carmine-light: #F87171;
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --amber-accent: #E5A93C;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --badge-bg: #161B22;
+      --border-subtle: #21262D;
+      --font-display: 'Cinzel', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 10mm 10mm 12mm 10mm;
+      @bottom-right {
+        content: counter(page);
+        color: #64748B;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 8pt;
+      }
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.45;
+      font-size: 10pt;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    .container {
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    /* CAPA OFICIAL DO DOSSIÊ */
+    .cover-page {
+      height: 95vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 2px solid var(--card-border);
+      padding: 24px;
+      background: radial-gradient(circle at 50% 15%, rgba(220, 38, 38, 0.14) 0%, transparent 60%),
+                  radial-gradient(circle at 50% 85%, rgba(212, 175, 55, 0.1) 0%, transparent 60%),
+                  #07090E;
+      box-sizing: border-box;
+      page-break-inside: avoid;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .cover-top {
+      text-align: center;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 14px;
+    }
+
+    .brand-badge {
+      display: inline-block;
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      background: rgba(212, 175, 55, 0.1);
+      font-family: var(--font-mono);
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .cover-title {
+      font-family: var(--font-display);
+      font-size: 26pt;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #FFF;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    .cover-title span.gold {
+      color: var(--gold-primary);
+    }
+
+    .cover-subtitle {
+      font-size: 11pt;
+      color: var(--text-secondary);
+      font-weight: 400;
+      max-width: 90%;
+      margin: 0 auto;
+    }
+
+    .cover-hero-image-wrap {
+      text-align: center;
+      margin: 14px 0;
+      border: 2px solid rgba(212, 175, 55, 0.3);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      position: relative;
+    }
+
+    .cover-hero-image-wrap img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      padding: 10px 8px;
+      text-align: center;
+      border-radius: 6px;
+    }
+
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 6.5pt;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 3px;
+    }
+
+    .stat-val {
+      font-family: var(--font-mono);
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--gold-primary);
+    }
+
+    /* SEPARADOR DE ATO */
+    .act-separator {
+      margin-top: 10px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--card-bg);
+      page-break-before: always;
+      break-before: page;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .act-cover-wrap {
+      width: 100%;
+      height: 180px;
+      position: relative;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .act-cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .act-cover-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(7, 9, 14, 0.96) 0%, rgba(7, 9, 14, 0.7) 60%, transparent 100%);
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .act-header-title {
+      font-family: var(--font-display);
+      font-size: 14pt;
+      font-weight: 800;
+      color: #FFF;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .act-header-meta {
+      font-family: var(--font-mono);
+      font-size: 7.5pt;
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid var(--gold-primary);
+      padding: 3px 8px;
+      border-radius: 3px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .act-desc-box {
+      padding: 8px 14px;
+      font-size: 8.5pt;
+      color: var(--text-secondary);
+      background: #0B0E14;
+      border-top: 1px solid var(--border-subtle);
+      font-style: italic;
+    }
+
+    /* BLOCO DE CENA */
+    .scene-block {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .scene-header {
+      background: #111620;
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 4px solid var(--carmine-primary);
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .scene-title-left {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .scene-num-badge {
+      font-family: var(--font-mono);
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--carmine-light);
+      background: rgba(220, 38, 38, 0.12);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      padding: 2px 6px;
+      border-radius: 3px;
+      text-transform: uppercase;
+    }
+
+    .scene-name {
+      font-family: var(--font-display);
+      font-size: 11pt;
+      font-weight: 700;
+      color: #FFF;
+    }
+
+    .scene-tc-badge {
+      font-family: var(--font-mono);
+      font-size: 8pt;
+      color: var(--gold-primary);
+      font-weight: 700;
+    }
+
+    /* CARD DE CORTE */
+    .cuts-showcase-container {
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cut-card {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 12px;
+      background: #090D13;
+      border: 1px solid var(--border-subtle);
+      border-radius: 5px;
+      overflow: hidden;
+      padding: 8px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .cut-image-box {
+      width: 210px;
+      height: 118px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #000;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .cut-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cut-img-overlay {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      background: rgba(0, 0, 0, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 2px 5px;
+      border-radius: 2px;
+      font-family: var(--font-mono);
+      font-size: 6pt;
+      font-weight: 700;
+      color: #FFF;
+      letter-spacing: 0.5px;
+    }
+
+    .cut-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cut-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding-bottom: 3px;
+    }
+
+    .cut-tag {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--carmine-light);
+      background: rgba(220, 38, 38, 0.15);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    .cut-time-tag {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      color: var(--gold-light);
+    }
+
+    .cut-title-text {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #FFF;
+      margin-bottom: 3px;
+    }
+
+    .cut-narration {
+      font-size: 8.5pt;
+      color: #CBD5E1;
+      font-style: italic;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .cut-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 7pt;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 4px 6px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .cut-footer-pill {
+      color: var(--text-secondary);
+    }
+
+    .cut-footer-pill strong {
+      color: var(--gold-primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- CAPA DO DOSSIÊ -->
+    <div class="cover-page">
+      <div class="cover-top">
+        <div class="brand-badge">DOSSIÊ DE INVESTIGAÇÃO CORPORATIVA · EPISÓDIO 04</div>
+        <h1 class="cover-title">Netflix vs. Blockbuster: <span class="gold">A Soberba de US$ 50M</span></h1>
+        <p class="cover-subtitle">A Soberba de US$ 50 Milhões que Destruiu um Império</p>
+      </div>
+
+      <div class="cover-hero-image-wrap">
+        <img src="thumbnail_ep04_youtube.jpg" alt="Capa Oficial">
+      </div>
+
+      <div class="cover-stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Duração Prevista</div>
+          <div class="stat-val">14m 00s</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Atos Oficiais</div>
+          <div class="stat-val">5 Atos</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Cortes Auditados</div>
+          <div class="stat-val">32 Cortes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Ritmo de Retenção</div>
+          <div class="stat-val">8 a 15s</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATO 1 -->
+    <div class="act-separator">
+      <div class="act-cover-wrap">
+        <img src="producao/ep04/capas/capa_ato1.jpg" alt="Capa Ato 1">
+        <div class="act-cover-overlay">
+          <div class="act-header-title">ATO 1 · O GANCHO FATAL & A SALA DE DALLAS</div>
+          <div class="act-header-meta">⏱️ 00:00 — 02:45 · ANO: 2000</div>
+        </div>
+      </div>
+      <div class="act-desc-box">A reunião no 27º andar em Dallas, a oferta humilde de US$ 50 milhões e o deboche corporativo.</div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 01</span>
+          <span class="scene-name">A Reunião Que Custou 300 Bilhões</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 00:00 — 01:30</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c1_a -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_a.jpg" alt="A Sede do Império em Dallas">
+            <div class="cut-img-overlay">C1_A</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">ARQUIVO HISTÓRICO</span>
+                <span class="cut-time-tag">⏱️ 00:00 — 00:15 (15s)</span>
+              </div>
+              <div class="cut-title-text">A Sede do Império em Dallas</div>
+              <div class="cut-narration">"No início do outono do ano 2000, dois homens exaustos entraram em um arranha-céu espelhado em Dallas, no Texas. Eles haviam pegado um voo de madrugada na classe econômica vindos de São Francisco. Suas contas bancárias estavam no vermelho e a empresa deles sangrava quase sessenta milhões de dólares por ano no estouro da bolha pontocom."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Tilt-Up imponente revelando o arranha-céu espelhado de Dallas</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> SEDE DA BLOCKBUSTER · DALLAS, TEXAS (ANO 2000)</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Sintetizador grave, vento abafado de outono e eco de passos em mármore</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c1_b -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_b.jpg" alt="Marc Randolph & Reed Hastings">
+            <div class="cut-img-overlay">C1_B</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">OS DESAFIANTES</span>
+                <span class="cut-time-tag">⏱️ 00:15 — 00:30 (15s)</span>
+              </div>
+              <div class="cut-title-text">Marc Randolph & Reed Hastings</div>
+              <div class="cut-narration">"Seus nomes eram Reed Hastings e Marc Randolph. E a empresa se chamava Netflix. Do outro lado da mesa de mogno, cercado por assistentes e trajando um terno italiano impecável, estava John Antioco, o todo-poderoso CEO da Blockbuster."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Ken Burns: Zoom-In lento nos rostos tensos dos jovens fundadores</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REED HASTINGS & MARC RANDOLPH · FUNDADORES DA NETFLIX</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Mala de viagem batendo e som mecânico de portas de elevador</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c1_c -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_c.jpg" alt="John Antioco: O Titã do Varejo">
+            <div class="cut-img-overlay">C1_C</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O GIGANTE</span>
+                <span class="cut-time-tag">⏱️ 00:30 — 00:45 (15s)</span>
+              </div>
+              <div class="cut-title-text">John Antioco: O Titã do Varejo</div>
+              <div class="cut-narration">"A Blockbuster não era apenas uma empresa: era um colosso cultural global. Tinha mais de nove mil lojas espalhadas pelo planeta, sessenta e cinco milhões de clientes cadastrados e uma nova loja aberta no mundo a cada dezessete horas."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In lento destacando a postura imponente e o terno de alfaiataria</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> JOHN ANTIOCO · CEO GLOBAL DA BLOCKBUSTER INC.</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Caneta de ouro rabiscando e murmúrio de advogados em sala fechada</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c1_d -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_d.jpg" alt="A Reunião de Dallas: US$ 50 Milhões">
+            <div class="cut-img-overlay">C1_D</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">CONFRONTO DIRETO 50/50</span>
+                <span class="cut-time-tag">⏱️ 00:45 — 01:30 (45s)</span>
+              </div>
+              <div class="cut-title-text">A Reunião de Dallas: US$ 50 Milhões</div>
+              <div class="cut-narration">"Hastings respirou fundo e fez a proposta mais humilde da história do capitalismo: Ele venderia 100% da Netflix para a Blockbuster por apenas cinquenta milhões de dólares. Em troca, a Netflix cuidaria do site e da operação online, enquanto a Blockbuster reinaria nas ruas. John Antioco ouviu a proposta em silêncio. Seus lábios se curvaram em um sorriso debochado. E com a soberba típica dos impérios intocáveis, ele quase riu na cara dos fundadores e disparou: 'O nicho das pontocom é uma aberração passageira. Vocês não valem cinquenta milhões de dólares. A reunião acabou.'"</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Split-Screen oficial 50/50 com linha carmim e choque dramático</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REED HASTINGS (NETFLIX) VS. JOHN ANTIOCO (BLOCKBUSTER)</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Batimento cardíaco tenso com eco e choque de taças de vidro</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 02</span>
+          <span class="scene-name">A Ironia dos Números</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 01:30 — 02:45</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c1_e -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_e.jpg" alt="O Monopólio das 9.000 Lojas">
+            <div class="cut-img-overlay">C1_E</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">EXPANSÃO GLOBAL</span>
+                <span class="cut-time-tag">⏱️ 01:30 — 02:05 (35s)</span>
+              </div>
+              <div class="cut-title-text">O Monopólio das 9.000 Lojas</div>
+              <div class="cut-narration">"Vinte anos depois daquela gargalhada no Texas, o valor de mercado da Netflix ultrapassava trezentos bilhões de dólares, superando a Disney e a Comcast. A Blockbuster? Entrou em falência fraudulenta, acumulou mais de um bilhão de dólares em dívidas e fechou nove mil lojas, deixando apenas uma única unidade sobrevivente no meio do deserto do Oregon."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan lateral pelo letreiro azul e amarelo repleto de clientes</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REDE BLOCKBUSTER · 9.000 LOJAS E 65 MILHÕES DE CLIENTES</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Sino de porta de loja e ruído de caixas de fita sendo manuseadas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c1_f -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c1_f.jpg" alt="O Envelope Vermelho de Papel">
+            <div class="cut-img-overlay">C1_F</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A APOSTA INICIAL</span>
+                <span class="cut-time-tag">⏱️ 02:05 — 02:45 (40s)</span>
+              </div>
+              <div class="cut-title-text">O Envelope Vermelho de Papel</div>
+              <div class="cut-narration">"Esta não é apenas uma história sobre o avanço tecnológico. É a autópsia definitiva de como a arrogância corporativa financia a própria destruição. Bem-vindos ao Códice Corporativo."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In macro no envelope vermelho de correio com selo postal</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> NETFLIX DVD MAILER · O DESIGN QUE REVOLUCIONOU O CONSUMO</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Assinatura sonora oficial do Códice Corporativo com gongo grave</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ATO 2 -->
+    <div class="act-separator">
+      <div class="act-cover-wrap">
+        <img src="producao/ep04/capas/capa_ato2.jpg" alt="Capa Ato 2">
+        <div class="act-cover-overlay">
+          <div class="act-header-title">ATO 2 · O IMPÉRIO DA MULTA & O ENVELOPE VERMELHO</div>
+          <div class="act-header-meta">⏱️ 02:45 — 05:30 · PERÍODO: 1985 — 2002</div>
+        </div>
+      </div>
+      <div class="act-desc-box">A máquina predatória de Huizenga, os US$ 800 milhões em multas e o trauma dos US$ 40 por Apollo 13.</div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 01</span>
+          <span class="scene-name">A Máquina de Monopólio de Huizenga</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 02:45 — 04:00</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c2_a -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_a.jpg" alt="H. Wayne Huizenga: O Construtor">
+            <div class="cut-img-overlay">C2_A</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O CONSTRUTOR</span>
+                <span class="cut-time-tag">⏱️ 02:45 — 03:10 (25s)</span>
+              </div>
+              <div class="cut-title-text">H. Wayne Huizenga: O Construtor</div>
+              <div class="cut-narration">"Para entender a cegueira de Dallas, é preciso entender a magnitude da máquina que a Blockbuster construiu. Nos anos oitenta e noventa, o entretenimento caseiro era um caos de pequenas locadoras de bairro, com catálogos desorganizados e cópias pirateadas."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In lento com enquadramento Face-First respeitando headroom</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> H. WAYNE HUIZENGA · FUNDADOR DA WASTE MANAGEMENT & BLOCKBUSTER</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Trilha rítmica industrial anos 90 e cliques de computadores antigos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c2_b -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_b.jpg" alt="O Domínio das Megastores">
+            <div class="cut-img-overlay">C2_B</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">MÁQUINA INDUSTRIAL</span>
+                <span class="cut-time-tag">⏱️ 03:10 — 04:00 (50s)</span>
+              </div>
+              <div class="cut-title-text">O Domínio das Megastores</div>
+              <div class="cut-narration">"Wayne Huizenga, um veterano implacável que havia construído um império de coleta de lixo, comprou o controle da Blockbuster e aplicou a lógica industrial: Megastores iluminadas com milhares de fitas VHS, computadores com leitura de código de barras nas prateleiras e um monopólio implacável que comprou ou destruiu mais de vinte mil locadoras independentes nos Estados Unidos. Mas havia uma engrenagem oculta e perversa que sustentava essa montanha de dinheiro: As famigeradas multas por atraso."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan horizontal mostrando os corredores infinitos de fitas VHS</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REDE DE VAREJO BLOCKBUSTER · MAIS DE 20.000 LOCADORAS ELIMINADAS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Bipe contínuo de leitor de código de barras nas caixas plásticas</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 02</span>
+          <span class="scene-name">A Fita Apollo 13 & O Ódio à Multa</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 04:00 — 05:30</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c2_c -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_c.jpg" alt="A Fita Apollo 13 & A Multa de US$ 40">
+            <div class="cut-img-overlay">C2_C</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O TRAUMA FUNDADOR</span>
+                <span class="cut-time-tag">⏱️ 04:00 — 04:25 (25s)</span>
+              </div>
+              <div class="cut-title-text">A Fita Apollo 13 & A Multa de US$ 40</div>
+              <div class="cut-narration">"No modelo da Blockbuster, alugar uma fita custava cerca de três dólares. Mas se você esquecesse de devolver no domingo à noite, a multa cobrada era de um dólar por dia de atraso. Em 1997, Reed Hastings foi até uma loja devolver uma fita do filme Apollo 13. A fita estava seis semanas atrasada porque ele havia esquecido no porta-malas. No caixa, a penalidade anunciada: quarenta dólares."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Close macro no adesivo de penalidade da fita magnética</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> FITA VHS APOLLO 13 · ETIQUETA 'BE KIND, REWIND' & MULTA</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Som mecânico de fita rebobinando rápido com zumbido elétrico</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c2_d -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_d.jpg" alt="A Ideia da Mensalidade Sem Multas">
+            <div class="cut-img-overlay">C2_D</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O INSURGENTE</span>
+                <span class="cut-time-tag">⏱️ 04:25 — 04:45 (20s)</span>
+              </div>
+              <div class="cut-title-text">A Ideia da Mensalidade Sem Multas</div>
+              <div class="cut-narration">"Hastings pagou com um nó na garganta, humilhado. Enquanto dirigia para a academia, uma pergunta não saía de sua cabeça: 'Por que alugar um filme não funciona como a mensalidade de uma academia? Você paga um valor fixo por mês e assiste o quanto quiser, sem culpa e sem punição?'"</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In expressivo na face de Reed Hastings</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REED HASTINGS · A INSPIRAÇÃO NO MODELO DE ASSINATURA</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Batimento cardíaco e clique de ideia com sintetizador claro</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c2_e -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_e.jpg" alt="Marc Randolph: Arquitetura da Netflix">
+            <div class="cut-img-overlay">C2_E</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">ARQUITETURA DO PRODUTO</span>
+                <span class="cut-time-tag">⏱️ 04:45 — 05:00 (15s)</span>
+              </div>
+              <div class="cut-title-text">Marc Randolph: Arquitetura da Netflix</div>
+              <div class="cut-narration">"Ele ligou para o sócio Marc Randolph. Nascia a Netflix: sem multas, sem prazos de entrega e com entregas de discos DVD pelo correio dentro de icônicos envelopes de papel vermelho impermeável."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan suave em foto de arquivo dos fundadores no escritório modesto</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> MARC RANDOLPH · PRIMEIRO CEO E ESTRATEGISTA DA NETFLIX</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Teclado mecânico digitando linhas de código e cliques de mouse</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c2_f -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_f.jpg" alt="O Fim da Multa por Atraso">
+            <div class="cut-img-overlay">C2_F</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">RUPTURA DO MERCADO</span>
+                <span class="cut-time-tag">⏱️ 05:00 — 05:15 (15s)</span>
+              </div>
+              <div class="cut-title-text">O Fim da Multa por Atraso</div>
+              <div class="cut-narration">"O que Reed Hastings não sabia na época é que a Blockbuster jamais aceitaria mudar seu modelo por livre e espontânea vontade. Porque a empresa era literalmente viciada na punição dos seus próprios clientes."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In no selo 'No Late Fees' com iluminação vermelha</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> NO LATE FEES · O CONCEITO QUE DESTRUIU O MODELO ANTIGO</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Selo de carimbo metálico batendo com autoridade</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c2_g -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c2_g.jpg" alt="US$ 800 Milhões em Multas por Ano">
+            <div class="cut-img-overlay">C2_G</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A LINHA PERVERSA</span>
+                <span class="cut-time-tag">⏱️ 05:15 — 05:30 (15s)</span>
+              </div>
+              <div class="cut-title-text">US$ 800 Milhões em Multas por Ano</div>
+              <div class="cut-narration">"No final dos anos noventa, dezesseis por cento de todo o faturamento da Blockbuster vinha exclusivamente de multas por atraso. Eram mais de oitocentos milhões de dólares por ano de lucro puro gerado pelo ódio do consumidor. Era um castelo de cartas construído sobre o ressentimento popular."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan gráfico em dados contábeis com realce carmim de alerta</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> RECEITA DE MULTAS · 16% DO FATURAMENTO ANUAL DA BLOCKBUSTER</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Caixa registradora abrindo com som de moedas pesadas caindo</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ATO 3 -->
+    <div class="act-separator">
+      <div class="act-cover-wrap">
+        <img src="producao/ep04/capas/capa_ato3.jpg" alt="Capa Ato 3">
+        <div class="act-cover-overlay">
+          <div class="act-header-title">ATO 3 · A BATALHA DO 'TOTAL ACCESS' & CARL ICAHN</div>
+          <div class="act-header-meta">⏱️ 05:30 — 08:30 · PERÍODO: 2004 — 2007</div>
+        </div>
+      </div>
+      <div class="act-desc-box">O contra-ataque feroz que quase quebrou a Netflix, a fúria de Wall Street e a demissão de Antioco.</div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 01</span>
+          <span class="scene-name">O Contra-Ataque do Total Access</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 05:30 — 06:45</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c3_a -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_a.jpg" alt="Blockbuster Total Access: A Virada">
+            <div class="cut-img-overlay">C3_A</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A ARMA HÍBRIDA</span>
+                <span class="cut-time-tag">⏱️ 05:30 — 05:55 (25s)</span>
+              </div>
+              <div class="cut-title-text">Blockbuster Total Access: A Virada</div>
+              <div class="cut-narration">"Três anos após recusar a compra da Netflix por cinquenta milhões, John Antioco percebeu o erro colossal. A Netflix havia aberto capital na Nasdaq e os envelopes vermelhos já invadiam os lares de milhões de americanos. Antioco decidiu usar a única arma que a Netflix jamais teria: a capilaridade física das 9.000 lojas."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In agressivo em John Antioco anunciando o serviço</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> BLOCKBUSTER TOTAL ACCESS (2006) · INTEGRAÇÃO ONLINE E LOJAS FÍSICAS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Flashes de câmeras de jornalistas e murmúrios de analistas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c3_b -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_b.jpg" alt="A Troca Imediata no Balcão">
+            <div class="cut-img-overlay">C3_B</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O CERCO DA NETFLIX</span>
+                <span class="cut-time-tag">⏱️ 05:55 — 06:20 (25s)</span>
+              </div>
+              <div class="cut-title-text">A Troca Imediata no Balcão</div>
+              <div class="cut-narration">"Em 2006, ele lançou o Blockbuster Total Access: Você assinava o plano pela internet, recebia o DVD pelo correio e, quando terminava de assistir, podia entrar em qualquer loja da esquina, entregar o disco e sair com outro filme imediatamente na mão. Em poucos meses, o Total Access atraiu mais de dois milhões de novos assinantes."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan rápido pela fila de clientes trocando envelopes por filmes novos</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> DOIS MILHÕES DE ASSINANTES EM POUCOS MESES</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Som de discos sendo ejetados e passos rápidos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c3_c -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_c.jpg" alt="O Pânico em Los Gatos">
+            <div class="cut-img-overlay">C3_C</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">PÂNICO EM LOS GATOS</span>
+                <span class="cut-time-tag">⏱️ 06:20 — 06:45 (25s)</span>
+              </div>
+              <div class="cut-title-text">O Pânico em Los Gatos</div>
+              <div class="cut-narration">"Pela primeira vez desde a sua fundação, a Netflix começou a perder clientes líquidos semana após semana. Reed Hastings admitiria anos depois em sua biografia: 'Foi o momento mais aterrorizante da história da Netflix. A Blockbuster colocou todo o seu peso sobre nosso pescoço e nós quase quebramos.'"</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In tenso em Reed Hastings no quartel-general da Netflix</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> REED HASTINGS · 'O MOMENTO MAIS ATERRORIZANTE DA NOSSA HISTÓRIA'</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Batimento cardíaco acelerado e teclado sob tensão</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 02</span>
+          <span class="scene-name">A Fúria de Carl Icahn & O Homem do 7-Eleven</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 06:45 — 08:30</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c3_d -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_d.jpg" alt="Carl Icahn: O Invasor de Wall Street">
+            <div class="cut-img-overlay">C3_D</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A INTERVENÇÃO</span>
+                <span class="cut-time-tag">⏱️ 06:45 — 07:15 (30s)</span>
+              </div>
+              <div class="cut-title-text">Carl Icahn: O Invasor de Wall Street</div>
+              <div class="cut-narration">"A vitória da Blockbuster estava ao alcance das mãos. Mas então, a política interna e a ganância de Wall Street entraram em cena. Para fazer o Total Access vencer, Antioco havia extinguido as multas das lojas e investido duzentos milhões de dólares na estrutura digital. Para o investidor ativista Carl Icahn, aquilo era inaceitável."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Enquadramento Face-First com olhar austero sob iluminação dura</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CARL ICAHN · INVESTIDOR ATIVISTA BILIONÁRIO</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Burburinho na bolsa de Nova York e telefone antigo tocando</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c3_e -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_e.jpg" alt="Confronto no Conselho: Antioco vs. Icahn">
+            <div class="cut-img-overlay">C3_E</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">SPLIT-SCREEN 50/50</span>
+                <span class="cut-time-tag">⏱️ 07:15 — 07:45 (30s)</span>
+              </div>
+              <div class="cut-title-text">Confronto no Conselho: Antioco vs. Icahn</div>
+              <div class="cut-narration">"Icahn não entendia de tecnologia. Ele só enxergava o fluxo de caixa caindo no trimestre. Liderando uma revolta furiosa no conselho de administração, Icahn acusou Antioco de gastar dinheiro demais com uma fantasia digital e forçou a demissão sumária do CEO."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Split-Screen 50/50 com divisória carmim e badges individuais</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> JOHN ANTIOCO (EXPANSÃO DIGITAL) VS. CARL ICAHN (CORTE DE CUSTOS)</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Martelo de leilão batendo forte e papéis sendo rasgados</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c3_f -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_f.jpg" alt="Jim Keyes: A Visão do 7-Eleven">
+            <div class="cut-img-overlay">C3_F</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A VISÃO ANACRÔNICA</span>
+                <span class="cut-time-tag">⏱️ 07:45 — 08:10 (25s)</span>
+              </div>
+              <div class="cut-title-text">Jim Keyes: A Visão do 7-Eleven</div>
+              <div class="cut-narration">"No lugar de Antioco, Carl Icahn nomeou Jim Keyes, o ex-presidente da rede 7-Eleven. Keyes chegou a Dallas com a visão de um comerciante dos anos setenta: declarou que o futuro da Blockbuster não estava na internet, mas em vender pipocas, refrigerantes e doces nas lojas físicas."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In em Jim Keyes com enquadramento de retrato nítido</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> JIM KEYES · EX-CEO DA 7-ELEVEN NOMEADO POR ICAHN</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Pipoca estourando e campainha de caixa registradora de conveniência</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c3_g -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c3_g.jpg" alt="O Suicídio Estratégico">
+            <div class="cut-img-overlay">C3_G</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O RESPIRO DE HASTINGS</span>
+                <span class="cut-time-tag">⏱️ 08:10 — 08:30 (20s)</span>
+              </div>
+              <div class="cut-title-text">O Suicídio Estratégico</div>
+              <div class="cut-narration">"Keyes cancelou o orçamento do Total Access, reinstituiu taxas e chamou a Netflix de 'concorrente minúscula que nem fazia cócegas'. Na sede da Netflix, Hastings não conseguia acreditar no milagre que acabavam de receber: a Blockbuster acabava de puxar o próprio gatilho na própria têmpora."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan lateral por prateleiras de brinquedos em lojas vazias</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CANCELAMENTO DO TOTAL ACCESS E VOLTA DAS TAXAS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Som de tiro distante ecoando em sala vazia</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ATO 4 -->
+    <div class="act-separator">
+      <div class="act-cover-wrap">
+        <img src="producao/ep04/capas/capa_ato4.jpg" alt="Capa Ato 4">
+        <div class="act-cover-overlay">
+          <div class="act-header-title">ATO 4 · O PONTO DE NÃO-RETORNO & A FALÊNCIA</div>
+          <div class="act-header-meta">⏱️ 08:30 — 11:15 · PERÍODO: 2007 — 2010</div>
+        </div>
+      </div>
+      <div class="act-desc-box">O botão Watch Instantly, a sangria dos aluguéis e a falência de US$ 1 bilhão em Manhattan.</div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 01</span>
+          <span class="scene-name">O Botão Vermelho & A Hemorragia</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 08:30 — 10:00</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c4_a -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c4_a.jpg" alt="O Botão 'Watch Instantly' (2007)">
+            <div class="cut-img-overlay">C4_A</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O SALTO DIGITAL</span>
+                <span class="cut-time-tag">⏱️ 08:30 — 09:00 (30s)</span>
+              </div>
+              <div class="cut-title-text">O Botão 'Watch Instantly' (2007)</div>
+              <div class="cut-narration">"Enquanto a diretoria da Blockbuster decorava prateleiras com bichos de pelúcia, a Netflix dava o passo mais arriscado do século XXI. Em janeiro de 2007, Hastings liberou o streaming de filmes pela internet. O consumidor não queria alugar um plástico de 120 gramas: queria a história instantânea na tela da sua casa."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In na tela com cursor clicando no botão 'Watch Now'</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> STREAMING INSTANTÂNEO NETFLIX · O INÍCIO DA ERA DIGITAL</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Zumbido digital de conexão de fibra ótica e ruído de modem silenciado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c4_b -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c4_b.jpg" alt="A Âncora dos Aluguéis Comerciais">
+            <div class="cut-img-overlay">C4_B</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O PESO DA ESTRUTURA</span>
+                <span class="cut-time-tag">⏱️ 09:00 — 09:30 (30s)</span>
+              </div>
+              <div class="cut-title-text">A Âncora dos Aluguéis Comerciais</div>
+              <div class="cut-narration">"O modelo da Blockbuster tinha uma âncora de chumbo amarrada ao pescoço: contratos de aluguel comercial de longo prazo. Para manter nove mil lojas abertas, a empresa precisava pagar centenas de milhões de dólares todos os meses em aluguel, eletricidade e dezenas de milhares de balconistas. A Netflix operava com servidores na nuvem."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan noturno por vitrine deserta sob iluminação de postes</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CONTRATOS DE LONGO PRAZO · CENTENAS DE MILHÕES AO MÊS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Vento uivando por portas automáticas desligadas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c4_c -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c4_c.jpg" alt="A Crise de 2008 & O Crédito Fechado">
+            <div class="cut-img-overlay">C4_C</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">HEMORRAGIA FINANCEIRA</span>
+                <span class="cut-time-tag">⏱️ 09:30 — 10:00 (30s)</span>
+              </div>
+              <div class="cut-title-text">A Crise de 2008 & O Crédito Fechado</div>
+              <div class="cut-narration">"Quando a crise financeira global de 2008 estourou, a sangria virou hemorragia incontrolável. As dívidas acumuladas durante os anos de expansão desenfreada ultrapassaram um bilhão de dólares. E os bancos fecharam as portas."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan lento em gráficos de ações em queda livre</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> DÍVIDA ACUMULADA: ULTRAPASSANDO US$ 1 BILHÃO</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Trompetes graves dissonantes e alarme financeiro silencioso</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 02</span>
+          <span class="scene-name">O Colapso em Manhattan</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 10:00 — 11:15</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c4_d -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c4_d.jpg" alt="Falência: Chapter 11 (2010)">
+            <div class="cut-img-overlay">C4_D</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O COLAPSO OFICIAL</span>
+                <span class="cut-time-tag">⏱️ 10:00 — 10:40 (40s)</span>
+              </div>
+              <div class="cut-title-text">Falência: Chapter 11 (2010)</div>
+              <div class="cut-narration">"No dia vinte e três de setembro de 2010, exatamente dez anos após a reunião em que ridicularizou Reed Hastings, a Blockbuster protocolou o pedido oficial de falência sob o Capítulo 11 no tribunal de Manhattan. Com novecentos e sessenta e cinco milhões de dólares em dívidas e sem dinheiro para os estúdios de Hollywood, as lojas começaram a ser liquidadas em massa."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In no protocolo judicial de falência da Blockbuster Inc.</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CORTE FEDERAL DE MANHATTAN · US$ 965 MILHÕES EM DÍVIDAS VENCIDAS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Martelo judicial de madeira batendo e silêncio pesado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c4_e -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c4_e.jpg" alt="Liquidação Total de 9.000 Lojas">
+            <div class="cut-img-overlay">C4_E</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O FIM DE UMA ERA</span>
+                <span class="cut-time-tag">⏱️ 10:40 — 11:15 (35s)</span>
+              </div>
+              <div class="cut-title-text">Liquidação Total de 9.000 Lojas</div>
+              <div class="cut-narration">"Em cada esquina da América e do mundo, letreiros amarelos foram arrancados das fachadas e leiloados por centavos de dólar. A gigante que governara a cultura popular por um quarto de século estava morta."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan melancólico por letreiro sendo retirado por guindaste</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> LEILÃO DE ATIVOS · LETREIROS ARRANCADOS EM TODAS AS CIDADES</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Ruído de ferro retorcido e vento soprando poeira</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ATO 5 -->
+    <div class="act-separator">
+      <div class="act-cover-wrap">
+        <img src="producao/ep04/capas/capa_ato5.jpg" alt="Capa Ato 5">
+        <div class="act-cover-overlay">
+          <div class="act-header-title">ATO 5 · A ÚLTIMA LOJA DA TERRA & O CASO NAS TELAS</div>
+          <div class="act-header-meta">⏱️ 11:15 — 14:00 · PERÍODO: 2010 — PRESENTE</div>
+        </div>
+      </div>
+      <div class="act-desc-box">A lendária loja de Bend (Oregon), as obras audiovisuais e a lição definitiva sobre servir o cliente.</div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 01</span>
+          <span class="scene-name">A Resistência em Bend, Oregon</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 11:15 — 12:30</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c5_a -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_a.jpg" alt="A Última Blockbuster da Terra">
+            <div class="cut-img-overlay">C5_A</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">O SANTUÁRIO</span>
+                <span class="cut-time-tag">⏱️ 11:15 — 11:40 (25s)</span>
+              </div>
+              <div class="cut-title-text">A Última Blockbuster da Terra</div>
+              <div class="cut-narration">"Hoje, em todo o planeta Terra, resta apenas uma única loja com a placa oficial da Blockbuster. Ela fica na cidade de Bend, no estado do Oregon, a cerca de duzentos quilômetros de Portland."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Pan pelo letreiro azul e amarelo iluminado na noite de Oregon</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> BEND, OREGON · A ÚLTIMA LOJA OFICIAL SOBREVIVENTE NO PLANETA</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Violão solo melancólico e suave campainha de porta abrindo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c5_b -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_b.jpg" alt="Sandi Harding & A Nostalgia Viva">
+            <div class="cut-img-overlay">C5_B</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">NOSTALGIA GLOBAL</span>
+                <span class="cut-time-tag">⏱️ 11:40 — 12:05 (25s)</span>
+              </div>
+              <div class="cut-title-text">Sandi Harding & A Nostalgia Viva</div>
+              <div class="cut-narration">"Gerenciada com amor incondicional por Sandi Harding e sua família, a loja se transformou em uma meca de peregrinação turística global. Viajantes de todas as partes do mundo vão até lá apenas para sentir o cheiro do carpete com plástico e ouvir o estalo de abrir uma caixa de DVD."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-In suave nas prateleiras com caixas de DVD originais</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> SANDI HARDING · A GERENTE QUE MANTEVE A HISTÓRIA VIVA</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Estalo plástico inconfundível de caixa de DVD sendo aberta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c5_c -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_c.jpg" alt="O Cartão Azul e Amarelo">
+            <div class="cut-img-overlay">C5_C</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">ARQUIVO HISTÓRICO</span>
+                <span class="cut-time-tag">⏱️ 12:05 — 12:30 (25s)</span>
+              </div>
+              <div class="cut-title-text">O Cartão Azul e Amarelo</div>
+              <div class="cut-narration">"É o túmulo nostálgico de uma era analógica que nunca mais voltará. Uma lembrança palpável de quando as noites de sexta-feira eram decididas andando pelos corredores."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Close macro no cartão azul e amarelo com código de barras</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CARTÃO DE ASSOCIADO BLOCKBUSTER · RELÍQUIA DA CULTURA POP</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Passar de cartão magnético antigo com bipe agradável</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scene-block">
+      <div class="scene-header">
+        <div class="scene-title-left">
+          <span class="scene-num-badge">CENA 02</span>
+          <span class="scene-name">O Caso nas Telas & O Códice da Soberba</span>
+        </div>
+        <span class="scene-tc-badge">⏱️ 12:30 — 14:00</span>
+      </div>
+      <div class="cuts-showcase-container">
+
+        <!-- CORTE c5_d -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_d.jpg" alt="Pôster Oficial: The Last Blockbuster (2020)">
+            <div class="cut-img-overlay">C5_D</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">REFERÊNCIA CINEMATOGRÁFICA</span>
+                <span class="cut-time-tag">⏱️ 12:30 — 12:50 (20s)</span>
+              </div>
+              <div class="cut-title-text">Pôster Oficial: The Last Blockbuster (2020)</div>
+              <div class="cut-narration">"A derrocada da Blockbuster foi tão emblemática que virou tema central da cultura pop: No premiado documentário 'The Last Blockbuster', lançado em 2020, o público acompanha a batalha comovente e divertida da equipe de Bend para manter as portas abertas, com depoimentos de Kevin Smith e executivos da época."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Ken Burns suave pelo pôster oficial destacando a fita amarela e Bend</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> DOCUMENTÁRIO: THE LAST BLOCKBUSTER (2020) · PÔSTER OFICIAL</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Trilha sonora moderna de documentário com sintetizador elegante</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c5_e -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_e.jpg" alt="Pôster Oficial: Série 'Blockbuster' (Netflix, 2022)">
+            <div class="cut-img-overlay">C5_E</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">REFERÊNCIA AUDIOVISUAL</span>
+                <span class="cut-time-tag">⏱️ 12:50 — 13:15 (25s)</span>
+              </div>
+              <div class="cut-title-text">Pôster Oficial: Série 'Blockbuster' (Netflix, 2022)</div>
+              <div class="cut-narration">"E em 2022, o destino completou sua vingança mais irônica: A própria Netflix produziu e lançou uma série de comédia chamada 'Blockbuster', estrelada por Randall Park. A empresa que um dia foi rejeitada por cinquenta milhões agora transformava a carcaça da rival em entretenimento para duzentos e setenta milhões de assinantes."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Ken Burns destacando o logo da série e o elenco estelar</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> SÉRIE ORIGINAL NETFLIX: BLOCKBUSTER (2022) · PÔSTER OFICIAL</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Vinheta clássica 'Tudum' da Netflix e risada cômica sutil</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c5_f -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_f.jpg" alt="A Fita Magnética em Ruínas">
+            <div class="cut-img-overlay">C5_F</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">A LIÇÃO MORAL</span>
+                <span class="cut-time-tag">⏱️ 13:15 — 13:35 (20s)</span>
+              </div>
+              <div class="cut-title-text">A Fita Magnética em Ruínas</div>
+              <div class="cut-narration">"A história de Netflix contra Blockbuster é a lição definitiva sobre empatia e respeito ao consumidor: O modelo de negócios que vive de punir, multar e extorquir seu próprio cliente está fatalmente condenado a ser destruído pelo primeiro competidor que decidir servi-lo com dignidade."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Zoom-Out dramático da fita magnética desfiando sob luz dourada</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> A SOBERBA FINANCIA SUA PRÓPRIA DERROTA</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Assinatura sonora oficial do Códice Corporativo com gongo imponente</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CORTE c5_g -->
+        <div class="cut-card">
+          <div class="cut-image-box">
+            <img src="producao/ep04/imagens/c5_g.jpg" alt="Códice Corporativo: Dossiê Concluído">
+            <div class="cut-img-overlay">C5_G</div>
+          </div>
+          <div class="cut-content">
+            <div>
+              <div class="cut-header">
+                <span class="cut-tag">ENCERRAMENTO OFICIAL</span>
+                <span class="cut-time-tag">⏱️ 13:35 — 14:00 (25s)</span>
+              </div>
+              <div class="cut-title-text">Códice Corporativo: Dossiê Concluído</div>
+              <div class="cut-narration">"A soberba executiva constrói arranha-céus em Dallas. Mas a história é escrita por quem sabe ouvir o sussurro do futuro. Dossiê concluído. Este é o Códice Corporativo. Inscreva-se e decifre os bastidores do poder toda semana."</div>
+            </div>
+            <div class="cut-footer">
+              <span class="cut-footer-pill">🎥 <strong>Câmera:</strong> Capa oficial de conclusão e CTA do canal</span>
+              <span class="cut-footer-pill">🏷️ <strong>HUD:</strong> CÓDICE CORPORATIVO · ONDE OS IMPÉRIOS SÃO DESVENDADOS</span>
+              <span class="cut-footer-pill">🎧 <strong>SFX:</strong> Gongo grave oficial e fechamento da trilha orquestral</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

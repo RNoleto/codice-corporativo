@@ -1,0 +1,37 @@
+{
+  "ep10_folder": "https://drive.google.com/drive/folders/1JSPX_9rkrxkDgaAFhoht_bVqg4Jh0Bkt",
+  "capas_folder": "https://drive.google.com/drive/folders/1ALloWob4v9RS7AFN7VXKctiw40nb-hXW",
+  "thumbnails_folder": "https://drive.google.com/drive/folders/13VZZKVG5p4vwfFK9EYk6EeerwCMDsy4x",
+  "capas": {
+    "capa_ato1.jpg": "https://drive.google.com/file/d/1YH63cJPVWEtLeIXd5ISQbc6VNIkPzrtX/view?usp=drivesdk",
+    "capa_ato2.jpg": "https://drive.google.com/file/d/1JcZu5QLkZZ6LwF9Q7JBsOsG49WIZXaLj/view?usp=drivesdk",
+    "capa_ato3.jpg": "https://drive.google.com/file/d/1Y-VT3JVF7VjwD9Obe8sRZTdPVAG128qE/view?usp=drivesdk",
+    "capa_ato4.jpg": "https://drive.google.com/file/d/1VGXjQk9aRAL7h2lKTObZMMO2fy57SeHw/view?usp=drivesdk",
+    "capa_ato5.jpg": "https://drive.google.com/file/d/1XARKHjtN7GhqaW2BMGejXJ3WAbH-HjEd/view?usp=drivesdk",
+    "capa_oficial.jpg": "https://drive.google.com/file/d/12b929By0gGno_6VfOS7ldempyViOPwIw/view?usp=drivesdk",
+    "hero_gucci.jpg": "https://drive.google.com/file/d/1PpLiof4fYW5QMTjGZo7I2DFUr55vsLex/view?usp=drivesdk",
+    "sheet_capas_atos_ep10.jpg": "https://drive.google.com/file/d/1fqsUYPWD5lmo1t_GrOGzuB2hJeTx52qk/view?usp=drivesdk",
+    "tela_final_outro.jpg": "https://drive.google.com/file/d/1UQPGQTZMjM8ZgtM-5zVrjxgHG1lRLjWl/view?usp=drivesdk"
+  },
+  "thumbnails": {
+    "01_Thumbnail_OpcaoB_Dossie_Ep10.jpg": "https://drive.google.com/file/d/1K6AD4_JITPS6VgqV6QVHP3_ZptdPvnJR/view?usp=drivesdk",
+    "02_Thumbnail_OpcaoA_Confronto_Ep10.jpg": "https://drive.google.com/file/d/14RuzK1pX8npnpVzO_Dvkkky1pd8LV0HP/view?usp=drivesdk",
+    "03_Thumbnail_OpcaoC_Crime_Milao_Ep10.jpg": "https://drive.google.com/file/d/1eRbJSQMHoPwDBHP2taXXbRxNDR1Vo7rN/view?usp=drivesdk",
+    "sheet_thumbnails_ep10.jpg": "https://drive.google.com/file/d/1HaVEpx8bIN4tRSuNXqVZfaEIvkWwKTr5/view?usp=drivesdk",
+    "thumbnail_ep10_youtube.jpg": "https://drive.google.com/file/d/1WsSwc_XSjFEmIJMTVE2qMSN32a2YLM1g/view?usp=drivesdk"
+  },
+  "imagens_folder": "https://drive.google.com/drive/folders/11TlQi0byJ9hJQMV3LoCeQGYVQlh0dbeb",
+  "imagens_count": 47,
+  "shorts_folder": "https://drive.google.com/drive/folders/1Ihb_lFVg8SZTW2pv_OeIyOaidNFfaPnt",
+  "short_video": "https://drive.google.com/file/d/18owmuccfTkoc0tKTl6Zn4Fyda78Jg4rH/view?usp=drivesdk",
+  "short_cover": "https://drive.google.com/file/d/1FKL24O_Fnl4gMuLwN2QtMeslTspjwNuz/view?usp=drivesdk",
+  "videos_folder": "https://drive.google.com/drive/folders/1h2yPudN1vRgJ6pqQXQiVsRSVFdTti4mN",
+  "master_video": "https://drive.google.com/file/d/11laiR8q9O-MO5xDxIFgL_Dkvz1jeKR7Q/view?usp=drivesdk",
+  "acts": {
+    "Ato_1_O_Couro_e_a_Forja.mp4": "https://drive.google.com/file/d/1MoAijgxGGFlxXvcVpfaJSF9GoKjv-n4A/view?usp=drivesdk",
+    "Ato_2_O_Imperio_da_5a_Avenida.mp4": "https://drive.google.com/file/d/1p8lJuL2i4m6NGgVxBuqe1coRQ8i5NtJq/view?usp=drivesdk",
+    "Ato_3_O_Filho_que_Traiu_o_Pai.mp4": "https://drive.google.com/file/d/1recz_hG08WsturwKuQVf5SXT5ddbKJvW/view?usp=drivesdk",
+    "Ato_4_O_Ultimo_Golpe_de_Maurizio.mp4": "https://drive.google.com/file/d/1J8Kzp-WCeJY3WhoLH2KVJpciXqAMU9Eg/view?usp=drivesdk",
+    "Ato_5_Quatro_Tiros_na_Via_Palestro.mp4": "https://drive.google.com/file/d/1Rc3CoL7bklq0_HN38GgoRt4bXDkv3XFl/view?usp=drivesdk"
+  }
+}

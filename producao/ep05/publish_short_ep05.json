@@ -1,0 +1,19 @@
+{
+  "ep": "ep05",
+  "targets": {
+    "short": {
+      "file": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube\\codice-corporativo\\producao\\ep05\\shorts\\Short_Ep05_Hack_GTA6_9x16.mp4",
+      "drive": {
+        "folder_link": "https://drive.google.com/drive/folders/15ZSNNUVfduEzJ7BGjh_Ie0tFczJQLC8O",
+        "file_link": "https://drive.google.com/file/d/1zDnn_UhPFECHAOn7xMKoD7uqDbqS53Fr/view?usp=drivesdk"
+      },
+      "youtube": {
+        "video_id": "_1pP_KOYoJA",
+        "url": "https://youtu.be/_1pP_KOYoJA",
+        "studio_url": "https://studio.youtube.com/video/_1pP_KOYoJA/edit",
+        "publish_at": "2026-11-30T15:00:00Z",
+        "scheduled_brt": "30/11/2026 às 12:00 BRT"
+      }
+    }
+  }
+}

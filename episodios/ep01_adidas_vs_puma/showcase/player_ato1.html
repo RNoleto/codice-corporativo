@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preview Oficial · Códice Corporativo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #DC2626; /* Vermelho Carimbo Confidencial */
+    --gold-dim: rgba(220, 38, 38, 0.2);
+    --bg-onyx: #090C10;
+    --bg-card: #0E131A;
+    --border: rgba(220, 38, 38, 0.35);
+    --text-white: #F8FAFC;
+    --text-muted: #94A3B8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px;
+    background: var(--bg-onyx);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .header {
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+  }
+  h1 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+  }
+  .act-switcher {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 16px;
+  }
+  .act-btn {
+    flex: 1;
+    background: #141A23;
+    border: 1px solid rgba(220, 38, 38, 0.25);
+    color: var(--text-muted);
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+  }
+  .act-btn:hover {
+    border-color: var(--gold);
+    color: var(--text-white);
+    background: #19212D;
+  }
+  .act-btn.active {
+    background: rgba(220, 38, 38, 0.15);
+    border-color: var(--gold);
+    color: #EF4444;
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.2);
+  }
+  .badge {
+    background: rgba(220, 38, 38, 0.15);
+    color: #EF4444;
+    border: 1px solid var(--gold);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+  }
+  .video-container {
+    width: 100%;
+    max-width: 1000px;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.9);
+    border: 1px solid var(--border);
+  }
+  video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .details {
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--gold);
+    border-radius: 6px;
+    padding: 18px 24px;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+  .details strong {
+    color: var(--text-white);
+  }
+  .details a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+  .details a:hover {
+    text-decoration: underline;
+  }
+  ul {
+    margin: 10px 0 0;
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1 id="player-title">CÓDICE CORPORATIVO · ATO 1</h1>
+  <span class="badge" id="player-badge">1080p · 24fps · ÁUDIO MASTER</span>
+</div>
+
+<div class="act-switcher">
+  <button class="act-btn active" id="btn-master" onclick="switchAct('master')" style="border-color: var(--gold); background: rgba(220, 38, 38, 0.2);">
+    <span>⭐ EPISÓDIO COMPLETO (16 MIN)</span>
+    <span class="badge" style="background: var(--gold); color: #fff;">MASTER FINAL</span>
+  </button>
+  <button class="act-btn" id="btn-ato1" onclick="switchAct(1)">
+    <span>🎬 Ato 1</span>
+    <span class="badge">01m37s</span>
+  </button>
+  <button class="act-btn" id="btn-ato2" onclick="switchAct(2)">
+    <span>⚡ Ato 2</span>
+    <span class="badge">03m24s</span>
+  </button>
+  <button class="act-btn" id="btn-ato3" onclick="switchAct(3)">
+    <span>🔥 Ato 3</span>
+    <span class="badge">03m45s</span>
+  </button>
+  <button class="act-btn" id="btn-ato4" onclick="switchAct(4)">
+    <span>🌍 Ato 4</span>
+    <span class="badge">04m19s</span>
+  </button>
+  <button class="act-btn" id="btn-ato5" onclick="switchAct(5)">
+    <span>🏛️ Ato 5</span>
+    <span class="badge">02m52s</span>
+  </button>
+</div>
+
+<div class="video-container">
+  <video id="main-video" controls autoplay>
+    <source id="video-source" src="video_ato1_adidas_vs_puma.mp4?v=3" type="video/mp4">
+    Seu navegador não suporta a reprodução deste vídeo.
+  </video>
+</div>
+
+<div class="details" id="details-box">
+  <!-- Conteúdo dinâmico preenchido pelo JS -->
+</div>
+
+<script>
+  const acts = {
+    1: {
+      title: "CÓDICE CORPORATIVO · ATO 1 (EDIÇÃO VERMELHO CONFIDENCIAL)",
+      file: "video_ato1_adidas_vs_puma.mp4?v=" + Date.now(),
+      html: `
+        <strong>🎬 Ajustes Aplicados no Ato 1 (Nova Identidade Visual & Capa Dossiê):</strong>
+        <ul>
+          <li><strong>Capa do Dossiê Investigativo (Cena 05-B):</strong> Mesa rústica de investigação sob luz de luminária vintage, com dossiê aberto, o carimbo oficial em vermelho carmim <em>CONFIDENCIAL · CÓDICE CORPORATIVO · ARQUIVO 001</em>, fotografias históricas interligadas por fios vermelhos, patentes técnicas de calçados de 1924 com cravos de aço, anotações de época e moldura tática vermelha.</li>
+          <li><strong>Paleta Oficial Carmim & Ônix:</strong> Todos os HUDs de dados históricos, badges de anomalia, divisores e lower thirds atualizados do antigo dourado para o <em>Vermelho Carimbo Confidencial (#DC2626)</em> e <em>Escarlate Alerta (#FCA5A5)</em>.</li>
+          <li><strong>Split-Screen Rio Aurach:</strong> Linha divisória em vermelho tático e tags territoriais (Norte / Sul) perfeitamente integradas à nova direção de arte.</li>
+          <li><strong>Barra Preta Removida:</strong> O topo do vídeo não possui mais faixa escura retangular; a imagem cinematográfica preenche 100% da tela 1920x1080.</li>
+        </ul>
+      `
+    },
+    2: {
+      title: "CÓDICE CORPORATIVO · ATO 2 (EDIÇÃO VERMELHO CONFIDENCIAL)",
+      file: "video_ato2_adidas_vs_puma.mp4?v=" + Date.now(),
+      html: `
+        <strong>⚡ Destaques do Ato 2 (A Gênese & A Audácia de Berlim - Nova Identidade Vermelha):</strong>
+        <ul>
+          <li><strong>Capa Cinematográfica de Abertura (0 a 3.5s):</strong> Re-estilizada com a moldura tática em <em>Vermelho Carimbo (#DC2626)</em>, tipografia clássica e impacto sonoro sub-bass na entrada.</li>
+          <li><strong>HUDs e Lower Thirds Vermelho Dossiê:</strong> Cards translúcidos em glassmorphism ônix com acentos carmim, tags em escarlate alerta e dados cronológicos em branco platina.</li>
+          <li><strong>Rostos Perfeitamente Enquadrados (Cenas 02 e 03):</strong> Ancoragem superior em Adolf e Rudolf Dassler, preservando expressividade e headroom sem cortes faciais.</li>
+          <li><strong>Acervo Histórico de Altíssima Resolução:</strong> Fotografias reais do <em>Bundesarchiv</em> e foto em ultra-definição das sapatilhas autênticas de Jesse Owens com cravos de aço.</li>
+          <li><strong>Mixagem Sonora Dupla:</strong> Narração pontual combinada com drone sombrio investigativo e sub-bass na abertura.</li>
+        </ul>
+      `
+    },
+    3: {
+      title: "CÓDICE CORPORATIVO · ATO 3 (A FALHA OCULTA & O INCÊNDIO DA GUERRA)",
+      file: "video_ato3_adidas_vs_puma.mp4?v=" + Date.now(),
+      html: `
+        <strong>🔥 Destaques do Ato 3 (A Falha Oculta, O Bunker, O Panzerschreck & A Cisão de 1948):</strong>
+        <ul>
+          <li><strong>Capa do Capítulo 03 (0 a 3.5s):</strong> Pintura cinematográfica dos irmãos Dassler costas-a-costas na fábrica de guerra, sirenes antiaéreas e moldura em <em>Vermelho Confidencial (#DC2626)</em> com impacto de sub-bass.</li>
+          <li><strong>Cena 01 (A Mansão em 1939):</strong> Conflito frio entre Käthe e Friedl, bilhetes ríspidos e os irmãos isolados em suas mesas.</li>
+          <li><strong>Cena 02 (O Abrigo Antiaéreo de 1943):</strong> Tensão claustrofóbica sob bombardeio da RAF, lâmpada trêmula e o insulto fatal que encerrou a fraternidade.</li>
+          <li><strong>Cena 03 (Panzerschreck & Guerra Total):</strong> Prensas da fábrica convertidas para foguetes antitanque; Rudi convocado para o front polonês e Adi poupado.</li>
+          <li><strong>Cena 04 (Hammelburg & Tribunais dos EUA):</strong> Rudolf prisioneiro de guerra delatado e acusando o irmão nas audiências de desnazificação de 1946.</li>
+          <li><strong>Cena 05 (A Grande Partilha de 1948):</strong> Máquinas serradas ao meio, operários escolhendo lados e a fundação de Puma (Norte) e Adidas (Sul).</li>
+        </ul>
+      `
+    },
+    4: {
+      title: "CÓDICE CORPORATIVO · ATO 4 (O CASTELO DESMORONA & AS GUERRAS GLOBAIS)",
+      file: "video_ato4_adidas_vs_puma.mp4?v=" + Date.now(),
+      html: `
+        <strong>🌍 Destaques do Ato 4 (O Apartheid dos Sapatos, O Milagre de Berna & A Traição do Pacto Pelé):</strong>
+        <ul>
+          <li><strong>Capa do Capítulo 04 (0 a 3.5s):</strong> Composição épica dividida (Berna 1954 sob dilúvio vs. México 1970 solar), moldura tática em <em>Vermelho Carimbo (#DC2626)</em> e impacto de sub-bass.</li>
+          <li><strong>Cena 01 (O Apartheid dos Sapatos):</strong> Herzogenaurach fatiada ao meio; pedestres de pescoços dobrados olhando apenas para os pés; tabernas rivais Bäcker e Krone.</li>
+          <li><strong>Cena 02 (A Soberba de Rudi & O Acordo com Adi):</strong> Rudolf expulsa o técnico Sepp Herberger; Adi fecha o acordo e oferece-se como roupeiro oficial com a invenção secreta.</li>
+          <li><strong>Cena 03 (O Dilúvio de Berna 1954):</strong> Final da Copa no Estádio Wankdorf; o gramado transformado em pântano de lama contra a temível Hungria de Puskás.</li>
+          <li><strong>Cena 04 (O Milagre de Berna & A Chave de Boca):</strong> Adi no vestiário parafusando travas longas de aço; a virada épica (3x2) e a consolidação mundial da Adidas.</li>
+          <li><strong>Cena 05 (A Segunda Geração & O Pacto Pelé):</strong> Horst Dassler vs. Armin Dassler; espionagem em hotéis europeus e o armistício formal para impedir a falência em leilão.</li>
+          <li><strong>Cena 06 (A Traição de Guadalajara & A Chuteira do Rei):</strong> A quebra do pacto por Armin Dassler; Pelé amarrando a Puma King no círculo central com close de 10s para 500 milhões de telespectadores.</li>
+        </ul>
+      `
+    },
+    5: {
+      title: "CÓDICE CORPORATIVO · ATO 5 (A RUÍNA PESSOAL, O CASO NAS TELAS & A LIÇÃO MORAL)",
+      file: "video_ato5_adidas_vs_puma.mp4?v=" + Date.now(),
+      html: `
+        <strong>🏛️ Destaques do Ato 5 (O Desfecho, Túmulos Opostos, O Filme de 2016 & A Lição Moral):</strong>
+        <ul>
+          <li><strong>Capa do Capítulo 05 (0 a 3.5s):</strong> Sepulturas fúnebres de mármore sob névoa ao crepúsculo, moldura em <em>Vermelho Carimbo Confidencial (#DC2626)</em> e estrondo sub-bass.</li>
+          <li><strong>Cena 01 (A Morte Sem Perdão):</strong> Rudolf morre em 1974; Adolf morre em 1978. Túmulos situados nos extremos opostos do cemitério municipal de Herzogenaurach.</li>
+          <li><strong>Cena 02 (A Perda do Império Familiar & A Paz de 2009):</strong> Conflitos de herança forçam a venda das duas marcas na bolsa de Frankfurt; o histórico amistoso da ONU em 2009 unindo funcionários de ambas as empresas.</li>
+          <li><strong>Cena 03 (O Caso nas Telas):</strong> O filme alemão de 2016 <em>Duelo de Irmãos (Duell der Brüder)</em>, dirigido por Oliver Dommenget, e o livro investigativo <em>Sneaker Wars</em> de Barbara Smit.</li>
+          <li><strong>Cena 04 (A Lição Moral do Códice):</strong> O alto preço pessoal do ódio fraternal; o império que sobreviveu à destruição da própria família; conclusão do Dossiê 001.</li>
+        </ul>
+      `
+    },
+    master: {
+      title: "CÓDICE CORPORATIVO · EPISÓDIO 01 COMPLETO (A GUERRA DOS IRMÃOS DASSLER)",
+      file: "episodio01_master_completo.mp4?v=" + Date.now(),
+      html: `
+        <strong>⭐ VÍDEO MASTER COMPLETO · 15 MINUTOS E 56 SEGUNDOS (5 ATOS CONTÍNUOS):</strong>
+        <p>Montagem final unificada para lançamento oficial no YouTube com todos os atos perfeitamente conectados.</p>
+        <ul>
+          <li><strong>00:00 — 01:37:</strong> Ato 1: O Gancho Fatal & O Cemitério de Herzogenaurach</li>
+          <li><strong>01:37 — 05:01:</strong> Ato 2: A Gênese & A Audácia de Berlim (Jesse Owens 1936)</li>
+          <li><strong>05:01 — 08:45:</strong> Ato 3: A Fratura da Guerra, O Bunker & A Cisão de 1948</li>
+          <li><strong>08:45 — 13:04:</strong> Ato 4: Guerras Globais, O Milagre de Berna 1954 & A Traição do Pacto Pelé 1970</li>
+          <li><strong>13:04 — 15:56:</strong> Ato 5: A Ruína Pessoal, O Caso nas Telas (Filme 2016) & A Lição Moral</li>
+        </ul>
+      `
+    }
+  };
+
+  function switchAct(actNum) {
+    const data = acts[actNum];
+    document.getElementById('player-title').textContent = data.title;
+    document.getElementById('btn-master').classList.toggle('active', actNum === 'master');
+    document.getElementById('btn-ato1').classList.toggle('active', actNum === 1);
+    document.getElementById('btn-ato2').classList.toggle('active', actNum === 2);
+    document.getElementById('btn-ato3').classList.toggle('active', actNum === 3);
+    document.getElementById('btn-ato4').classList.toggle('active', actNum === 4);
+    document.getElementById('btn-ato5').classList.toggle('active', actNum === 5);
+    
+    const video = document.getElementById('main-video');
+    const source = document.getElementById('video-source');
+    source.src = data.file;
+    video.load();
+    video.play().catch(e => console.log('Autoplay prevenido:', e));
+    
+    document.getElementById('details-box').innerHTML = data.html;
+  }
+
+  // Inicializar com o Episódio Master Completo para conferência imediata
+  switchAct('master');
+</script>
+
+</body>
+</html>

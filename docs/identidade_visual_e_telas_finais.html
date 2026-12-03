@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Códice Corporativo · Validador Oficial de Telas Finais (End Screen) & Capa de Abertura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #070709;
+            --bg-surface: #0E0E12;
+            --bg-card: #14141B;
+            --border-subtle: #24242F;
+            --border-highlight: #3F3F50;
+            --carmine-primary: #DC2626;
+            --carmine-glow: rgba(220, 38, 38, 0.35);
+            --amber-gold: #EAB308;
+            --amber-glow: rgba(234, 179, 8, 0.35);
+            --emerald-green: #10B981;
+            --cyan-accent: #06B6D4;
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+            --text-muted: #64748B;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg-base); color: var(--text-primary); font-family: 'Inter', sans-serif; padding: 2.5rem 1.5rem; line-height: 1.5; }
+        .container { max-width: 1400px; margin: 0 auto; }
+
+        /* HEADER */
+        header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 1.5rem; }
+        .badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(220,38,38,0.18); border: 1px solid var(--carmine-primary); color: #FCA5A5; padding: 4px 12px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 700; border-radius: 4px; margin-bottom: 0.8rem; text-transform: uppercase; }
+        h1 { font-family: 'Cinzel', serif; font-size: 2.3rem; color: #FFF; margin-bottom: 0.4rem; letter-spacing: -0.5px; }
+        h1 span { color: var(--carmine-primary); text-shadow: 0 0 16px var(--carmine-glow); }
+        p.desc { color: var(--text-secondary); max-width: 950px; font-size: 0.95rem; }
+
+        /* STRATEGY BANNER */
+        .strategy-box { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-left: 4px solid var(--amber-gold); padding: 1.5rem 1.8rem; border-radius: 0 8px 8px 0; margin-bottom: 2.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+        .strategy-box h3 { font-family: 'Cinzel', serif; font-size: 1.25rem; margin-bottom: 0.6rem; color: #FFF; display: flex; align-items: center; gap: 8px; }
+        .strategy-box p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.8rem; }
+        .strategy-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+        .pill-card { background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 1rem 1.2rem; border-radius: 6px; }
+        .pill-card h4 { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--amber-gold); margin-bottom: 0.4rem; display: flex; align-items: center; gap: 6px; }
+        .pill-card p { font-size: 0.85rem; color: var(--text-secondary); margin: 0; line-height: 1.45; }
+
+        /* INTERACTIVE SIMULATOR SECTION */
+        .section-title { font-family: 'Cinzel', serif; font-size: 1.6rem; color: #FFF; margin-bottom: 0.8rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+        .controls-toolbar { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+        .btn-toggle { background: var(--bg-card); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; padding: 7px 14px; border-radius: 6px; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 6px; user-select: none; }
+        .btn-toggle:hover { background: #1C1C26; color: #FFF; border-color: var(--border-highlight); }
+        .btn-toggle.active { background: rgba(220, 38, 38, 0.2); border-color: var(--carmine-primary); color: #FCA5A5; font-weight: 600; box-shadow: 0 0 10px rgba(220,38,38,0.3); }
+        .btn-toggle.active-gold { background: rgba(234, 179, 8, 0.2); border-color: var(--amber-gold); color: #FEF08A; font-weight: 600; box-shadow: 0 0 10px rgba(234,179,8,0.3); }
+
+        /* VIEWPORT WRAPPER (16:9 STRICT) */
+        .viewport-container { position: relative; width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; border: 1px solid var(--border-highlight); box-shadow: 0 12px 36px rgba(0,0,0,0.7); margin-bottom: 2rem; }
+        .base-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+
+        /* OVERLAY 1: SAFE AREA BOUNDARIES */
+        .layer-safe-area { position: absolute; inset: 0; z-index: 10; pointer-events: none; display: none; }
+        .layer-safe-area.visible { display: block; }
+        .safe-box { position: absolute; left: 5.2%; top: 5.5%; width: 89.6%; height: 86%; border: 2px dashed rgba(6, 182, 212, 0.7); box-shadow: inset 0 0 20px rgba(6, 182, 212, 0.15); }
+        .safe-tag { position: absolute; top: -12px; left: 16px; background: #06B6D4; color: #000; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 3px; }
+
+        /* ELEMENT BOUNDARIES */
+        .guide-box { position: absolute; border: 1px dashed rgba(234, 179, 8, 0.9); background: rgba(234, 179, 8, 0.08); display: flex; align-items: flex-start; justify-content: space-between; padding: 6px; box-sizing: border-box; }
+        .guide-box.guide-v1 { left: 5.2%; top: 26.8%; width: 30.2%; height: 30.2%; }
+        .guide-box.guide-v2 { left: 64.6%; top: 26.8%; width: 30.2%; height: 30.2%; border-color: rgba(220, 38, 38, 0.9); background: rgba(220, 38, 38, 0.08); }
+        .guide-box.guide-sub { left: 46.1%; top: 33.3%; width: 7.8%; height: 13.9%; border-radius: 50%; border-color: rgba(234, 179, 8, 0.9); }
+        .coord-badge { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: #FFF; background: rgba(0,0,0,0.75); padding: 2px 6px; border-radius: 3px; }
+
+        /* OVERLAY 2: YOUTUBE SIMULATED CARDS */
+        .layer-yt-elements { position: absolute; inset: 0; z-index: 20; display: none; }
+        .layer-yt-elements.visible { display: block; }
+
+        /* SIMULATED VIDEO CARDS */
+        .yt-card { position: absolute; background: #18181B; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.85); transition: transform 0.2s ease, box-shadow 0.2s ease; cursor: pointer; border: 1px solid rgba(255,255,255,0.12); }
+        .yt-card:hover { transform: scale(1.025); box-shadow: 0 14px 30px rgba(0,0,0,0.95); border-color: rgba(255,255,255,0.3); }
+        .yt-card-v1 { left: 5.2%; top: 26.8%; width: 30.2%; height: 30.2%; }
+        .yt-card-v2 { left: 64.6%; top: 26.8%; width: 30.2%; height: 30.2%; }
+
+        .yt-thumb-wrap { position: relative; width: 100%; height: 68%; background: #27272A; overflow: hidden; }
+        .yt-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .yt-duration { position: absolute; bottom: 6px; right: 6px; background: rgba(0,0,0,0.85); color: #FFF; font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 600; padding: 2px 5px; border-radius: 3px; }
+        .yt-badge-tag { position: absolute; top: 6px; left: 6px; background: var(--carmine-primary); color: #FFF; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 700; padding: 2px 6px; border-radius: 3px; letter-spacing: 0.5px; }
+
+        .yt-meta { padding: 8px 10px; height: 32%; display: flex; flex-direction: column; justify-content: center; }
+        .yt-title { font-size: 0.8rem; font-weight: 600; color: #FFF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2; }
+        .yt-channel-name { font-size: 0.7rem; color: var(--text-muted); margin-top: 3px; }
+
+        /* SIMULATED SUBSCRIBE CIRCLE */
+        .yt-sub-circle { position: absolute; left: 46.1%; top: 33.3%; width: 7.8%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.9); border: 2.5px solid #FFF; cursor: pointer; transition: transform 0.2s ease; z-index: 25; background: #000; }
+        .yt-sub-circle:hover { transform: scale(1.08); border-color: var(--amber-gold); }
+        .yt-sub-circle img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* HOVER TOOLTIP ON SUBSCRIBE */
+        .yt-sub-tooltip { position: absolute; left: 50%; top: calc(33.3% + 9.5vw); transform: translateX(-50%); background: rgba(18, 18, 24, 0.95); border: 1px solid var(--border-subtle); padding: 8px 14px; border-radius: 6px; text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; z-index: 30; white-space: nowrap; }
+        .yt-sub-circle:hover + .yt-sub-tooltip { opacity: 1; }
+        .yt-sub-tooltip span { display: block; font-size: 0.75rem; color: #FFF; font-weight: 600; }
+        .yt-sub-tooltip small { font-size: 0.65rem; color: var(--text-secondary); }
+
+        /* OVERLAY 3: YOUTUBE PLAYER CONTROLS (SCRUBBER) */
+        .layer-yt-player { position: absolute; bottom: 0; left: 0; right: 0; height: 50px; background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%); z-index: 35; display: none; padding: 0 16px 8px 16px; flex-direction: column; justify-content: flex-end; }
+        .layer-yt-player.visible { display: flex; }
+        .progress-bar-bg { width: 100%; height: 4px; background: rgba(255,255,255,0.25); border-radius: 2px; position: relative; margin-bottom: 8px; cursor: pointer; }
+        .progress-bar-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 98%; background: var(--carmine-primary); border-radius: 2px; }
+        .progress-scrubber { position: absolute; right: 2%; top: 50%; transform: translate(50%, -50%); width: 12px; height: 12px; background: var(--carmine-primary); border-radius: 50%; box-shadow: 0 0 6px rgba(220,38,38,0.8); }
+        .player-bar-row { display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: #FFF; font-family: 'Inter', sans-serif; }
+        .player-left { display: flex; align-items: center; gap: 12px; }
+        .player-timer { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #E2E8F0; }
+
+        /* SPECIFICATION MATRIX */
+        .specs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+        .spec-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.3rem; }
+        .spec-card h4 { font-family: 'Cinzel', serif; font-size: 1.05rem; color: #FFF; margin-bottom: 0.6rem; display: flex; align-items: center; justify-content: space-between; }
+        .spec-card .badge-dim { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--cyan-accent); background: rgba(6,182,212,0.12); padding: 2px 6px; border-radius: 4px; }
+        .spec-table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.85rem; }
+        .spec-table td { padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--text-secondary); }
+        .spec-table td:first-child { color: var(--text-muted); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; }
+        .spec-table td:last-child { text-align: right; color: #FFF; font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+
+        /* CARD SHOWCASE (TELA FINAL + ABERTURA MASTER) */
+        .duo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+        .show-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; overflow: hidden; }
+        .show-header { padding: 1rem 1.4rem; border-bottom: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between; }
+        .show-header h3 { font-family: 'Cinzel', serif; font-size: 1.15rem; color: #FFF; }
+        .show-header .status-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--emerald-green); background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.3); padding: 3px 8px; border-radius: 4px; }
+        .show-media { position: relative; width: 100%; aspect-ratio: 16/9; background: #000; overflow: hidden; }
+        .show-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .show-body { padding: 1.2rem 1.4rem; }
+        .show-body ul { list-style: none; }
+        .show-body li { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.45rem; display: flex; gap: 8px; line-height: 1.4; }
+        .show-body li strong { color: var(--text-primary); }
+        .show-body li::before { content: "▸"; color: var(--carmine-primary); font-weight: bold; }
+
+        footer { text-align: center; border-top: 1px solid var(--border-subtle); padding-top: 2rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; }
+        @media (max-width: 900px) { .duo-grid { grid-template-columns: 1fr; } .strategy-pills { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header>
+        <span class="badge">⚖️ Sistema de Identidade Visual · Códice Corporativo</span>
+        <h1>VALIDAÇÃO OFICIAL: <span>TELA FINAL & ABERTURA</span></h1>
+        <p class="desc">Ambiente interativo de validação para a imagem padrão de encerramento (YouTube End Screen 1080p) e capa de abertura da mesa forense investigativa. Valide o alinhamento com os cards oficiais do YouTube Studio, limites de corte e a área de resguardo do scrubber.</p>
+    </header>
+
+    <!-- ANÁLISE DE RETENÇÃO E ALINHAMENTO -->
+    <div class="strategy-box">
+        <h3>🎯 Análise Estratégica & Validação de Áreas Seguras</h3>
+        <p>A imagem de encerramento foi construída sobre a nossa identidade visual master (o investigador noir na mesa escura), escurecida com vinheta cinematográfica de 35% para que os cards do YouTube saltem aos olhos do espectador sem poluição visual. Cada elemento possui ancoragem matemática milimétrica para o YouTube Studio:</p>
+        <div class="strategy-pills">
+            <div class="pill-card">
+                <h4>📐 Margens e Resguardos YouTube Studio</h4>
+                <p>Margem lateral esquerda de <strong>100px (5.2%)</strong> e direita de <strong>100px (5.2%)</strong>. Zona superior de <strong>290px</strong> protegendo o título e badge de série. Zona inferior livre de <strong>120px</strong> para que a barra de reprodução (scrubber) e botões do player do YouTube nunca fiquem por cima dos botões de ação.</p>
+            </div>
+            <div class="pill-card">
+                <h4>🎬 Duração Recomendada no Editor</h4>
+                <p>Inserir o asset nos últimos <strong>15 a 20 segundos</strong> do vídeo (ex: 09:40 a 10:00). A música de trilha sonora de encerramento (Dark Noir Cello) deve iniciar uma leve desaceleração enquanto a narração faz a chamada final: <em>"O próximo caso já está na mesa. Escolha sua próxima investigação ao lado..."</em></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO: SIMULADOR INTERATIVO -->
+    <div class="section-title">
+        <span>🎮 Simulador Interativo da Tela Final (1080p)</span>
+    </div>
+
+    <!-- BOTÕES DE CONTROLE DO SIMULADOR -->
+    <div class="controls-toolbar">
+        <button id="btnYtElements" class="btn-toggle active" onclick="toggleLayer('layerYtElements', this, 'active')">
+            🎬 Cartões Interativos do YouTube (On)
+        </button>
+        <button id="btnSafeArea" class="btn-toggle active-gold" onclick="toggleLayer('layerSafeArea', this, 'active-gold')">
+            📐 Limites & Safe Areas do Studio (On)
+        </button>
+        <button id="btnPlayer" class="btn-toggle active" onclick="toggleLayer('layerPlayer', this, 'active')">
+            🕹️ Barra do Player YouTube (On)
+        </button>
+        <button class="btn-toggle" onclick="resetAllLayers()">
+            👁️ Ver Fundo Limpo
+        </button>
+    </div>
+
+    <!-- VIEWPORT 16:9 INTERATIVO -->
+    <div class="viewport-container" id="viewport">
+        <!-- 1. Imagem Base Oficial -->
+        <img src="../assets/identidade/tela_final_outro_oficial_youtube_1080p.jpg" class="base-image" alt="Tela Final Códice Corporativo">
+
+        <!-- 2. Overlay Safe Areas do YouTube Studio -->
+        <div class="layer-safe-area visible" id="layerSafeArea">
+            <div class="safe-box">
+                <span class="safe-tag">ÁREA LIMITE PERMITIDA PELO YOUTUBE STUDIO</span>
+            </div>
+            <div class="guide-box guide-v1">
+                <span class="coord-badge">SLOT 1 · 580x326px (30.2%)</span>
+                <span class="coord-badge">X: 100px · Y: 290px</span>
+            </div>
+            <div class="guide-box guide-sub">
+                <span class="coord-badge" style="font-size:0.6rem;">CANAL Ø150px</span>
+            </div>
+            <div class="guide-box guide-v2">
+                <span class="coord-badge">SLOT 2 · 580x326px (30.2%)</span>
+                <span class="coord-badge">X: 1240px · Y: 290px</span>
+            </div>
+        </div>
+
+        <!-- 3. Overlay Simulado de Elementos do YouTube -->
+        <div class="layer-yt-elements visible" id="layerYtElements">
+            <!-- Card Vídeo 1 (Esquerda) -->
+            <div class="yt-card yt-card-v1">
+                <div class="yt-thumb-wrap">
+                    <img src="../episodios/ep06_a_espia_que_derrubou_a_nvidia/thumbnails/02_Capa_Confronto_50_50_Alto_CTR_Ep06.jpg" alt="Próximo Vídeo">
+                    <span class="yt-badge-tag">RECOMENDADO</span>
+                    <span class="yt-duration">14:28</span>
+                </div>
+                <div class="yt-meta">
+                    <div class="yt-title">A Espiã que Derrubou a NVidia · Escândalo de US$ 3 Tri</div>
+                    <div class="yt-channel-name">Códice Corporativo · 182 mil visualizações</div>
+                </div>
+            </div>
+
+            <!-- Botão Inscrição Central -->
+            <div class="yt-sub-circle" title="Clique para se inscrever">
+                <img src="../assets/identidade/foto_perfil_800x800.jpg" alt="Logo Códice Corporativo">
+            </div>
+            <div class="yt-sub-tooltip">
+                <span>Códice Corporativo</span>
+                <small>Inscreva-se para novos dossiês</small>
+            </div>
+
+            <!-- Card Vídeo 2 (Direita: Playlist) -->
+            <div class="yt-card yt-card-v2">
+                <div class="yt-thumb-wrap">
+                    <img src="../episodios/ep06_a_espia_que_derrubou_a_nvidia/thumbnails/03_Capa_Curiosidade_Chip_Proibido_Ep06.jpg" alt="Playlist de Investigações">
+                    <span class="yt-badge-tag" style="background:#B91C1C;">PLAYLIST</span>
+                    <span class="yt-duration">12 VÍDEOS</span>
+                </div>
+                <div class="yt-meta">
+                    <div class="yt-title">Guerras de Silício & Fraudes Tecnológicas Bilionárias</div>
+                    <div class="yt-channel-name">Códice Corporativo · Atualizada recentemente</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Overlay Barra do Player do YouTube -->
+        <div class="layer-yt-player visible" id="layerPlayer">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill"></div>
+                <div class="progress-scrubber"></div>
+            </div>
+            <div class="player-bar-row">
+                <div class="player-left">
+                    <span>▶️ Reproduzindo</span>
+                    <span class="player-timer">09:48 / 10:00</span>
+                </div>
+                <div>
+                    <span>🔊 100% · ⚙️ 1080p60 · ⛶ Tela Cheia</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ESPECIFICAÇÕES MATEMÁTICAS EXATAS PARA O YOUTUBE STUDIO -->
+    <div class="specs-grid">
+        <div class="spec-card">
+            <h4>Slot 1 · Próximo Dossiê <span class="badge-dim">Vídeo / 16:9</span></h4>
+            <p style="font-size:0.85rem; color:var(--text-secondary);">Destinado ao vídeo mais recente ou indicação direta da continuação investigativa.</p>
+            <table class="spec-table">
+                <tr><td>Posição X (Horizontal):</td><td>100 px (5.2%)</td></tr>
+                <tr><td>Posição Y (Vertical):</td><td>290 px (26.8%)</td></tr>
+                <tr><td>Largura (Width):</td><td>580 px (30.2%)</td></tr>
+                <tr><td>Altura (Height):</td><td>326 px (30.2%)</td></tr>
+                <tr><td>Cantoneira Guia:</td><td>Ouro Âmbar (#EAB308)</td></tr>
+            </table>
+        </div>
+
+        <div class="spec-card">
+            <h4>Slot Central · Botão Inscrição <span class="badge-dim" style="color:var(--amber-gold); background:rgba(234,179,8,0.12);">Canal Circular</span></h4>
+            <p style="font-size:0.85rem; color:var(--text-secondary);">Área de conversão com o carimbo oficial do canal e tooltip interativo de inscrição.</p>
+            <table class="spec-table">
+                <tr><td>Posição X (Centro):</td><td>885 px (46.1%)</td></tr>
+                <tr><td>Posição Y (Topo):</td><td>360 px (33.3%)</td></tr>
+                <tr><td>Diâmetro Circular:</td><td>150 px (7.8%)</td></tr>
+                <tr><td>CTA Abaixo do Botão:</td><td>"INSCREVA-SE" Carmim</td></tr>
+                <tr><td>Borda de Proteção:</td><td>Anel Dourado de 2px</td></tr>
+            </table>
+        </div>
+
+        <div class="spec-card">
+            <h4>Slot 2 · Playlist do Canal <span class="badge-dim" style="color:var(--carmine-primary); background:rgba(220,38,38,0.12);">Playlist / Vídeo</span></h4>
+            <p style="font-size:0.85rem; color:var(--text-secondary);">Destinado à playlist temática do caso ou seleção automática "Melhor para o Espectador".</p>
+            <table class="spec-table">
+                <tr><td>Posição X (Horizontal):</td><td>1240 px (64.6%)</td></tr>
+                <tr><td>Posição Y (Vertical):</td><td>290 px (26.8%)</td></tr>
+                <tr><td>Largura (Width):</td><td>580 px (30.2%)</td></tr>
+                <tr><td>Altura (Height):</td><td>326 px (30.2%)</td></tr>
+                <tr><td>Cantoneira Guia:</td><td>Vermelho Carmim (#DC2626)</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- COMPARATIVO DUO: TELA FINAL VS ABERTURA MASTER -->
+    <div class="section-title">
+        <span>🏛️ Os Dois Pilares da Identidade em Vídeo</span>
+    </div>
+
+    <div class="duo-grid">
+        <!-- CARD 1: ABERTURA FORENSE -->
+        <div class="show-card">
+            <div class="show-header">
+                <h3>1. Abertura · Mesa Forense Master</h3>
+                <span class="status-tag" style="color:var(--amber-gold); border-color:rgba(234,179,8,0.3); background:rgba(234,179,8,0.12);">✓ Modelo Gemini Oficial</span>
+            </div>
+            <div class="show-media">
+                <img src="../assets/identidade/modelo_referencia_mesa_forense_1080p.jpg" alt="Capa de Abertura Forense">
+            </div>
+            <div class="show-body">
+                <ul>
+                    <li><strong>Momento de Entrada:</strong> Primeiros 5 segundos do documentário (00:00 a 00:05).</li>
+                    <li><strong>Composição Forense:</strong> Fotos de suspeitos com círculos vermelhos a caneta, barbantes tensionados e hardware com <strong>EVIDÊNCIA #104</strong> e <strong>#105</strong>.</li>
+                    <li><strong>Áudio & Movimento:</strong> Ken Burns lento (1.00x para 1.04x) com SFX de pasta abrindo e clique de projetor.</li>
+                    <li><strong>Arquivo Físico:</strong> <code>assets/identidade/modelo_referencia_mesa_forense_1080p.jpg</code></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 2: TELA FINAL -->
+        <div class="show-card">
+            <div class="show-header">
+                <h3>2. Fechamento · Outro Oficial</h3>
+                <span class="status-tag">✓ Homologado 1080p</span>
+            </div>
+            <div class="show-media">
+                <img src="../assets/identidade/tela_final_outro_oficial_youtube_1080p.jpg" alt="Tela Final">
+            </div>
+            <div class="show-body">
+                <ul>
+                    <li><strong>Momento de Entrada:</strong> Últimos 15 a 20 segundos do documentário.</li>
+                    <li><strong>Atmosfera:</strong> Mesa do investigador em penumbra suave com vinheta de 35%.</li>
+                    <li><strong>Áreas Técnicas:</strong> 2 slots 16:9 + 1 slot circular central + Tríade de Like, Comentário e Notificações.</li>
+                    <li><strong>Arquivo Físico:</strong> <code>assets/identidade/tela_final_outro_oficial_youtube_1080p.jpg</code></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        🏛️ CÓDICE CORPORATIVO · SISTEMA DE DESIGN & DIRETRIZES DE ENCERRAMENTO · 2026
+    </footer>
+
+</div>
+
+<script>
+    function toggleLayer(layerId, btn, activeClass) {
+        const layer = document.getElementById(layerId);
+        if (layer.classList.contains('visible')) {
+            layer.classList.remove('visible');
+            btn.classList.remove(activeClass);
+            btn.innerText = btn.innerText.replace('(On)', '(Off)');
+        } else {
+            layer.classList.add('visible');
+            btn.classList.add(activeClass);
+            btn.innerText = btn.innerText.replace('(Off)', '(On)');
+        }
+    }
+
+    function resetAllLayers() {
+        ['layerYtElements', 'layerSafeArea', 'layerPlayer'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('visible');
+        });
+        document.querySelectorAll('.btn-toggle').forEach(btn => {
+            btn.classList.remove('active', 'active-gold');
+            btn.innerText = btn.innerText.replace('(On)', '(Off)');
+        });
+    }
+</script>
+
+</body>
+</html>

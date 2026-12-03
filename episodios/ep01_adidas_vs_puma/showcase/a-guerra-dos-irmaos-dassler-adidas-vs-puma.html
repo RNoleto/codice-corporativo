@@ -1,0 +1,2166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Guerra dos Irmãos Dassler: Adidas vs. Puma · Roteiro Visual Completo | Códice Corporativo</title>
+  <style>
+    :root {
+      --bg-dark: #07090E;
+      --card-bg: rgba(14, 19, 27, 0.94);
+      --card-border: rgba(212, 175, 55, 0.25);
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dim: rgba(212, 175, 55, 0.12);
+      --amber-accent: #E5A93C;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --badge-bg: rgba(25, 33, 42, 0.95);
+      --success-green: #10B981;
+      --info-blue: #38BDF8;
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      font-family: var(--font-stack);
+      line-height: 1.5;
+      padding: 24px;
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(229, 169, 60, 0.04) 0%, transparent 40%);
+    }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--badge-bg);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text-primary);
+    }
+
+    h1 span {
+      color: var(--gold-primary);
+    }
+
+    .header-sub {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+
+    .header-metrics {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .metric-pill {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .metric-pill span:first-child {
+      color: var(--text-muted);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .metric-pill span:last-child {
+      color: var(--gold-primary);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* TABS BAR */
+    .tabs-wrapper {
+      position: sticky;
+      top: 12px;
+      z-index: 100;
+      background: rgba(7, 9, 14, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--card-border);
+      margin-bottom: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    }
+
+    .tabs-nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 200px;
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+      padding: 12px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .tab-btn:hover {
+      background: rgba(212, 175, 55, 0.08);
+      border-color: rgba(212, 175, 55, 0.4);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.18) 0%, rgba(14, 19, 27, 0.98) 100%);
+      border-color: var(--gold-primary);
+      color: var(--text-primary);
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.15);
+    }
+
+    .tab-title-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .tab-btn.active .tab-title-line {
+      color: var(--gold-primary);
+    }
+
+    .tab-meta-line {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .tab-btn.active .tab-meta-line {
+      color: var(--gold-light);
+    }
+
+    .badge-status {
+      font-size: 9px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 3px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .badge-status.ready {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid var(--success-green);
+      color: var(--success-green);
+    }
+
+    .badge-status.planned {
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid var(--info-blue);
+      color: var(--info-blue);
+    }
+
+    /* TAB CONTENT PANELS */
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ACT BANNER */
+    .act-banner {
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.12) 0%, rgba(14, 19, 27, 0.8) 100%);
+      border: 1px solid var(--gold-primary);
+      border-left: 5px solid var(--gold-primary);
+      padding: 16px 20px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .act-banner-info h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .act-banner-info p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .act-banner-badge {
+      background: var(--badge-bg);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: monospace;
+    }
+
+    /* SCENE CARDS */
+    .scenes-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .scene-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .scene-card:hover {
+      border-color: var(--gold-primary);
+    }
+
+    .scene-card.highlight {
+      border: 1.5px solid var(--success-green);
+      box-shadow: 0 8px 30px rgba(16, 185, 129, 0.15);
+    }
+
+    .scene-card.highlight-gold {
+      border: 1.5px solid var(--gold-primary);
+      box-shadow: 0 8px 30px rgba(212, 175, 55, 0.15);
+    }
+
+    /* THUMBNAIL */
+    .scene-thumb-container {
+      position: relative;
+      background: #05070A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-right: 1px solid var(--card-border);
+      min-height: 220px;
+    }
+
+    .scene-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      max-height: 260px;
+      display: block;
+    }
+
+    .thumb-placeholder {
+      padding: 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .thumb-placeholder-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+      color: var(--gold-primary);
+    }
+
+    .thumb-placeholder-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .thumb-placeholder-desc {
+      font-size: 11px;
+      line-height: 1.4;
+    }
+
+    .split-thumb-wrap {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .split-thumb-wrap img {
+      width: 50%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .split-divider {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--gold-primary);
+      transform: translateX(-50%);
+    }
+
+    .thumb-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    .thumb-status-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .thumb-status-tag.rendered {
+      background: var(--success-green);
+    }
+
+    .thumb-status-tag.planned {
+      background: var(--info-blue);
+      color: #000;
+    }
+
+    /* SCENE DETAILS */
+    .scene-details {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .scene-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .scene-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .scene-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 2px;
+    }
+
+    .scene-timecode {
+      font-family: monospace;
+      font-size: 12.5px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 4px 10px;
+      border-radius: 4px;
+      color: var(--amber-accent);
+      font-weight: 600;
+    }
+
+    /* NARRATION BLOCK */
+    .narration-box {
+      background: rgba(0, 0, 0, 0.35);
+      border-left: 3px solid rgba(212, 175, 55, 0.6);
+      padding: 10px 14px;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: #E2E8F0;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .sfx-tag {
+      font-size: 11px;
+      color: var(--amber-accent);
+      font-style: normal;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* HUD PREVIEW CARD */
+    .hud-preview {
+      background: rgba(14, 19, 26, 0.95);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-left: 4px solid var(--gold-primary);
+      padding: 12px 16px;
+      border-radius: 4px;
+      position: relative;
+    }
+
+    .hud-preview-label {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .hud-header-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .hud-tag {
+      background: var(--badge-bg);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 2px;
+      letter-spacing: 0.5px;
+    }
+
+    .hud-year {
+      color: var(--amber-accent);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .hud-main {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .hud-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .motion-note {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .motion-icon {
+      color: var(--gold-primary);
+    }
+
+    /* FOOTER */
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--card-border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    /* ======================================================== */
+    /* ACT COVER SHOWCASE (MODELO DE CAPA DE ABERTURA DOS ATOS) */
+    /* ======================================================== */
+    .act-cover-showcase {
+      background: linear-gradient(180deg, rgba(14, 19, 26, 0.98) 0%, rgba(8, 11, 16, 0.99) 100%);
+      border: 1px solid var(--card-border);
+      border-left: 5px solid var(--gold-primary);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-bottom: 30px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+      position: relative;
+    }
+
+    .act-cover-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      padding-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .act-cover-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+    }
+
+    .act-cover-badge {
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-primary);
+      padding: 5px 14px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .act-cover-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .act-cover-preview-box {
+      background: #000;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.85);
+      position: relative;
+    }
+
+    .act-cover-preview-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .act-cover-preview-box:hover img {
+      transform: scale(1.015);
+    }
+
+    .act-cover-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cover-spec-card {
+      background: rgba(20, 26, 36, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 12px 16px;
+    }
+
+    .cover-spec-card.highlight {
+      border-left: 3px solid var(--amber-accent);
+      background: rgba(229, 169, 60, 0.08);
+    }
+
+    .cover-spec-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 11.5px;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cover-spec-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .act-cover-selector-tabs {
+      display: flex;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(212, 175, 55, 0.2);
+      flex-wrap: wrap;
+    }
+
+    .cover-tab-btn {
+      background: #121721;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cover-tab-btn:hover {
+      background: rgba(212, 175, 55, 0.15);
+      color: #fff;
+      border-color: var(--gold-primary);
+    }
+
+    .cover-tab-btn.active {
+      background: var(--gold-primary);
+      color: #070A0F;
+      font-weight: 700;
+      border-color: var(--gold-primary);
+    }
+
+    .cover-toggle-mini {
+      background: #101620;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: var(--text-muted);
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cover-toggle-mini.active {
+      background: rgba(212, 175, 55, 0.2);
+      border-color: var(--gold-primary);
+      color: var(--gold-primary);
+    }
+
+    @media (max-width: 900px) {
+      .act-cover-grid {
+        grid-template-columns: 1fr;
+      }
+      .scene-card {
+        grid-template-columns: 1fr;
+      }
+      .scene-thumb-container {
+        border-right: none;
+        border-bottom: 1px solid var(--card-border);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="header-badge">✦ Roteiro Visual de Produção · Dossiê Corporativo</div>
+        <h1>A Guerra dos Irmãos Dassler: <span>Adidas vs. Puma</span></h1>
+        <div class="header-sub">Engenharia de Retenção em 5 Atos · Cenas, Narração, Minutagem, HUDs & Efeitos em Movimento</div>
+      </div>
+      <div class="header-metrics">
+        <div class="metric-pill">
+          <span>Tempo Estimado</span>
+          <span>15m 20s</span>
+        </div>
+        <div class="metric-pill">
+          <span>Palavras</span>
+          <span>~2.520 Palavras</span>
+        </div>
+        <div class="metric-pill">
+          <span>Ato 1 Status</span>
+          <span style="color: var(--success-green);">Renderizado ✓</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- TAB NAVIGATION BAR -->
+    <div class="tabs-wrapper">
+      <div class="tabs-nav" role="tablist">
+        <button class="tab-btn" onclick="switchTab('ato1')" role="tab" id="btn-ato1">
+          <div class="tab-title-line">
+            <span>Ato 1: O Gancho Fatal</span>
+            <span class="badge-status ready">Renderizado</span>
+          </div>
+          <div class="tab-meta-line">00:00 — 01:40 · A Cidade & O Cemitério</div>
+        </button>
+
+        <button class="tab-btn active" onclick="switchTab('ato2')" role="tab" id="btn-ato2">
+          <div class="tab-title-line">
+            <span>Ato 2: A Gênese & Berlim</span>
+            <span class="badge-status rendered">✓ Renderizado (03m20s)</span>
+          </div>
+          <div class="tab-meta-line">01:40 — 04:40 · A Lavanderia & Jesse Owens</div>
+        </button>
+
+        <button class="tab-btn" onclick="switchTab('ato3')" role="tab" id="btn-ato3">
+          <div class="tab-title-line">
+            <span>Ato 3: A Falha Oculta</span>
+            <span class="badge-status planned">Roteirizado</span>
+          </div>
+          <div class="tab-meta-line">04:40 — 08:30 · O Abrigo, A Gestapo & A Ruptura</div>
+        </button>
+
+        <button class="tab-btn" onclick="switchTab('ato4')" role="tab" id="btn-ato4">
+          <div class="tab-title-line">
+            <span>Ato 4: Guerras Globais</span>
+            <span class="badge-status rendered">Renderizado</span>
+          </div>
+          <div class="tab-meta-line">08:30 — 12:30 · Berna 1954 & O Pacto Pelé</div>
+        </button>
+
+        <button class="tab-btn" onclick="switchTab('ato5')" role="tab" id="btn-ato5">
+          <div class="tab-title-line">
+            <span>Ato 5: O Desfecho & Telas</span>
+            <span class="badge-status rendered">Renderizado</span>
+          </div>
+          <div class="tab-meta-line">12:30 — 15:30 · Túmulos Opostos, O Filme & Moral</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ABA: ATO 1 (O GANCHO FATAL) -->
+    <!-- ========================================== -->
+    <div id="tab-ato1" class="tab-content">
+      <div class="act-banner">
+        <div class="act-banner-info">
+          <h2>Ato 1: O Gancho Fatal (00:00 — 01:40)</h2>
+          <p>Objetivo Narrativo: Abrir com choque, curiosidade extrema e quebra de padrão nos primeiros 5 segundos. Estabelecer o ódio fraternal e a segregação sociológica da cidade.</p>
+        </div>
+        <div class="act-banner-badge">DURAÇÃO LÍQUIDA: 01:37.5 · 1080p RENDERIZADO</div>
+      </div>
+
+      <div class="scenes-grid">
+
+        <!-- CENA 01 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato1/imagens/cena_01_hook.jpg" alt="Hook Sapatos Paralelepípedos" class="scene-thumb">
+            <div class="thumb-badge">cena_01_hook.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 01 · Hook de Retenção</div>
+                  <div class="scene-title">A Cidade dos Pescoços Dobrados</div>
+                </div>
+                <div class="scene-timecode">00:00 — 00:10 (9.6s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Vento frio sobre pedras · Batida grave de tambor / Sub-Bass drop]</span>
+                "Existe uma pacata cidadezinha no coração da Alemanha onde, por mais de meio século... ninguém olhava nos olhos de ninguém antes de olhar para os pés."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ANOMALIA SOCIAL</span>
+                <span class="hud-year">1920 · BAVIERA</span>
+              </div>
+              <div class="hud-main">HERZOGENAURACH · BAVIERA</div>
+              <div class="hud-sub">A Cidade dos Pescoços Dobrados</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Surge suave aos 0.8s, permanece 4.2s em tela cheia e dissolve aos 5.8s, liberando o plano cinematográfico.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 02-A -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ AJUSTADO</span>
+            <img src="producao/ato1/imagens/herzogenaurach_aurach_real.jpg" alt="Centro Histórico de Herzogenaurach" class="scene-thumb">
+            <div class="thumb-badge">herzogenaurach_aurach_real.jpg (1200x764)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 02-A · O Centro Histórico Medieval (Foto Real)</div>
+                  <div class="scene-title">A Segregação Comercial e Familiar</div>
+                </div>
+                <div class="scene-timecode">00:10 — 00:22 (11.9s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Tic-tac compassado de relógio mecânico misturado a violoncelo sombrio]</span>
+                "Se você entrasse numa padaria com o calçado errado, o balconista fingia que você não existia. Se entrasse na taberna rival, arriscava-se a ser expulso a socos. Famílias inteiras foram despedaçadas..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado (Sem 'Foto Real' & Sem Colisão)</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">CIDADE SEGREGADA</span>
+                <span class="hud-year">1924 · ALEMANHA</span>
+              </div>
+              <div class="hud-main">HERZOGENAURACH · CENTRO HISTÓRICO</div>
+              <div class="hud-sub">A Segregação nas Ruas e Comércio Local</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Entrada suave aos 0.6s, hold de 4.8s para leitura e recolhimento aos 6.0s. Tela 100% limpa por 6s.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 02-B -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ AJUSTADO</span>
+            <img src="producao/ato1/imagens/herzogenaurach_cidade_real.jpg" alt="Rio Aurach - Fronteira Natural" class="scene-thumb">
+            <div class="thumb-badge">herzogenaurach_cidade_real.jpg (5184x3456)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 02-B · A Fronteira do Rio Aurach (Foto Real)</div>
+                  <div class="scene-title">A Divisão Territorial da Cidade</div>
+                </div>
+                <div class="scene-timecode">00:22 — 00:34 (11.9s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Som sutil de água corrente abafada sob notas graves de cordas]</span>
+                "...Namoros foram desfeitos por decreto familiar. E tudo isso por causa de um ódio doentio... travado entre dois irmãos de sangue."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">FRONTEIRA NATURAL</span>
+                <span class="hud-year">1948 · BAVIERA</span>
+              </div>
+              <div class="hud-main">RIO AURACH · DIVISÃO TERRITORIAL</div>
+              <div class="hud-sub">A Linha que Separou Margem Norte (Puma) e Margem Sul (Adidas)</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Surge aos 0.8s, permanece por 4.6s e dissolve em fade aos 6.0s, deixando a tomada do rio aberta.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 03-A -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato1/imagens/fabrica_dassler_real.jpg" alt="Fábrica Dassler 1924" class="scene-thumb">
+            <div class="thumb-badge">fabrica_dassler_real.jpg (2880x2052)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 03-A · As Origens Industriais</div>
+                  <div class="scene-title">A Oficina na Lavanderia Materna</div>
+                </div>
+                <div class="scene-timecode">00:34 — 00:44 (10.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Máquina de costura ritmada como disparo lento de metralhadora]</span>
+                "Adolf e Rudolf Dassler nasceram pobres, nos fundos da lavanderia de sua mãe. Juntos, eles transformaram restos de couro militar numa das maiores potências esportivas da história..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">INÍCIO DA DINASTIA</span>
+                <span class="hud-year">1924 · HINDENBURGSTRASSE</span>
+              </div>
+              <div class="hud-main">GEBRÜDER DASSLER SCHUHFABRIK</div>
+              <div class="hud-sub">A Fábrica dos Irmãos na Lavanderia de Pauline</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Surge aos 0.7s, hold de 4.5s e recolhe aos 5.8s.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 03-B -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <div class="split-thumb-wrap">
+              <img src="producao/ato1/imagens/adolf_dassler_real.jpg" alt="Adolf Dassler">
+              <div class="split-divider"></div>
+              <img src="producao/ato1/imagens/rudolf_dassler_real.jpg" alt="Rudolf Dassler">
+            </div>
+            <div class="thumb-badge">Split-Screen: Adolf (Esq) | Rudolf (Dir)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 03-B · O Confronto Pessoal (Split Screen)</div>
+                  <div class="scene-title">A Ruptura Fraterna & Lower Thirds Biográficos</div>
+                </div>
+                <div class="scene-timecode">00:44 — 00:56 (12.2s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Ruído de metal pesado rachando ao meio]</span>
+                "...Mas a ganância desmedida, as intrigas domésticas e o inferno da Segunda Guerra Mundial transformaram essa cumplicidade em uma guerra de aniquilação pessoal."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Lower Thirds Biográficos Duplos (Inferior Esquerda & Direita)</span>
+                <span>Posição: Rodapé</span>
+              </div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px;">
+                <div style="background: rgba(0,0,0,0.4); padding: 8px; border-left: 3px solid var(--gold-primary);">
+                  <div style="font-size: 13px; font-weight: 700; color: #fff;">ADOLF "ADI" DASSLER</div>
+                  <div style="font-size: 11px; color: var(--text-secondary);">1900 — 1978 · O Artesão Silencioso</div>
+                  <div style="font-size: 11px; font-weight: 700; color: var(--gold-primary);">Fundador da Adidas (1949)</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.4); padding: 8px; border-left: 3px solid var(--amber-accent);">
+                  <div style="font-size: 13px; font-weight: 700; color: #fff;">RUDOLF "RUDI" DASSLER</div>
+                  <div style="font-size: 11px; color: var(--text-secondary);">1898 — 1974 · O Vendedor Carismático</div>
+                  <div style="font-size: 11px; font-weight: 700; color: var(--amber-accent);">Fundador da Puma (1948)</div>
+                </div>
+              </div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Os Lower Thirds sobem suavemente aos 0.8s, permanecem legíveis por 5.0s e recolhem para a borda inferior aos 6.6s.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 04 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato1/imagens/cena_04_cemiterio.jpg" alt="Cemitério de Herzogenaurach" class="scene-thumb">
+            <div class="thumb-badge">cena_04_cemiterio.jpg (1376x768)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 04 · O Ódio Eterno</div>
+                  <div class="scene-title">Os Túmulos Opostos no Cemitério Municipal</div>
+                </div>
+                <div class="scene-timecode">00:56 — 01:16 (20.2s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Sino fúnebre badalando uma única vez ao longe · Vento melancólico]</span>
+                "Eles morreram jurando ódio eterno. Não trocaram uma única palavra em seus leitos de morte. E, para garantir que o rancor sobrevivesse à própria carne, foram sepultados nos cantos mais extremos possíveis do cemitério municipal..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ÓDIO ETERNO</span>
+                <span class="hud-year">1974 · 1978</span>
+              </div>
+              <div class="hud-main">CEMITÉRIO MUNICIPAL DE HERZOGENAURACH</div>
+              <div class="hud-sub">Sepultados nos Cantos Mais Extremos do Perímetro</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Surge em fade suave aos 1.2s, permanece por 5.5s e dissolve aos 7.5s, liberando o voo de drone de 12.7s.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 05-A & 05-B -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ NOVO ARTWORK</span>
+            <img src="producao/ato1/imagens/cena_05_confronto_imperios.jpg" alt="Confronto dos Impérios Adidas vs Puma" class="scene-thumb">
+            <div class="thumb-badge">cena_05_confronto_imperios.jpg (1376x768)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 05 · A Gênese dos Impérios & Duelo de Marcas</div>
+                  <div class="scene-title">Artwork de Duelo (Adolf vs. Rudolf / Adidas vs. Puma)</div>
+                </div>
+                <div class="scene-timecode">01:16 — 01:38 (21.9s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Crescendo de cordas tensas cortantes · Trovão sutil abafado]</span>
+                "Só que essa guerra insana não destruiu os dois. Ela forjou um império. Das cinzas dessa vingança fraterna nasceram duas das marcas mais onipresentes e poderosas do planeta: a Adidas e a Puma. Esta é a anatomia do ódio mais lucrativo da história do capitalismo moderno. Bem-vindo ao Códice Corporativo."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Adaptação da Referência · Identidade Códice Corporativo</span>
+                <span>Posição: Topo Esquerdo & Rodapé</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">DUELO DE MARCAS</span>
+                <span class="hud-year">1948 · 1949</span>
+              </div>
+              <div class="hud-main">A GÊNESE DE DOIS IMPÉRIOS GLOBAIS</div>
+              <div class="hud-sub">Adidas vs. Puma · A Anatomia do Ódio Mais Lucrativo da História</div>
+              <div style="margin-top: 8px; font-size: 12px; color: var(--gold-light); line-height: 1.4;">
+                ✦ <strong>Conceito Aplicado da Referência (Sem Plágio):</strong> Estrutura de confronto frente a frente (Adolf com sapatilha 3 listras à esquerda x Rudolf com sapatilha Formstrip à direita), separados por uma fissura vulcânica/dourada em pedra ônix, no tom cinematográfico de documentário investigativo de luxo.
+              </div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Animação:</strong> Slow push-in dramático. O HUD surge aos 0.8s, permanece 5s e dissolve. O CTA <em>"Inscreva-se"</em> surge aos 7.5s e recolhe aos 13.0s, culminando no Stinger Dip to Black para o Title Card Oficial.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ABA: ATO 2 (A GÊNESE & A AUDÁCIA DE BERLIM) -->
+    <!-- ========================================== -->
+    <div id="tab-ato2" class="tab-content active">
+      <div class="act-banner">
+        <div class="act-banner-info">
+          <h2>Ato 2: A Gênese & A Audácia de Berlim (01:40 — 04:40)</h2>
+          <p>Objetivo Narrativo: Apresentar as origens humildes, a complementaridade de talentos de Adi e Rudi, e a primeira grande jogada de gênio comercial que desmoralizou Hitler em 1936.</p>
+        </div>
+        <div class="act-banner-badge">DURAÇÃO LÍQUIDA: 03:20 · 1080p RENDERIZADO</div>
+      </div>
+
+      <!-- SHOWCASE: MODELO DE CAPA DE ABERTURA DO ATO (NOVO PADRÃO DE TRANSIÇÃO) -->
+      <div class="act-cover-showcase" id="act-cover-section">
+        <div class="act-cover-header">
+          <div class="act-cover-title">
+            <span>✦ Capa de Abertura de Ato · Arte Cinematográfica & Tipografia Oficial</span>
+          </div>
+          <span class="act-cover-badge" id="cover-badge-display">ATO II · A GÊNESE & BERLIM 1936</span>
+        </div>
+
+        <div class="act-cover-grid">
+          <div>
+            <div class="act-cover-preview-box">
+              <img id="cover-preview-img" src="producao/ato2/imagens/capa_ato2.jpg?v=2" alt="Modelo de Capa do Ato 2">
+            </div>
+            <div style="margin-top: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: var(--text-muted); flex-wrap: wrap; gap: 8px;">
+              <span>Formato 1920x1080 (16:9) · Pôster Conceitual & Chiaroscuro</span>
+              <div style="display: flex; gap: 12px;">
+                <button onclick="toggleCoverMode('poster')" class="cover-toggle-mini active" id="btn-mode-poster">Com Tipografia</button>
+                <button onclick="toggleCoverMode('pure')" class="cover-toggle-mini" id="btn-mode-pure">Arte Pura</button>
+                <a id="cover-link-hd" href="producao/ato2/imagens/capa_ato2.jpg" target="_blank" style="color: var(--gold-primary); text-decoration: none; font-weight: 600;">Ver em HD ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="act-cover-specs">
+            <div class="cover-spec-card highlight">
+              <h4>🏛️ Conexão Narrativa com o Ato 2</h4>
+              <p>Une os dois pilares deste arco: em primeiro plano, a sapatilha artesanal com cravos de aço forjados na humilde oficina de 1920 (com a bancada, lamparina e o capacete de trincheira da 1ª Guerra); ao fundo, o portal que se abre para o <em>Olympiastadion Berlin 1936</em>, Jesse Owens e as 4 medalhas de ouro olímpicas que colocaram a fábrica dos Dassler no topo do mundo.</p>
+            </div>
+
+            <div class="cover-spec-card">
+              <h4>🎬 Função Estratégica no Vídeo</h4>
+              <p>Funciona como o "Title Card" de abertura do capítulo (estilo minissérie/dossiê documental premium da HBO e Netflix). Estabelece a atmosfera de época e cria um respiro dramático antes da narração da Cena 01.</p>
+            </div>
+
+            <div class="cover-spec-card">
+              <h4>⏱️ Duração Sugerida & Efeito de Câmera</h4>
+              <p id="cover-spec-timing"><strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Fade-in suave a partir do preto (0.6s) com micro-zoom Ken Burns sutil (1.00x → 1.03x) e dissolução cruzada suave para o plano de abertura da oficina.</p>
+            </div>
+
+            <div class="cover-spec-card">
+              <h4>🎧 Trilha Sonora & Efeito de Áudio (SFX)</h4>
+              <p id="cover-spec-sfx"><span style="color: var(--amber-accent);">[SFX: Sub-bass boom cinematográfico com eco sombrio de reverbação + estalo metálico seco de carimbo confidencial].</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SELETOR DE ATOS PARA AVALIAR TODOS OS MODELOS -->
+        <div class="act-cover-selector-tabs">
+          <span style="font-size: 11px; font-weight: 700; color: var(--gold-primary); align-self: center; text-transform: uppercase; letter-spacing: 1px; margin-right: 6px;">Visualizar Modelo do:</span>
+          <button class="cover-tab-btn" onclick="selectCover(1)" id="cover-btn-1">Ato 1 (O Rancor)</button>
+          <button class="cover-tab-btn active" onclick="selectCover(2)" id="cover-btn-2">Ato 2 (A Gênese & Berlim)</button>
+          <button class="cover-tab-btn" onclick="selectCover(3)" id="cover-btn-3">Ato 3 (A Falha Oculta)</button>
+          <button class="cover-tab-btn" onclick="selectCover(4)" id="cover-btn-4">Ato 4 (Guerras Globais)</button>
+          <button class="cover-tab-btn" onclick="selectCover(5)" id="cover-btn-5">Ato 5 (O Veredito)</button>
+        </div>
+      </div>
+
+      <div class="scenes-grid">
+
+        <!-- CENA 2.1 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RECRIAÇÃO DOC</span>
+            <img src="producao/ato2/imagens/adolf_dassler_lavanderia_1920.jpg" alt="Adolf Dassler na Lavanderia de Pauline (1920)" class="scene-thumb">
+            <div class="thumb-badge">adolf_dassler_lavanderia_1920.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 01 · As Origens Humildes</div>
+                  <div class="scene-title">A Oficina na Hindenburgstraße (1920)</div>
+                </div>
+                <div class="scene-timecode">01:40 — 02:05 (25.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Água escorrendo em bacias de metal, som de tecido sendo esfregado em tábua de madeira antiga]</span>
+                "Tudo começou em 1920, no rescaldo sombrio da Primeira Guerra Mundial. Na pacata Herzogenaurach, na Baviera, a Europa estava em ruínas e o desemprego devorava a Alemanha. O jovem Adolf Dassler — conhecido por todos apenas como Adi — decide montar uma modesta oficina de consertos. O endereço? Os fundos da lavanderia de sua mãe, Pauline, na Hindenburgstraße."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">GÊNESE CORPORATIVA</span>
+                <span class="hud-year">1920 · BAVIERA</span>
+              </div>
+              <div class="hud-main">A LAVANDERIA DE PAULINE DASSLER</div>
+              <div class="hud-sub">O Berço da Dinastia do Calçado Alemão</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Recriação cinematográfica em iluminação claro-escuro estilo Rembrandt, com vapor e lamparina a óleo.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.2-A -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RECRIAÇÃO MACRO</span>
+            <img src="producao/ato2/imagens/adi_dassler_sucata_militar_1920.jpg" alt="Sucata Militar e Travas Forjadas" class="scene-thumb">
+            <div class="thumb-badge">adi_dassler_sucata_militar_1920.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 02-A · A Obsessão com Sucata Militar</div>
+                  <div class="scene-title">Capacetes Stahlhelm & Pneus de Trincheira</div>
+                </div>
+                <div class="scene-timecode">02:05 — 02:20 (15.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Ruído áspero de marteladas rítmicas cravando pregos em solados de couro]</span>
+                "Adi não tinha couro nobre nem máquinas industriais. Ele recolhia capacetes de soldados deixados nas trincheiras, bolsas de munição e restos de borracha de pneus para fabricar calçados de corrida. Adi era a personificação do artesão obsessivo..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ENGENHARIA BIOMECÂNICA</span>
+                <span class="hud-year">1922 · PROTÓTIPOS</span>
+              </div>
+              <div class="hud-main">SUCATA DE GUERRA & INOVAÇÃO</div>
+              <div class="hud-sub">Pneus de Trincheira e Travas Forjadas à Mão</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Macro detalhado com capacete militar da 1ª Guerra, tiras de pneu e cravos de aço na bancada.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.2-B -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ FOTO REAL</span>
+            <img src="producao/ato2/imagens/adi_dassler_atleta.jpg" alt="Adolf Dassler Atleta na Pista" class="scene-thumb">
+            <div class="thumb-badge">adi_dassler_atleta.jpg (Arquivo Real)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 02-B · A Obsessão Biomecânica (Foto Real)</div>
+                  <div class="scene-title">Adolf Dassler na Pista de Atletismo</div>
+                </div>
+                <div class="scene-timecode">02:20 — 02:35 (15.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Respiração pesada de atleta acelerando em pista de cascalho]</span>
+                "...Enquanto outros jovens bebiam nas tabernas, Adi sentava-se na beira das pistas de atletismo para observar a mecânica dos passos. Sua obsessão era cirúrgica: um calçado esportivo deveria ser o prolongamento anatômico do pé do atleta."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">O ARTESÃO OBSESSIVO</span>
+                <span class="hud-year">ANOS 1920 · HERZOGENAURACH</span>
+              </div>
+              <div class="hud-main">ADOLF DASSLER NA PISTA</div>
+              <div class="hud-sub">O Prolongamento Anatômico do Pé do Atleta</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Fotografia histórica de arquivo mostrando Adi Dassler como atleta em teste prático.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.3 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ FOTO REAL</span>
+            <img src="producao/ato2/imagens/rudolf_dassler_jovem.jpg" alt="Rudolf Dassler Jovem" class="scene-thumb">
+            <div class="thumb-badge">rudolf_dassler_jovem.jpg (Arquivo Real)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 03 · O Vendedor Magnético (Foto Real)</div>
+                  <div class="scene-title">A Chegada de Rudolf Dassler (1924)</div>
+                </div>
+                <div class="scene-timecode">02:35 — 03:05 (30.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Risadas abafadas em salão requintado, tilintar de taças de vidro e barulho de caixa registradora manual]</span>
+                "Mas um gênio técnico trancado numa lavanderia não constrói um império. Adi precisava de um braço para o mundo real. E esse braço chegou em 1924, na figura de seu irmão mais velho: Rudolf Dassler. Rudi era o exato oposto psicológico de Adolf. Se Adi era o silêncio e o cálculo milimétrico, Rudi era o carisma magnético, o bon-vivant, o orador impecável que dominava qualquer sala de reuniões com um charuto na boca..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ALIANÇA ESTRATÉGICA</span>
+                <span class="hud-year">1924 · FORMAÇÃO</span>
+              </div>
+              <div class="hud-main">RUDOLF DASSLER · O VENDEDOR</div>
+              <div class="hud-sub">O Carisma Comercial que Tirou a Fábrica da Lavanderia</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Fotografia histórica de Rudolf jovem, terno elegante e olhar de liderança comercial.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.4 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ FOTO REAL</span>
+            <img src="producao/ato2/imagens/fabrica_dassler_1928.jpg" alt="Fábrica Dassler 1928" class="scene-thumb">
+            <div class="thumb-badge">fabrica_dassler_1928.jpg (1200x800)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 04 · O Registro Comercial (Foto Real)</div>
+                  <div class="scene-title">Gebrüder Dassler Schuhfabrik em Expansão</div>
+                </div>
+                <div class="scene-timecode">03:05 — 03:30 (25.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Som estridente de prensa industrial e estampagem de documentos oficiais]</span>
+                "Em primeiro de julho de 1924, a sociedade é registrada sob o nome de Gebrüder Dassler Schuhfabrik — a Fábrica de Calçados dos Irmãos Dassler. A divisão de tarefas era perfeita: Adi criava calçados cada vez mais leves e rápidos; Rudi colocava a mala no porta-malas de seu carro e convencia federações inteiras a comprar. Em menos de dez anos, eles já eram os principais fornecedores dos melhores atletas da Alemanha..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">REGISTRO HISTÓRICO</span>
+                <span class="hud-year">1º DE JULHO DE 1924</span>
+              </div>
+              <div class="hud-main">GEBRÜDER DASSLER SCHUHFABRIK</div>
+              <div class="hud-sub">A Fábrica dos Irmãos com Equipe de Operários e Chaminés Industriais</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Fotografia histórica de alta resolução da fábrica Dassler em 1928 com os operários em frente ao edifício.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.5 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ FOTO REAL (BUNDESARCHIV)</span>
+            <img src="producao/ato2/imagens/berlim_estadio_olimpico_1936.jpg" alt="Estádio Olímpico de Berlim 1936" class="scene-thumb">
+            <div class="thumb-badge">berlim_estadio_olimpico_1936.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 05 · A Sombra Política (Foto Real)</div>
+                  <div class="scene-title">Olympiastadion Berlin & A Filiação de 1933</div>
+                </div>
+                <div class="scene-timecode">03:30 — 04:05 (35.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Marcha marcial distante ecoando, trombetas soturnas e multidão em uníssono]</span>
+                "Em 1933, Adolf Hitler assume o controle absoluto da Alemanha. Para os irmãos Dassler, o pragmatismo falou mais alto que a consciência: ambos filiaram-se formalmente ao Partido Nazista no mesmo dia de maio daquele ano. Não por fanatismo ideológico profundo, mas por puro oportunismo comercial. O regime colocava a juventude e a preparação física no centro de sua máquina de propaganda. As encomendas de calçados explodiram..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">PROPAGANDA DO REICH</span>
+                <span class="hud-year">1933 · 1936 · BERLIM</span>
+              </div>
+              <div class="hud-main">OLYMPIASTADION BERLIN (1936)</div>
+              <div class="hud-sub">A Filiação por Oportunismo Comercial e a Máquina de Propaganda</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Fotografia histórica oficial do arquivo federal alemão mostrando a magnitude do estádio de Berlim.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.6-A -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ PEÇA HISTÓRICA REAL (4000x3000)</span>
+            <img src="producao/ato2/imagens/jesse_owens_spikes_1936.jpg" alt="Sapatilhas Originais de Jesse Owens 1936" class="scene-thumb">
+            <div class="thumb-badge">jesse_owens_spikes_1936.jpg (5,3 MB)</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 06-A · A Audácia Clandestina (Foto Real das Sapatilhas)</div>
+                  <div class="scene-title">A Mala de Couro & A Vila Olímpica</div>
+                </div>
+                <div class="scene-timecode">04:05 — 04:22 (17.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Mala de couro sendo fechada e trancada · Passos rápidos no concreto]</span>
+                "Adi colocou vários pares de sapatilhas artesanais dentro de uma mala pesada de couro e viajou mais de quatrocentos quilômetros até Berlim. Entrando sorrateiramente na Vila Olímpica, ele bateu à porta de um homem negro americano: Jesse Owens. Ignorando a paranoia racial que o cercava, Adi colocou os calçados nos pés de Owens e pediu: 'Apenas corra com eles'. Owens calçou..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ACERVO HISTÓRICO REAL</span>
+                <span class="hud-year">AGOSTO DE 1936 · BERLIM</span>
+              </div>
+              <div class="hud-main">AS SAPATILHAS DASSLER DE JESSE OWENS</div>
+              <div class="hud-sub">Travas de Metal Forjadas à Mão que Entraram para a História</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Macro de ultra-alta resolução das sapatilhas reais de Jesse Owens preservadas em museu.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 2.6-B -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ FOTO REAL (BUNDESARCHIV)</span>
+            <img src="producao/ato2/imagens/jesse_owens_podio_1936.jpg" alt="Jesse Owens no Pódio Olímpico 1936" class="scene-thumb">
+            <div class="thumb-badge">jesse_owens_podio_1936.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 06-B · A Glória Mundial (Foto Real)</div>
+                  <div class="scene-title">Jesse Owens no Pódio & O Salto de 200.000 Pares/Ano</div>
+                </div>
+                <div class="scene-timecode">04:22 — 04:40 (18.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Disparo de largada olímpico · Ovassão de 100.000 pessoas no estádio de Berlim]</span>
+                "...O resultado entrou para os anais da humanidade: quatro medalhas de ouro olímpicas humilhando o Terceiro Reich perante o planeta. O mundo inteiro viu as sapatilhas dos irmãos Dassler cruzarem a linha de chegada. Da noite para o dia, a fábrica familiar saltava de dez mil para mais de duzentos mil pares por ano. Eles estavam no topo do mundo."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Preview do HUD Animado</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">CONQUISTA HISTÓRICA</span>
+                <span class="hud-year">BERLIM 1936</span>
+              </div>
+              <div class="hud-main">JESSE OWENS · 4 MEDALHAS DE OURO</div>
+              <div class="hud-sub">O Salto de 10.000 para 200.000 Pares/Ano e a Glória Global dos Dassler</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Visual:</strong> Fotografia histórica oficial do pódio olímpico com Owens coroado em Berlim.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ABA: ATO 3 (A FALHA OCULTA & O INCÊNDIO DA GUERRA) -->
+    <!-- ========================================== -->
+    <div id="tab-ato3" class="tab-content">
+      <div class="act-banner">
+        <div class="act-banner-info">
+          <h2>Ato 3: A Falha Oculta & O Incêndio da Guerra (04:40 — 08:30)</h2>
+          <p>Objetivo Narrativo: Descrever o veneno das rivalidades familiares, o incidente do abrigo antiaéreo em 1943, a Gestapo, o Panzerschreck e a ruptura irremediável de 1948.</p>
+        </div>
+        <div class="act-banner-badge">DURAÇÃO LÍQUIDA: 03:50 · ROTEIRIZADO</div>
+      </div>
+
+      <div class="scenes-grid">
+
+        <!-- CENA 3.1 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">🏰</div>
+              <div class="thumb-placeholder-title">A Mansão Compartilhada</div>
+              <div class="thumb-placeholder-desc">Fotografia de época da mansão dos Dassler com silhuetas sombrias de Käthe e Friedl se entreolhando com desprezo.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 01 · A Bomba-Relógio Doméstica</div>
+                  <div class="scene-title">O Veneno Sob o Mesmo Teto (Käthe vs. Friedl)</div>
+                </div>
+                <div class="scene-timecode">04:40 — 05:10 (30.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Sussurros hostis em alemão em tom baixo, passos pesados sobre piso de tábua corrida rangendo]</span>
+                "O dinheiro entrava como nunca, mas uma bomba-relógio silenciosa estava armada sob o mesmo teto. Na mansão de três andares na Hindenburgstraße, os dois irmãos resolveram morar juntos com suas esposas. E foi ali que o veneno começou a circular. Friedl, a esposa submissa e ressentida de Rudolf, não suportava a presença de Käthe, a esposa de Adi..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">CONFLITO DOMÉSTICO</span>
+                <span class="hud-year">1939 · HINDENBURGSTRASSE</span>
+              </div>
+              <div class="hud-main">A GUERRA DAS CUNHADAS</div>
+              <div class="hud-sub">O Fim da Comunicação Direta entre os Irmãos</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Bilhetes ríspidos datilografados surgindo em sobreposição com efeito sépia.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 3.2 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">💣</div>
+              <div class="thumb-placeholder-title">O Abrigo Antiaéreo (1943)</div>
+              <div class="thumb-placeholder-desc">Subterrâneo escuro iluminado por vela trêmula sob o estrondo das bombas da RAF britânica.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 02 · O Estopim Irreversível</div>
+                  <div class="scene-title">"Os Bastardos Sujos Estão de Volta"</div>
+                </div>
+                <div class="scene-timecode">05:10 — 05:45 (35.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Sirene estridente de ataque aéreo (Fliegeralarm), uivo crescente e bombas caindo com tremor]</span>
+                "Então veio o ano de 1943. O céu sobre a Francônia ardia com as bombas incendiárias lançadas pela Real Força Aérea britânica... Ao passar pela porta blindada, ouvindo o rugido dos aviões inimigos, Adi soltou um desabafo em voz alta: 'Die dreckigen Bastarde sind schon wieder da!' — 'Os bastardos sujos estão de volta de novo!'."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">PONTO DE NÃO-RETORNO</span>
+                <span class="hud-year">1943 · BOMBARDEIOS DA RAF</span>
+              </div>
+              <div class="hud-main">O INCIDENTE DO ABRIGO SUBTERRÂNEO</div>
+              <div class="hud-sub">A Frase Interpretada como Declaração de Guerra Fraterna</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Câmera tremida com poeira caindo e escuridão súbita.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 3.3 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">🚀</div>
+              <div class="thumb-placeholder-title">Guerra Total & Panzerschreck</div>
+              <div class="thumb-placeholder-desc">Linha de montagem nazista transformando prensas de sapatos em solda de armas antitanque.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 03 · Fábrica Bélica & Convocação</div>
+                  <div class="scene-title">A Expropriação & O Front Polonês</div>
+                </div>
+                <div class="scene-timecode">06:15 — 06:50 (35.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Barulho ensurdecedor de maçarico cortando metal pesado e prensas bélicas]</span>
+                "Pouco depois, o regime declarou 'Guerra Total'. A produção de sapatilhas foi banida. As prensas dos irmãos Dassler foram expropriadas para fabricar peças do Panzerschreck, o lança-foguetes descartável da infantaria alemã. E é aí que o rancor atinge proporções letais. Em 1943, Rudolf é convocado para o exército na Polônia. Adi consegue um laudo como trabalhador indispensável..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">ESFORÇO DE GUERRA</span>
+                <span class="hud-year">1943 — 1945</span>
+              </div>
+              <div class="hud-main">A PRODUÇÃO DO PANZERSCHRECK</div>
+              <div class="hud-sub">Rudolf na Lama do Front Oriental vs. Adi Protegido em Casa</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Fotos militares desbotadas e carimbos de expropriação do Ministério de Armamentos.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 3.4 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">⚖️</div>
+              <div class="thumb-placeholder-title">Desnazificação & Tribunal Militar</div>
+              <div class="thumb-placeholder-desc">Tribunal militar americano julgando processos com documentos carimbados pelo serviço de inteligência CIC.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 04 · As Denúncias Mútuas</div>
+                  <div class="scene-title">Hammelburg & As Audiências de 1946</div>
+                </div>
+                <div class="scene-timecode">07:25 — 08:00 (35.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Martelo de madeira de um tribunal batendo solene três vezes]</span>
+                "Rudolf foi delatado anonimamente ao serviço de inteligência militar americano como espião da SS e passou um ano trancado num campo de prisioneiros em Hammelburg. Ele tinha certeza absoluta de que o delator tinha sido o próprio irmão, Adi. Em represália, nas audiências de desnazificação de Adi em 1946, Rudi compareceu como testemunha de acusação, jurando que Adolf era nazista convicto..."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">TRIBUNAIS DOS EUA</span>
+                <span class="hud-year">1945 — 1946</span>
+              </div>
+              <div class="hud-main">A GUERRA DE DELAÇÕES</div>
+              <div class="hud-sub">Prisão de Hammelburg e Julgamento de Desnazificação</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Fichas datilografadas do exército com tarjas pretas sobre informantes.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 3.5 -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">✂️</div>
+              <div class="thumb-placeholder-title">A Partilha Total (Abril de 1948)</div>
+              <div class="thumb-placeholder-desc">Vista superior em 3D de Herzogenaurach com linha dourada no Rio Aurach separando Puma ao Norte e Adidas ao Sul.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 05 · A Ruptura Definitiva</div>
+                  <div class="scene-title">A Partilha das Máquinas & O Nascimento de Adidas e Puma</div>
+                </div>
+                <div class="scene-timecode">08:00 — 08:30 (30.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Giz branco riscando linha reta no cimento · Serrote cortando metal ao meio]</span>
+                "Em abril de 1948, acabou a encenação. Os dois homens sentaram-se em lados opostos de uma mesa e decretaram o divórcio total. Cada máquina, cada fôrma, cada rolo de couro foi dividido rigorosamente meio a meio. Os operários foram colocados no pátio e tiveram que escolher a quem servir... Rudi atravessou a ponte sobre o Rio Aurach e montou a PUMA. Na margem sul, Adi fundou em 1949 a ADIDAS."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">A PARTILHA DE 1948</span>
+                <span class="hud-year">ABRIL DE 1948 · HERZOGENAURACH</span>
+              </div>
+              <div class="hud-main">O MURO DE BERLIM DA BAVIERA</div>
+              <div class="hud-sub">Puma ao Norte (Rudolf) · Adidas ao Sul (Adolf)</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Gráfico 3D da cidade fatiada pela linha dourada com logos clássicos surgindo.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ABA: ATO 4 (O CASTELO DESMORONA & AS GUERRAS GLOBAIS) -->
+    <!-- ========================================== -->
+    <div id="tab-ato4" class="tab-content">
+      <div class="act-banner">
+        <div class="act-banner-info">
+          <h2>Ato 4: O Castelo Desmorona & As Guerras Globais (08:30 — 12:30)</h2>
+          <p>Objetivo Narrativo: Descrever o surreal "apartheid dos sapatos", a humilhação de Rudi na Copa de 54 (O Milagre de Berna), o salto tecnológico das travas rosqueáveis e a traição do "Pacto Pelé" no México 70.</p>
+        </div>
+        <div class="act-banner-badge">DURAÇÃO LÍQUIDA: 04:00 · ROTEIRIZADO</div>
+      </div>
+
+      <div class="scenes-grid">
+
+        <!-- CENA 4.1 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">👀</div>
+              <div class="thumb-placeholder-title">A Cidade dos Pescoços Dobrados</div>
+              <div class="thumb-placeholder-desc">Pedestres em preto e branco cruzando olhares compulsoriamente para o chão antes de cumprimentar.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 01 · A Segregação Absurda</div>
+                  <div class="scene-title">A Cidade Fatiada ao Meio</div>
+                </div>
+                <div class="scene-timecode">08:30 — 09:05 (35.0s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Murmúrio de passos na rua de pedra · Casacos de lã roçando · Pescoços virando]</span>
+                "A partir daquele momento, Herzogenaurach ganhou nos jornais internacionais um apelido sombrio: 'A Cidade dos Pescoços Dobrados'. Ao caminhar pelas ruas medievais, antes de dar bom dia, as pessoas olhavam compulsoriamente para o chão. A cidade inteira foi fatiada ao meio. Se vestisse Puma, bebia na taberna Bäcker. Se vestisse Adidas, frequentava o bar Krone... Casamentos entre lados opostos eram tratados como alta traição."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">SOCIEDADE SEGREGADA</span>
+                <span class="hud-year">ANOS 1950 · BAVIERA</span>
+              </div>
+              <div class="hud-main">O APARTHEID DOS CALÇADOS</div>
+              <div class="hud-sub">Bares, Açougues e Clubes Divididos por Marcas</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Letreiros antigos de tabernas alemãs com logotipos pintados à mão nas vitrines.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 4.2 -->
+        <div class="scene-card highlight">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">🌧️</div>
+              <div class="thumb-placeholder-title">O Milagre de Berna (1954)</div>
+              <div class="thumb-placeholder-desc">Macro de chuteira sendo rosqueada com travas de aço longo sob o temporal da final da Copa contra a Hungria.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--success-green);">Cena 02 · A Revolução Tecnológica</div>
+                  <div class="scene-title">As Travas Rosqueáveis & A Soberba de Rudolf</div>
+                </div>
+                <div class="scene-timecode">09:05 — 10:55 (1m 50s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Chave de boca girando travas metálicas com catraca · Trovões ensurdecedores e lama borbulhando]</span>
+                "Rudolf colocou o técnico da Alemanha, Sepp Herberger, para fora de seu escritório aos berros quando este pediu mil marcos para a seleção calçar Puma. Herberger atravessou o rio e procurou Adi, que aceitou imediatamente ser o roupeiro oficial... Na final sob dilúvio em Berna contra a Hungria invicta de Puskás, Adi colocou pinos longos de metal puro sob medida. A Alemanha conquistou a Copa no 'Milagre de Berna'. E a Adidas tornou-se dona do futebol global."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">FINAL DA COPA 1954</span>
+                <span class="hud-year">4 DE JULHO DE 1954 · BERNA</span>
+              </div>
+              <div class="hud-main">DAS WUNDER VON BERN</div>
+              <div class="hud-sub">A Invenção das Travas Rosqueáveis que Ergueu a Adidas</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Fotografia monumental de Adi Dassler ao lado de Fritz Walter erguendo a Taça Jules Rimet.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 4.3 -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag planned">PLANEJADO</span>
+            <div class="thumb-placeholder">
+              <div class="thumb-placeholder-icon">👑</div>
+              <div class="thumb-placeholder-title">A Traição do Pacto Pelé (1970)</div>
+              <div class="thumb-placeholder-desc">O vídeo clássico da Copa de 1970: Pelé ajoelhado no centro do campo amarrando com calma a Puma King reluzente.</div>
+            </div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 03 · O Golpe do Século</div>
+                  <div class="scene-title">O Pacto Pelé Quebrado no México 70</div>
+                </div>
+                <div class="scene-timecode">10:55 — 12:30 (1m 35s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Apito agudo de árbitro · Silêncio súbito da torcida (Drop Audio total) · Transmissor de TV chiando]</span>
+                "Em 1970, com medo da falência mútuo, as duas empresas assinaram 'O Pacto Pelé': nenhuma das duas faria oferta ao camisa 10. Mas a Puma quebrou a trégua clandestinamente com Hans Henningsen, pagando US$ 120 mil a Pelé. Quartas de final contra o Peru. Transmissão global via satélite em cores. Pelé pede licença ao juiz e se ajoelha para amarrar os cadarços. A câmera dá um close de 10 segundos na Puma King para 500 milhões de telespectadores. A Puma aplicou o maior golpe de guerrilha da história."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">MARKETING DE GUERRILHA</span>
+                <span class="hud-year">JUNHO DE 1970 · GUADALAJARA</span>
+              </div>
+              <div class="hud-main">A CARTADA DA PUMA KING</div>
+              <div class="hud-sub">A Quebra do Pacto Pelé Vista por 500 Milhões de Pessoas</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Zoom óptico no logotipo branco ondulado da Puma no gramado ensolarado de Guadalajara.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ABA: ATO 5 (A RUÍNA PESSOAL, O CASO NAS TELAS & A LIÇÃO MORAL) -->
+    <!-- ========================================== -->
+    <div id="tab-ato5" class="tab-content">
+      <div class="act-banner">
+        <div class="act-banner-info">
+          <h2>Ato 5: A Ruína Pessoal, O Caso nas Telas & A Lição Moral (12:30 — 15:30)</h2>
+          <p>Objetivo Narrativo: Fechar o arco trágico com as mortes e os túmulos opostos; analisar o panorama acionário atual; exibir o quadro obrigatório "O Caso nas Telas" e entregar a lição moral.</p>
+        </div>
+        <div class="act-banner-badge">DURAÇÃO LÍQUIDA: 02:52 · 1080p RENDERIZADO</div>
+      </div>
+
+      <div class="scenes-grid">
+
+        <!-- CENA 5.1 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato5/imagens/cena_01_mortes_sepulturas_opostas.jpg" alt="Túmulos Opostos no Cemitério" class="scene-thumb">
+            <div class="thumb-badge">cena_01_mortes_sepulturas_opostas.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 01 · A Frieza da Sepultura</div>
+                  <div class="scene-title">O Ódio Que Nem a Terra Aproximou</div>
+                </div>
+                <div class="scene-timecode">12:30 — 13:15 (44.6s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Som abafado de folhas secas de outono e fraco monitor cardíaco hospitalar parando]</span>
+                "Em 27 de outubro de 1974, aos setenta e seis anos, Rudolf Dassler sucumbiu a um câncer de pulmão. Quase quatro anos depois, em 6 de setembro de 1978, aos setenta e sete anos, foi Adolf quem parou de respirar após colapso cardíaco. Durante trinta anos, nenhum dos dois tentou o perdão. Seus túmulos foram encomendados para ficarem nos polos mais opostos do cemitério municipal de Herzogenaurach. Nem a terra sagrada teve permissão de aproximar os ossos dos dois irmãos."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">DESFECHO TRÁGICO</span>
+                <span class="hud-year">1974 / 1978 · HERZOGENAURACH</span>
+              </div>
+              <div class="hud-main">A MORTE SEM PERDÃO</div>
+              <div class="hud-sub">Túmulos Mantidos na Maior Distância Geográfica Possível</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Vista fúnebre sob névoa densa com os túmulos nos extremos do cemitério municipal.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 5.2 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato5/imagens/cena_02_perda_controle_paz_2009.jpg" alt="Bolsa de Frankfurt e Paz 2009" class="scene-thumb">
+            <div class="thumb-badge">cena_02_perda_controle_paz_2009.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 02 · A Ironia do Capitalismo</div>
+                  <div class="scene-title">A Perda da Família & Os Bilhões de Mercado</div>
+                </div>
+                <div class="scene-timecode">13:15 — 13:55 (40.2s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Pregão moderno de bolsa de valores e ruído digital de terminais Bloomberg]</span>
+                "Na década de 1990, disputas amargas entre os primos herdeiros e dívidas bancárias forçaram a dinastia Dassler a perder o controle acionário de ambas as marcas. Hoje, nem a Adidas nem a Puma pertencem aos herdeiros de sangue. Tornaram-se corporações abertas na Bolsa de Frankfurt: Adidas com mais de € 21 bilhões/ano e Puma com cerca de € 8 bilhões. Em 2009, num gesto patrocinado pela ONU, operários das duas empresas jogaram um amistoso juntos, pondo fim a 60 anos de hostilidade."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Planejamento de HUD</span>
+                <span>Posição: Topo Esquerdo</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">MERCADO GLOBAL</span>
+                <span class="hud-year">ERA CONTEMPORÂNEA</span>
+              </div>
+              <div class="hud-main">O PLACAR HISTÓRICO DA RIVALIDADE</div>
+              <div class="hud-sub">Adidas (€ 42B Market Cap) vs. Puma (€ 6,5B Market Cap)</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Pregão tecnológico da Bolsa de Frankfurt integrado ao aperto de mãos do amistoso da ONU de 2009.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 5.3 -->
+        <div class="scene-card highlight-gold">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato5/imagens/cena_03_caso_nas_telas_filme_livro.jpg" alt="Duelo de Irmãos 2016 e Sneaker Wars" class="scene-thumb">
+            <div class="thumb-badge">cena_03_caso_nas_telas_filme_livro.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num" style="color: var(--gold-primary);">Cena 03 · [QUADRO OBRIGATÓRIO: O CASO NAS TELAS]</div>
+                  <div class="scene-title">O Filme de 2016 & A Literatura Investigativa</div>
+                </div>
+                <div class="scene-timecode">13:55 — 14:35 (39.8s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Som clássico de projetor 35mm girando película em alta rotação misturado a trilha orquestral]</span>
+                "Essa tragédia shakespeariana era cinematográfica demais para ficar restrita aos livros. Em 2016, a TV alemã lançou o filme 'Duelo de Irmãos' (Duell der Brüder), dirigido por Oliver Dommenget. A produção, com Ken Duken (Adi) e Torben Liebrecht (Rudi), retrata com fidelidade cirúrgica a claustrofobia da mansão e a cartada em Berlim... Para quem busca a investigação documental crua, o livro clássico 'Sneaker Wars', de Barbara Smit, desenterra as atas secretas de espionagem que inspiraram o filme."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Quadro Editorial de Referência</span>
+                <span>Posição: Split Lateral Ouro</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">O CASO NAS TELAS</span>
+                <span class="hud-year">PRODUÇÃO DE 2016</span>
+              </div>
+              <div class="hud-main">DUELO DE IRMÃOS (DUELL DER BRÜDER)</div>
+              <div class="hud-sub">Dir. Oliver Dommenget · Livro de Referência: Sneaker Wars (Barbara Smit)</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Mesa investigativa de arquivo com cartaz do filme alemão, livro Sneaker Wars, lente e carimbo confidencial.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENA 5.4 -->
+        <div class="scene-card">
+          <div class="scene-thumb-container">
+            <span class="thumb-status-tag rendered">✓ RENDERIZADO</span>
+            <img src="producao/ato5/imagens/cena_04_licao_moral_encerramento.jpg" alt="A Lição Moral e End Screen" class="scene-thumb">
+            <div class="thumb-badge">cena_04_licao_moral_encerramento.jpg</div>
+          </div>
+          <div class="scene-details">
+            <div>
+              <div class="scene-header">
+                <div>
+                  <div class="scene-num">Cena 04 · O Fechamento Editorial</div>
+                  <div class="scene-title">A Lição Moral & Convocação de Inscrição</div>
+                </div>
+                <div class="scene-timecode">14:35 — 15:22 (43.8s)</div>
+              </div>
+              <div class="narration-box">
+                <span class="sfx-tag">🎧 [SFX: Piano solo lento, dedilhando notas graves e reflexivas · Vento no cemitério retorna suavemente]</span>
+                "No final das contas, o que resta do legado dos irmãos Dassler? Adolf e Rudolf provaram que o ódio, o ciúme e a obsessão podem erguer arranha-céus, inventar o marketing global e movimentar dezenas de bilhões de dólares. Mas o sucesso material é incapaz de comprar a paz de espírito. Terminaram seus dias solitários, carcomidos pelo rancor, encarando o silêncio de sepulturas separadas pelo vazio... Se esta investigação agregou valor à sua visão dos negócios, inscreva-se no Códice Corporativo."
+              </div>
+            </div>
+            <div class="hud-preview">
+              <div class="hud-preview-label">
+                <span>Elementos de Tela Final</span>
+                <span>Posição: End Screen 1080p</span>
+              </div>
+              <div class="hud-header-line">
+                <span class="hud-tag">CONCLUSÃO DO DOSSIÊ</span>
+                <span class="hud-year">EPISÓDIO 01</span>
+              </div>
+              <div class="hud-main">CÓDICE CORPORATIVO</div>
+              <div class="hud-sub">A Anatomia do Poder, da Ganância e dos Negócios</div>
+            </div>
+            <div class="motion-note">
+              <span class="motion-icon">✦</span>
+              <span><strong>Direção de Arte:</strong> Moldura oficial Códice Corporativo, selo circular, cards de recomendação e fade to black definitivo.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <footer>
+      <span>CÓDICE CORPORATIVO · Sistema de Produção Automatizada & Dossiês Históricos</span>
+    </footer>
+  </div>
+
+  <script>
+    function switchTab(actId) {
+      // Remover classe active de todos os botões e conteúdos
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+      // Ativar o botão selecionado
+      const activeBtn = document.getElementById('btn-' + actId);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      // Ativar o conteúdo selecionado
+      const activeContent = document.getElementById('tab-' + actId);
+      if (activeContent) activeContent.classList.add('active');
+
+      // Atualizar o hash na URL sem scroll
+      if (history.replaceState) {
+        history.replaceState(null, null, '#' + actId);
+      }
+    }
+
+    // Suporte aos Modelos de Capa de Abertura de Ato
+    const coversData = {
+      1: {
+        badge: "ATO I · CAPÍTULO 01",
+        img: "assets/capas/capa_ato1.jpg",
+        timing: "<strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Abertura do vídeo: Surge do preto absoluto com fade-in suave (0.8s), Ken Burns expansivo lento (1.00x → 1.03x) e corte fluido para a Cena 01 (Sapatos nas pedras).",
+        sfx: "[SFX: Grave profundo de impacto + sussurros urbanos + ruído de passos em pedras medievais]."
+      },
+      2: {
+        badge: "ATO II · CAPÍTULO 02",
+        img: "producao/ato2/imagens/capa_ato2.jpg",
+        timing: "<strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Transição do Ato 1 para o Ato 2: Fade-in suave de 0.6s, sustentação de 2.2s para leitura dos metadados históricos e dissolução cruzada direta para a Cena 01 (A Lavanderia de Pauline).",
+        sfx: "[SFX: Sub-bass boom cinematográfico com eco sombrio de reverbação + estalo seco metálico de carimbo confidencial]."
+      },
+      3: {
+        badge: "ATO III · CAPÍTULO 03",
+        img: "assets/capas/capa_ato3.jpg",
+        timing: "<strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Transição do Ato 2 para o Ato 3: Dip to black rápido (0.3s) com entrada dramática da capa sob iluminação âmbar e corte seco para a tensão do abrigo de 1943.",
+        sfx: "[SFX: Sirene antiaérea abafada ao longe + som grave de trovão bélico distante]."
+      },
+      4: {
+        badge: "ATO IV · CAPÍTULO 04",
+        img: "assets/capas/capa_ato4.jpg",
+        timing: "<strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Transição do Ato 3 para o Ato 4: Flash óptico sutil (0.2s) simulando flashes de repórteres esportivos e corte para os gramados enlameados da Suíça.",
+        sfx: "[SFX: Apito de árbitro + rugido ensurdecedor de estádio lotado + cliques rápidos de câmeras mecânicas]."
+      },
+      5: {
+        badge: "ATO V · CAPÍTULO 05",
+        img: "assets/capas/capa_ato5.jpg",
+        timing: "<strong>Duração:</strong> 3.5 segundos.<br><strong>Motion:</strong> Transição do Ato 4 para o Ato 5: Fade lento do preto (1.0s) criando solenidade máxima antes de entrar na tomada aérea dos túmulos no cemitério.",
+        sfx: "[SFX: Vento gélido soprando sobre folhas secas + badalar fúnebre solitário de sino de igreja]."
+      }
+    };
+
+    let currentCoverAct = 2;
+    let currentCoverMode = 'poster';
+
+    function toggleCoverMode(mode) {
+      currentCoverMode = mode;
+      document.getElementById('btn-mode-poster').classList.toggle('active', mode === 'poster');
+      document.getElementById('btn-mode-pure').classList.toggle('active', mode === 'pure');
+
+      const imgElem = document.getElementById('cover-preview-img');
+      const linkElem = document.getElementById('cover-link-hd');
+
+      if (currentCoverAct === 2) {
+        const src = (mode === 'pure') ? 'producao/ato2/imagens/capa_ato2_arte_pura.jpg?v=' + Date.now() : 'producao/ato2/imagens/capa_ato2.jpg?v=' + Date.now();
+        if (imgElem) imgElem.src = src;
+        if (linkElem) linkElem.href = (mode === 'pure') ? 'producao/ato2/imagens/capa_ato2_arte_pura.jpg' : 'producao/ato2/imagens/capa_ato2.jpg';
+      }
+    }
+
+    function selectCover(actNum) {
+      currentCoverAct = actNum;
+      const data = coversData[actNum];
+      if (!data) return;
+
+      // Atualizar botões
+      document.querySelectorAll('.cover-tab-btn').forEach(btn => btn.classList.remove('active'));
+      const activeBtn = document.getElementById('cover-btn-' + actNum);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      // Atualizar imagem e link
+      const imgElem = document.getElementById('cover-preview-img');
+      const linkElem = document.getElementById('cover-link-hd');
+      const src = data.img + '?v=' + Date.now();
+      if (imgElem) imgElem.src = src;
+      if (linkElem) linkElem.href = data.img;
+
+      // Atualizar badge e specs
+      const badgeElem = document.getElementById('cover-badge-display');
+      if (badgeElem) badgeElem.textContent = data.badge;
+
+      const timingElem = document.getElementById('cover-spec-timing');
+      if (timingElem) timingElem.innerHTML = data.timing;
+
+      const sfxElem = document.getElementById('cover-spec-sfx');
+      if (sfxElem) sfxElem.innerHTML = '<span style="color: var(--amber-accent);">' + data.sfx + '</span>';
+    }
+
+    // Suporte ao carregar com Hash na URL (ex: #ato2)
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (hash && ['ato1', 'ato2', 'ato3', 'ato4', 'ato5'].includes(hash)) {
+        switchTab(hash);
+      }
+    });
+  </script>
+</body>
+</html>

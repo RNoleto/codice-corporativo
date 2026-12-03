@@ -1,0 +1,1737 @@
+{
+  "payload": {
+    "canvasOrigin": [
+      10072.131985615924,
+      9359.796247543409
+    ],
+    "canvasZoom": 1,
+    "color": "#007AFF",
+    "connections": [
+      {
+        "createdAt": "2026-11-17T17:54:25Z",
+        "id": "99dca7bf-5bca-423f-bcbd-4076effa13c5",
+        "ropePoints": [
+          [
+            10820,
+            9960
+          ],
+          [
+            10810.05910778361,
+            9975.387469111356
+          ],
+          [
+            10800.273940344043,
+            9989.698305885579
+          ],
+          [
+            10790.037688479713,
+            10003.647892349445
+          ],
+          [
+            10779.31265524471,
+            10017.17861306703
+          ],
+          [
+            10768.06549145131,
+            10030.228884841958
+          ],
+          [
+            10756.262969001027,
+            10042.727640532708
+          ],
+          [
+            10743.873452104439,
+            10054.592281704474
+          ],
+          [
+            10730.869431591555,
+            10065.72709342188
+          ],
+          [
+            10717.231028023716,
+            10076.022232271747
+          ],
+          [
+            10702.95058197438,
+            10085.353796368323
+          ],
+          [
+            10688.038243314017,
+            10093.585694970709
+          ],
+          [
+            10672.527551606632,
+            10100.574331824562
+          ],
+          [
+            10656.480655689169,
+            10106.176188623056
+          ],
+          [
+            10639.992070981001,
+            10110.258454992294
+          ],
+          [
+            10623.188848551004,
+            10112.712243047847
+          ],
+          [
+            10606.22513272825,
+            10113.466312408307
+          ],
+          [
+            10589.27070071229,
+            10112.497752634978
+          ],
+          [
+            10572.495510439005,
+            10109.836101499803
+          ],
+          [
+            10556.051771242559,
+            10105.568694228048
+          ],
+          [
+            10540,
+            10100
+          ]
+        ],
+        "terminalIdA": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+        "terminalIdB": "0754715b-898b-4969-ba43-e8dbe274b1bd"
+      },
+      {
+        "createdAt": "2026-11-17T17:54:50Z",
+        "id": "5578dd93-bb85-41d7-8b76-196afef5c14d",
+        "ropePoints": [
+          [
+            10420,
+            9710
+          ],
+          [
+            10407.034853226605,
+            9747.238766722743
+          ],
+          [
+            10393.45469227709,
+            9783.469926124468
+          ],
+          [
+            10378.849763261174,
+            9819.257660571047
+          ],
+          [
+            10363.06533993413,
+            9854.494075835835
+          ],
+          [
+            10345.916284121746,
+            9889.036568744861
+          ],
+          [
+            10327.178952269724,
+            9922.69092151257
+          ],
+          [
+            10306.584605423055,
+            9955.187940276654
+          ],
+          [
+            10283.816417078828,
+            9986.147840759759
+          ],
+          [
+            10258.518380459662,
+            10015.027583305127
+          ],
+          [
+            10230.333098304458,
+            10041.051241756963
+          ],
+          [
+            10198.99864011797,
+            10063.14020956379
+          ],
+          [
+            10164.591528172905,
+            10080.008332633017
+          ],
+          [
+            10130.510349219974,
+            10097.468713293254
+          ],
+          [
+            10120.12912419458,
+            10134.553404624188
+          ],
+          [
+            10119.158971581532,
+            10172.80697183212
+          ],
+          [
+            10117.840710185103,
+            10211.002154273987
+          ],
+          [
+            10116.103543632811,
+            10249.133174594826
+          ],
+          [
+            10113.553811205042,
+            10287.175100098735
+          ],
+          [
+            10108.714103225266,
+            10324.954597848315
+          ],
+          [
+            10080,
+            10350
+          ]
+        ],
+        "terminalIdA": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+        "terminalIdB": "e477305d-c9f9-49a2-8d01-21dbbf02d866"
+      },
+      {
+        "createdAt": "2026-11-17T17:54:50Z",
+        "id": "be2d1ca9-ef58-4f22-8d3f-7c3dd9b1b2d0",
+        "ropePoints": [
+          [
+            10420,
+            9710
+          ],
+          [
+            10354.425361299887,
+            9747.379002492402
+          ],
+          [
+            10289.879770926473,
+            9782.363081810387
+          ],
+          [
+            10224.531912252689,
+            9815.783694657008
+          ],
+          [
+            10158.398387972788,
+            9847.575862748405
+          ],
+          [
+            10091.501822694756,
+            9877.680815088062
+          ],
+          [
+            10023.868174825273,
+            9906.0406743481
+          ],
+          [
+            9955.526960681798,
+            9932.59860697831
+          ],
+          [
+            9886.511492103515,
+            9957.29916322753
+          ],
+          [
+            9816.859196614925,
+            9980.08863824678
+          ],
+          [
+            9746.61112819222,
+            10000.915715599307
+          ],
+          [
+            9675.811370744323,
+            10019.732032140611
+          ],
+          [
+            9604.507969932896,
+            10036.492308660061
+          ],
+          [
+            9532.753803841793,
+            10051.154703257072
+          ],
+          [
+            9460.606341158385,
+            10063.681446301494
+          ],
+          [
+            9388.12664061105,
+            10074.040263556579
+          ],
+          [
+            9315.389740054663,
+            10082.30779125526
+          ],
+          [
+            9262.202163662072,
+            10135.112809461745
+          ],
+          [
+            9249.577749924409,
+            10206.844014456688
+          ],
+          [
+            9235.010288333377,
+            10278.467736991692
+          ],
+          [
+            9220,
+            10350
+          ]
+        ],
+        "terminalIdA": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+        "terminalIdB": "02ed0879-1a11-4c28-953d-9fdc30eda8dc"
+      },
+      {
+        "createdAt": "2026-11-17T17:54:50Z",
+        "id": "9d47e1e8-d2a2-404c-b647-bf2a93fb7bc1",
+        "ropePoints": [
+          [
+            10820,
+            9960
+          ],
+          [
+            10830.719373806669,
+            9980.43594324411
+          ],
+          [
+            10842.132455759234,
+            9999.898221971573
+          ],
+          [
+            10854.695509366922,
+            10018.597259468177
+          ],
+          [
+            10868.6034547663,
+            10036.272697117913
+          ],
+          [
+            10884.065093422883,
+            10052.55760818748
+          ],
+          [
+            10901.272945430035,
+            10066.935285753858
+          ],
+          [
+            10920.32836433887,
+            10078.706577863795
+          ],
+          [
+            10941.095475096085,
+            10087.051119473426
+          ],
+          [
+            10958.354968161177,
+            10101.037715863731
+          ],
+          [
+            10959.973996890476,
+            10124.614707882178
+          ],
+          [
+            10961.213140329455,
+            10147.436801483951
+          ],
+          [
+            10962.561861187083,
+            10170.202140082227
+          ],
+          [
+            10964.017740184761,
+            10192.905960655113
+          ],
+          [
+            10965.599636045516,
+            10215.543825204993
+          ],
+          [
+            10967.332179843728,
+            10238.11347576165
+          ],
+          [
+            10969.248399465427,
+            10260.615929486523
+          ],
+          [
+            10971.39392064472,
+            10283.05482001349
+          ],
+          [
+            10973.834029656196,
+            10305.43376628668
+          ],
+          [
+            10976.665791109674,
+            10327.751593549112
+          ],
+          [
+            10980,
+            10350
+          ]
+        ],
+        "terminalIdA": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+        "terminalIdB": "f1ada544-3fb8-437b-b0ed-203e32899adb"
+      }
+    ],
+    "createdAt": "2026-11-17T15:37:51Z",
+    "dockEdge": "trailing",
+    "drawings": [],
+    "groundFloorBranch": "dev",
+    "icon": "flask-conical",
+    "id": "9e35c246-df32-4518-b636-2f744373a29d",
+    "isPinned": false,
+    "lastOpenedAt": "2026-11-18T11:12:48Z",
+    "locationType": "local",
+    "name": "Códice Corporativo",
+    "nodes": [
+      {
+        "content": {
+          "terminal": {
+            "_0": {
+              "activeChatThread": 0,
+              "agentType": "antigravity_cli",
+              "chatThreads": [
+                "AF36D42D-4F97-4268-BD9A-25F2E8107564",
+                "FA80A8D8-3C09-72A2-2C1C-7675F0696597",
+                "7B49691F-FBEA-8C22-6533-8F9A4BC1C811",
+                "8561EDD9-0C09-82FF-0DE0-23F0F6F5EA97",
+                "DA4A7138-C7AF-7DCF-8419-3EB76D23790D",
+                "C29BFC8F-688A-38E7-E7C3-93C63BC38F38",
+                "4BFF806C-CB70-8B5E-65F3-4F2BA0F6FECC"
+              ],
+              "codexDaemonMigration": "untouched",
+              "color": "#007AFF",
+              "command": "agy",
+              "fontSize": 13,
+              "icon": "brain",
+              "id": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+              "isManager": true,
+              "isUnloaded": false,
+              "lastActiveAt": "2026-11-17T16:12:01Z",
+              "monitorWithOmbro": true,
+              "name": "Boss",
+              "prefersChatMode": false,
+              "restartsKeptAliveSession": false,
+              "runningResumeCommand": "agy --conversation=a96f7912-b15f-44aa-bf5e-921c271b12e5",
+              "scrollbackFile": "af36d42d-4f97-4268-bd9a-25f2e8107564.scrollback",
+              "scrollbackLineCount": 0,
+              "shellPath": "",
+              "showsShellWindowDuringTurns": true,
+              "startInChatMode": false,
+              "status": "stopped",
+              "workingDirectory": ""
+            }
+          }
+        },
+        "createdAt": "2026-11-17T16:12:01Z",
+        "frame": [
+          [
+            10420,
+            9460
+          ],
+          [
+            800,
+            500
+          ]
+        ],
+        "id": "af36d42d-4f97-4268-bd9a-25f2e8107564",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T19:39:10Z",
+        "zIndex": 77
+      },
+      {
+        "content": {
+          "fileTree": {
+            "_0": {
+              "currentPath": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube",
+              "editorOpenPaths": [],
+              "editorVisible": false,
+              "editorWrapsText": false,
+              "expandedPaths": [],
+              "id": "0e426e6f-6a82-40dd-86ad-a19b99c14c65",
+              "pinnedExpandedPaths": [],
+              "pinnedPaths": [],
+              "pinnedSectionCollapsed": false,
+              "rootPath": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube",
+              "showHiddenFiles": true,
+              "sortOrder": "name",
+              "sortReversed": false,
+              "treeColumnWidth": 300,
+              "viewMode": "list"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T16:12:51Z",
+        "frame": [
+          [
+            9100,
+            9320
+          ],
+          [
+            580,
+            440
+          ]
+        ],
+        "id": "0e426e6f-6a82-40dd-86ad-a19b99c14c65",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T16:43:01Z",
+        "zIndex": 72
+      },
+      {
+        "content": {
+          "portal": {
+            "_0": {
+              "chromeHidden": false,
+              "id": "1E5ACA7A-2B5D-4DAC-853B-C9A9999567DD",
+              "isMuted": false,
+              "isUnloaded": false,
+              "name": "Guia Operacional YouTube",
+              "source": {
+                "localFile": {
+                  "_0": "C:/Users/95661913249/Documents/Pessoal/youtube/assets/identidade-visual-showcase.html"
+                }
+              },
+              "status": "ready",
+              "storageScope": "isolated"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T16:15:25Z",
+        "frame": [
+          [
+            11560,
+            8520
+          ],
+          [
+            1360,
+            1200
+          ]
+        ],
+        "id": "445e7ecf-83dd-49f2-8cc2-029d174db4b7",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T16:39:28Z",
+        "zIndex": 70
+      },
+      {
+        "content": {
+          "stickyNote": {
+            "_0": {
+              "color": "yellow",
+              "fileName": "Brief & Anotações.md",
+              "fontSize": 14,
+              "hasCustomName": true,
+              "isContentLocked": false,
+              "isPreviewing": true,
+              "storageMode": {
+                "managed": {}
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-17T16:19:18Z",
+        "frame": [
+          [
+            10140,
+            8940
+          ],
+          [
+            360,
+            260
+          ]
+        ],
+        "id": "88b58291-0580-4e97-85e4-9c4b1dc74d6e",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T13:36:13Z",
+        "zIndex": 59
+      },
+      {
+        "content": {
+          "stickyNote": {
+            "_0": {
+              "color": "yellow",
+              "fileName": "Equipe de Subagents.md",
+              "fontSize": 14,
+              "hasCustomName": true,
+              "isContentLocked": false,
+              "isPreviewing": true,
+              "storageMode": {
+                "managed": {}
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-17T16:44:49Z",
+        "frame": [
+          [
+            10540,
+            8940
+          ],
+          [
+            360,
+            260
+          ]
+        ],
+        "id": "1314b27b-6d18-41d0-befe-a8058e565c6c",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T13:35:55Z",
+        "zIndex": 58
+      },
+      {
+        "content": {
+          "terminal": {
+            "_0": {
+              "activeChatThread": 0,
+              "agentType": "antigravity_cli",
+              "assignedRoleId": "D046F468-B711-45D5-A478-5C1F5F7C5C8E",
+              "chatThreads": [
+                "0754715B-898B-4969-BA43-E8DBE274B1BD",
+                "84A87B99-C59F-F011-CEE6-1839F1457C91",
+                "70F3BB61-286B-8705-12A0-12FA67FDCA4E",
+                "5957E6C4-147E-F0DF-7638-6D37ADE6BEE0",
+                "08C19FF6-EA4B-2991-5D7B-F93BC1FFFB4A",
+                "A087AFC3-B971-28A3-9526-1DB3917F0E91",
+                "95B55132-9CC5-7F6E-F4EA-46E7E48A1174"
+              ],
+              "codexDaemonMigration": "untouched",
+              "color": "#007AFF",
+              "command": "agy",
+              "fontSize": 13,
+              "icon": "eye",
+              "id": "0754715b-898b-4969-ba43-e8dbe274b1bd",
+              "isManager": false,
+              "isUnloaded": false,
+              "lastActiveAt": "2026-11-17T17:54:25Z",
+              "monitorWithOmbro": true,
+              "name": "Radar",
+              "prefersChatMode": false,
+              "restartsKeptAliveSession": false,
+              "runningResumeCommand": "agy --conversation=83f591bb-45b0-48c1-95bc-e43d911a2856",
+              "scrollbackFile": "0754715b-898b-4969-ba43-e8dbe274b1bd.scrollback",
+              "scrollbackLineCount": 0,
+              "shellPath": "",
+              "showsShellWindowDuringTurns": true,
+              "startInChatMode": false,
+              "status": "running",
+              "workingDirectory": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T17:54:25Z",
+        "frame": [
+          [
+            10140,
+            10100
+          ],
+          [
+            800,
+            500
+          ]
+        ],
+        "id": "0754715b-898b-4969-ba43-e8dbe274b1bd",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T13:35:27Z",
+        "zIndex": 56
+      },
+      {
+        "content": {
+          "terminal": {
+            "_0": {
+              "activeChatThread": 0,
+              "agentType": "antigravity_cli",
+              "assignedRoleId": "D49E6180-1C08-48E0-8FDC-8BD90DBAD418",
+              "chatThreads": [
+                "E477305D-C9F9-49A2-8D01-21DBBF02D866",
+                "DA3ECC71-EA41-3D01-ED3D-21D35974E421",
+                "6A0DD203-A072-D7DD-B9FD-70E5D4F3C0EF",
+                "4DBC66A9-BFA6-4464-3D56-72B7F9C3CB09",
+                "5D2DFE02-D5C6-7543-CB27-440E79DE2043",
+                "6C4EFBC6-8C02-CB8A-3C37-3DFF6D6EFB79",
+                "039BF779-68B8-DA81-42D4-96D976A540CA"
+              ],
+              "codexDaemonMigration": "untouched",
+              "color": "#AF52DE",
+              "command": "agy",
+              "fontSize": 13,
+              "icon": "pencil.and.ruler",
+              "id": "e477305d-c9f9-49a2-8d01-21dbbf02d866",
+              "isManager": false,
+              "isUnloaded": false,
+              "lastActiveAt": "2026-11-17T17:54:50Z",
+              "monitorWithOmbro": true,
+              "name": "Cronista",
+              "prefersChatMode": false,
+              "restartsKeptAliveSession": false,
+              "runningResumeCommand": "agy --conversation=773f75e0-2d60-4f9b-8cc1-8b165dc69249",
+              "scrollbackFile": "e477305d-c9f9-49a2-8d01-21dbbf02d866.scrollback",
+              "scrollbackLineCount": 0,
+              "shellPath": "",
+              "showsShellWindowDuringTurns": true,
+              "startInChatMode": false,
+              "status": "running",
+              "workingDirectory": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T17:54:50Z",
+        "frame": [
+          [
+            9280,
+            10100
+          ],
+          [
+            800,
+            500
+          ]
+        ],
+        "id": "e477305d-c9f9-49a2-8d01-21dbbf02d866",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-17T18:53:13Z",
+        "zIndex": 46
+      },
+      {
+        "content": {
+          "terminal": {
+            "_0": {
+              "activeChatThread": 0,
+              "agentType": "antigravity_cli",
+              "assignedRoleId": "CD24CF70-68BA-43E4-85C3-E51C9FA47D6C",
+              "chatThreads": [
+                "02ED0879-1A11-4C28-953D-9FDC30EDA8DC",
+                "97C3EE10-367F-94C1-E24D-07090CA5AE58",
+                "2EEE11AA-4261-FB35-0B27-60C4E84FB3F2",
+                "6827E5B6-9B18-37B7-6EB4-B2A05EDB9BC1",
+                "349FE8C3-E6CC-AF06-D17B-D7DABD15F642",
+                "43D715F6-B312-6FB2-40F3-B4725C4F4CE0",
+                "CCCA84C6-D87E-CC74-17CD-C93E0D1C8D92"
+              ],
+              "codexDaemonMigration": "untouched",
+              "color": "#FFCC00",
+              "command": "agy",
+              "fontSize": 13,
+              "icon": "wand.and.stars",
+              "id": "02ed0879-1a11-4c28-953d-9fdc30eda8dc",
+              "isManager": false,
+              "isUnloaded": false,
+              "lastActiveAt": "2026-11-17T17:54:50Z",
+              "monitorWithOmbro": true,
+              "name": "Vitrine",
+              "prefersChatMode": false,
+              "restartsKeptAliveSession": false,
+              "runningResumeCommand": "agy --conversation=19028e1a-b46c-46a4-a104-f8de579d25a5",
+              "scrollbackFile": "02ed0879-1a11-4c28-953d-9fdc30eda8dc.scrollback",
+              "scrollbackLineCount": 0,
+              "shellPath": "",
+              "showsShellWindowDuringTurns": true,
+              "startInChatMode": false,
+              "status": "running",
+              "workingDirectory": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T17:54:50Z",
+        "frame": [
+          [
+            8420,
+            10100
+          ],
+          [
+            800,
+            500
+          ]
+        ],
+        "id": "02ed0879-1a11-4c28-953d-9fdc30eda8dc",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-17T18:47:22Z",
+        "zIndex": 41
+      },
+      {
+        "content": {
+          "terminal": {
+            "_0": {
+              "activeChatThread": 0,
+              "agentType": "antigravity_cli",
+              "assignedRoleId": "8B1CDD93-4068-43A2-889C-2B54FD2016D3",
+              "chatThreads": [
+                "F1ADA544-3FB8-437B-B0ED-203E32899ADB",
+                "C385D6AF-3528-E46D-A19A-4D1E2303FFFC",
+                "53285C2C-D3F2-6A1B-2BEC-0D1DC81DDE92",
+                "041AAF7D-67E6-9E2D-78C2-89CF524A4A5C",
+                "EF359F4A-18BB-44DD-D700-1B62EDDB6563",
+                "63542D0C-91D5-5CD3-0F24-384646B0136C",
+                "451F725C-8C89-6EC5-AF7C-73810F4E069D"
+              ],
+              "codexDaemonMigration": "untouched",
+              "color": "#34C759",
+              "command": "agy",
+              "fontSize": 13,
+              "icon": "camera",
+              "id": "f1ada544-3fb8-437b-b0ed-203e32899adb",
+              "isManager": false,
+              "isUnloaded": false,
+              "lastActiveAt": "2026-11-17T17:54:50Z",
+              "monitorWithOmbro": true,
+              "name": "Cena",
+              "prefersChatMode": false,
+              "restartsKeptAliveSession": false,
+              "runningResumeCommand": "agy --conversation=5623bc19-0817-4194-96f5-9929bfb2a3b7",
+              "scrollbackFile": "f1ada544-3fb8-437b-b0ed-203e32899adb.scrollback",
+              "scrollbackLineCount": 0,
+              "shellPath": "",
+              "showsShellWindowDuringTurns": true,
+              "startInChatMode": false,
+              "status": "running",
+              "workingDirectory": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T17:54:50Z",
+        "frame": [
+          [
+            10980,
+            10100
+          ],
+          [
+            800,
+            500
+          ]
+        ],
+        "id": "f1ada544-3fb8-437b-b0ed-203e32899adb",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T16:41:14Z",
+        "zIndex": 71
+      },
+      {
+        "content": {
+          "stickyNote": {
+            "_0": {
+              "color": "orange",
+              "fileName": "Sugestões de Piloto.md",
+              "fontSize": 14,
+              "hasCustomName": true,
+              "isContentLocked": false,
+              "isPreviewing": true,
+              "storageMode": {
+                "managed": {}
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-17T18:07:13Z",
+        "frame": [
+          [
+            10960,
+            8940
+          ],
+          [
+            300,
+            250
+          ]
+        ],
+        "id": "0a616b21-73c2-43f3-b4a1-9929ac338456",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-17T18:07:37Z",
+        "zIndex": 36
+      },
+      {
+        "content": {
+          "portal": {
+            "_0": {
+              "chromeHidden": false,
+              "id": "CFA9E6BD-3838-42A5-8469-46B5621D9ACB",
+              "isMuted": false,
+              "isUnloaded": false,
+              "name": "Preview Vídeo Ato 1",
+              "source": {
+                "localFile": {
+                  "_0": "C:/Users/95661913249/Documents/Pessoal/youtube/player_ato1.html"
+                }
+              },
+              "status": "ready",
+              "storageScope": "isolated"
+            }
+          }
+        },
+        "createdAt": "2026-11-17T18:54:29Z",
+        "frame": [
+          [
+            12220,
+            9860
+          ],
+          [
+            1060,
+            940
+          ]
+        ],
+        "id": "082f32b4-f815-4db0-981a-7ef8cc67e860",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T19:48:19Z",
+        "zIndex": 81
+      },
+      {
+        "content": {
+          "portal": {
+            "_0": {
+              "chromeHidden": false,
+              "currentURL": "file:///C:/Users/95661913249/Documents/Pessoal/youtube/a-guerra-dos-irmaos-dassler-adidas-vs-puma.html#ato2",
+              "id": "FF50E5D5-2EB1-4CE9-8FF6-42CDBB4D7FC6",
+              "isMuted": false,
+              "isUnloaded": false,
+              "name": "Roteiro Adidas vs Puma",
+              "source": {
+                "localFile": {
+                  "_0": "C:/Users/95661913249/Documents/Pessoal/youtube/a-guerra-dos-irmaos-dassler-adidas-vs-puma.html"
+                }
+              },
+              "status": "ready",
+              "storageScope": "isolated"
+            }
+          }
+        },
+        "createdAt": "2026-11-18T11:47:18Z",
+        "frame": [
+          [
+            12960,
+            8520
+          ],
+          [
+            1900,
+            1256
+          ]
+        ],
+        "id": "bbac7614-cb04-429c-9e52-38c1177170e4",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T18:37:07Z",
+        "zIndex": 74
+      },
+      {
+        "content": {
+          "portal": {
+            "_0": {
+              "chromeHidden": false,
+              "currentURL": "https://www.youtube.com/@CodiceCorporativo",
+              "id": "EB54EA2D-EE20-4D28-9D72-5E4B5BBCD8EF",
+              "isMuted": false,
+              "isUnloaded": false,
+              "name": "Login YouTube",
+              "source": {
+                "url": {
+                  "_0": "https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=218824866443-m5f0ki9gd2eu62g4gu9bkiq4ft08o5mi.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A63289%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.force-ssl&state=BaR4albiuwQBbcRswrz11ZeJQAek3l&code_challenge=nAgvvVpXdjrAKuyE2b7sA_upJLJRilPVZAdUNvxB9Lw&code_challenge_method=S256&prompt=consent&access_type=offline"
+                }
+              },
+              "status": "ready",
+              "storageScope": "isolated"
+            }
+          }
+        },
+        "createdAt": "2026-11-18T15:11:50Z",
+        "frame": [
+          [
+            11420,
+            11140
+          ],
+          [
+            1900,
+            1256
+          ]
+        ],
+        "id": "a76f7700-7eb3-4c11-9f83-a9b1dac0c769",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T18:44:45Z",
+        "zIndex": 76
+      },
+      {
+        "content": {
+          "stickyNote": {
+            "_0": {
+              "color": "yellow",
+              "fileName": "Status da Produção dos Atos.md",
+              "fontSize": 14,
+              "hasCustomName": true,
+              "isContentLocked": false,
+              "isPreviewing": true,
+              "storageMode": {
+                "managed": {}
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-18T19:39:35Z",
+        "frame": [
+          [
+            9800,
+            8940
+          ],
+          [
+            300,
+            250
+          ]
+        ],
+        "id": "4b2aaa64-89cf-43cf-bb5d-08e8352c8d16",
+        "isLocked": false,
+        "isRedacted": false,
+        "lastModifiedAt": "2026-11-18T19:44:55Z",
+        "zIndex": 80
+      }
+    ],
+    "noteConnections": [
+      {
+        "createdAt": "2026-11-17T16:19:18Z",
+        "id": "ddb722de-7479-4703-af28-9f4f724dca74",
+        "noteNodeId": "88b58291-0580-4e97-85e4-9c4b1dc74d6e",
+        "ropePoints": [
+          [
+            10820,
+            9460
+          ],
+          [
+            10792.774320140765,
+            9458.111582383537
+          ],
+          [
+            10766.408697554718,
+            9452.765012054448
+          ],
+          [
+            10740.941482623744,
+            9444.032026721476
+          ],
+          [
+            10716.676325632281,
+            9432.306504102939
+          ],
+          [
+            10693.781381111394,
+            9418.030024100906
+          ],
+          [
+            10672.312086377973,
+            9401.629073301
+          ],
+          [
+            10652.24468098708,
+            9383.482042179041
+          ],
+          [
+            10633.507262715239,
+            9363.907136999933
+          ],
+          [
+            10616.003719990387,
+            9343.163617873313
+          ],
+          [
+            10599.629902303663,
+            9321.459654727923
+          ],
+          [
+            10584.283189823493,
+            9298.961977598685
+          ],
+          [
+            10569.866619858738,
+            9275.80342617441
+          ],
+          [
+            10556.290826352735,
+            9252.08918540185
+          ],
+          [
+            10543.474828569093,
+            9227.903252652392
+          ],
+          [
+            10531.270506850258,
+            9203.352380822822
+          ],
+          [
+            10520.292043062533,
+            9178.10145284713
+          ],
+          [
+            10514.958322227736,
+            9151.183325121867
+          ],
+          [
+            10509.727182964625,
+            9124.177335883094
+          ],
+          [
+            10504.760551687645,
+            9097.107183895518
+          ],
+          [
+            10500,
+            9070
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-17T16:44:49Z",
+        "id": "5c9ab95d-5c51-4ecb-a476-f45682dcd386",
+        "noteNodeId": "1314b27b-6d18-41d0-befe-a8058e565c6c",
+        "ropePoints": [
+          [
+            10820,
+            9460
+          ],
+          [
+            10805.5134795763,
+            9463.07932476085
+          ],
+          [
+            10791.359108381741,
+            9458.93875705261
+          ],
+          [
+            10779.866451365398,
+            9449.621863564464
+          ],
+          [
+            10770.943142989321,
+            9437.757465189836
+          ],
+          [
+            10763.85573994902,
+            9424.653860892931
+          ],
+          [
+            10758.040220131523,
+            9410.880989104064
+          ],
+          [
+            10753.130706676442,
+            9396.703194682668
+          ],
+          [
+            10748.890410902257,
+            9382.25484829399
+          ],
+          [
+            10745.161178910716,
+            9367.610201941696
+          ],
+          [
+            10741.833507649193,
+            9352.81340965403
+          ],
+          [
+            10738.829030860432,
+            9337.892677643531
+          ],
+          [
+            10736.08975592339,
+            9322.865846867036
+          ],
+          [
+            10733.571574663776,
+            9307.74355152174
+          ],
+          [
+            10731.240399178721,
+            9292.532812598192
+          ],
+          [
+            10729.06969154007,
+            9277.240725158917
+          ],
+          [
+            10727.038662832247,
+            9261.876986778881
+          ],
+          [
+            10725.130844513184,
+            9246.454661581807
+          ],
+          [
+            10723.332915067716,
+            9230.989459034485
+          ],
+          [
+            10721.631932649527,
+            9215.498447771772
+          ],
+          [
+            10720,
+            9200
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-17T18:07:13Z",
+        "id": "f30f10b2-4c4f-4ac7-8dfd-8b1f6e6f1c7f",
+        "noteNodeId": "0a616b21-73c2-43f3-b4a1-9929ac338456",
+        "ropePoints": [
+          [
+            10820,
+            9460
+          ],
+          [
+            10841.39689853476,
+            9462.832012828765
+          ],
+          [
+            10862.593798546193,
+            9462.865068313507
+          ],
+          [
+            10883.605889543456,
+            9459.975995534362
+          ],
+          [
+            10904.065360328093,
+            9454.31157245332
+          ],
+          [
+            10923.6873378045,
+            9446.143263425553
+          ],
+          [
+            10942.291652832631,
+            9435.803880092164
+          ],
+          [
+            10959.795448572006,
+            9423.634247214999
+          ],
+          [
+            10976.190058477228,
+            9409.948167436034
+          ],
+          [
+            10991.515151008352,
+            9395.016161648187
+          ],
+          [
+            11005.837269963651,
+            9379.06236769733
+          ],
+          [
+            11019.23471260843,
+            9362.268501331942
+          ],
+          [
+            11031.788901258715,
+            9344.779231990458
+          ],
+          [
+            11043.579085662654,
+            9326.7083590222
+          ],
+          [
+            11054.678728726205,
+            9308.145998174923
+          ],
+          [
+            11065.153452651175,
+            9289.165739188733
+          ],
+          [
+            11075.060554551339,
+            9269.830365274327
+          ],
+          [
+            11084.449692071215,
+            9250.19543005552
+          ],
+          [
+            11093.364161830576,
+            9230.310901857003
+          ],
+          [
+            11101.847061733299,
+            9210.223612808712
+          ],
+          [
+            11110,
+            9190
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-18T19:39:35Z",
+        "id": "ce2c6b3a-e35e-440e-854b-cd7a4c513e44",
+        "noteNodeId": "4b2aaa64-89cf-43cf-bb5d-08e8352c8d16",
+        "ropePoints": [
+          [
+            10420,
+            9710
+          ],
+          [
+            10382.442066170315,
+            9709.875116831106
+          ],
+          [
+            10345.630853312054,
+            9704.580866917306
+          ],
+          [
+            10309.884263477583,
+            9694.252006538456
+          ],
+          [
+            10275.732422443432,
+            9679.418426659931
+          ],
+          [
+            10243.501615761406,
+            9660.714647529832
+          ],
+          [
+            10213.333431774565,
+            9638.779882403025
+          ],
+          [
+            10185.230917090652,
+            9614.19605076275
+          ],
+          [
+            10159.108409466136,
+            9587.460086372186
+          ],
+          [
+            10134.832146217645,
+            9558.979978528363
+          ],
+          [
+            10112.248321450417,
+            9529.083345539568
+          ],
+          [
+            10091.200342726957,
+            9498.030605123195
+          ],
+          [
+            10071.537628892702,
+            9466.026971570263
+          ],
+          [
+            10053.120217206018,
+            9433.233381697162
+          ],
+          [
+            10035.8213255912,
+            9399.777142111607
+          ],
+          [
+            10019.528293263103,
+            9365.761603026252
+          ],
+          [
+            10004.14208302111,
+            9331.2736756736
+          ],
+          [
+            9989.575831895856,
+            9296.388674257603
+          ],
+          [
+            9975.753073608179,
+            9261.172831195754
+          ],
+          [
+            9962.603398688225,
+            9225.685314954633
+          ],
+          [
+            9950,
+            9190
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      }
+    ],
+    "noteToNoteConnections": [],
+    "portalConnections": [
+      {
+        "createdAt": "2026-11-17T16:15:25Z",
+        "id": "2dee9e7c-28d3-45cd-9da9-7e7d5b7baba6",
+        "portalNodeId": "445e7ecf-83dd-49f2-8cc2-029d174db4b7",
+        "ropePoints": [
+          [
+            11220,
+            9710
+          ],
+          [
+            11256.131866066922,
+            9707.831741118865
+          ],
+          [
+            11290.516852814259,
+            9697.182905851045
+          ],
+          [
+            11321.888567544442,
+            9679.466646090716
+          ],
+          [
+            11349.78025883625,
+            9656.599369838998
+          ],
+          [
+            11374.374919697446,
+            9630.159140299855
+          ],
+          [
+            11396.101243942265,
+            9601.257770859293
+          ],
+          [
+            11415.415899480951,
+            9570.634905092873
+          ],
+          [
+            11432.72296380829,
+            9538.777556817191
+          ],
+          [
+            11448.356580928075,
+            9506.010043964068
+          ],
+          [
+            11462.586264811403,
+            9472.552880578736
+          ],
+          [
+            11475.628003459675,
+            9438.559836970871
+          ],
+          [
+            11487.65576185714,
+            9404.139592855865
+          ],
+          [
+            11498.810723120334,
+            9369.36964143813
+          ],
+          [
+            11509.208023972598,
+            9334.306990582143
+          ],
+          [
+            11518.94181565868,
+            9298.996625729638
+          ],
+          [
+            11528.089388105316,
+            9263.477336045225
+          ],
+          [
+            11536.71467607443,
+            9227.784812542252
+          ],
+          [
+            11544.871190852833,
+            9191.952597731977
+          ],
+          [
+            11552.606059835967,
+            9156.012164750655
+          ],
+          [
+            11560,
+            9120
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-17T18:54:29Z",
+        "id": "cd5186b6-7810-4ad2-a362-a98b4e714c78",
+        "portalNodeId": "082f32b4-f815-4db0-981a-7ef8cc67e860",
+        "ropePoints": [
+          [
+            11220,
+            9710
+          ],
+          [
+            11262.27652208714,
+            9757.542511272912
+          ],
+          [
+            11305.610603624002,
+            9802.803467769561
+          ],
+          [
+            11350.788735549579,
+            9846.182479157027
+          ],
+          [
+            11397.883601205742,
+            9887.426833184934
+          ],
+          [
+            11446.950686923792,
+            9926.2561221158
+          ],
+          [
+            11498.022221167903,
+            9962.359564648152
+          ],
+          [
+            11551.09716611613,
+            9995.397553175459
+          ],
+          [
+            11606.130005072373,
+            10025.006943682587
+          ],
+          [
+            11663.0196048429,
+            10050.811201702854
+          ],
+          [
+            11721.599820290123,
+            10072.435968736992
+          ],
+          [
+            11781.623313790556,
+            10089.566524387508
+          ],
+          [
+            11812.105045655115,
+            10143.703608805901
+          ],
+          [
+            11846.821073871024,
+            10195.196796393206
+          ],
+          [
+            11886.15525009057,
+            10243.203087303062
+          ],
+          [
+            11930.95343556839,
+            10286.104108657726
+          ],
+          [
+            11981.867856283017,
+            10321.479735979961
+          ],
+          [
+            12038.763307682882,
+            10346.055585090256
+          ],
+          [
+            12099.861247878956,
+            10356.386876558567
+          ],
+          [
+            12161.555425366376,
+            10350.60515353113
+          ],
+          [
+            12220,
+            10330
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-18T11:47:18Z",
+        "id": "96fb19dd-2f7a-4746-a542-6750af604994",
+        "portalNodeId": "bbac7614-cb04-429c-9e52-38c1177170e4",
+        "ropePoints": [
+          [
+            11220,
+            9710
+          ],
+          [
+            11349.540349716413,
+            9720.69611214096
+          ],
+          [
+            11462.165394442063,
+            9729.737211401485
+          ],
+          [
+            11574.809049065647,
+            9738.536427573652
+          ],
+          [
+            11687.725651357283,
+            9739.809333322499
+          ],
+          [
+            11800.654903004026,
+            9740.9702304539
+          ],
+          [
+            11913.587134649722,
+            9741.932171555234
+          ],
+          [
+            12026.521957850618,
+            9742.528031845784
+          ],
+          [
+            12139.458334777253,
+            9742.753060617644
+          ],
+          [
+            12252.394784173684,
+            9742.607524766761
+          ],
+          [
+            12365.329708153293,
+            9742.091017750705
+          ],
+          [
+            12478.261869335913,
+            9741.200805626222
+          ],
+          [
+            12591.19164333135,
+            9739.967548802995
+          ],
+          [
+            12704.121805879979,
+            9738.409554639724
+          ],
+          [
+            12816.786488028378,
+            9728.69254025007
+          ],
+          [
+            12918.822677574852,
+            9667.807511126553
+          ],
+          [
+            12936.590803009294,
+            9567.361314094056
+          ],
+          [
+            12940.795197872496,
+            9462.553078571584
+          ],
+          [
+            12947.230396165452,
+            9357.713643642519
+          ],
+          [
+            12953.62854457406,
+            9252.857634658852
+          ],
+          [
+            12960,
+            9148
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      },
+      {
+        "createdAt": "2026-11-18T15:11:50Z",
+        "id": "38ba6890-9d84-47a1-87ab-87f140fda940",
+        "portalNodeId": "a76f7700-7eb3-4c11-9f83-a9b1dac0c769",
+        "ropePoints": [
+          [
+            11220,
+            9710
+          ],
+          [
+            11149.397428391228,
+            9837.723522326893
+          ],
+          [
+            11090.733788960139,
+            9943.660395992996
+          ],
+          [
+            11031.985621554419,
+            10049.505388502961
+          ],
+          [
+            10973.144586054894,
+            10155.24889593396
+          ],
+          [
+            10964.275950376188,
+            10272.008096709671
+          ],
+          [
+            10964.919792205197,
+            10389.783267804221
+          ],
+          [
+            10983.887590485134,
+            10506.68151780626
+          ],
+          [
+            11082.179147314706,
+            10600.465141790162
+          ],
+          [
+            11188.983285446306,
+            10634.953765128628
+          ],
+          [
+            11295.873069571267,
+            10682.21943348813
+          ],
+          [
+            11402.858138554535,
+            10729.215568664933
+          ],
+          [
+            11509.939541294501,
+            10775.937545130564
+          ],
+          [
+            11617.116281877745,
+            10822.384188848218
+          ],
+          [
+            11724.387302943805,
+            10868.55464674426
+          ],
+          [
+            11831.752481333433,
+            10914.448402440688
+          ],
+          [
+            11939.21331637853,
+            10960.065348712964
+          ],
+          [
+            12046.773174794174,
+            11005.4054512683
+          ],
+          [
+            12154.434856624288,
+            11050.473476593526
+          ],
+          [
+            12262.189552483367,
+            11095.303833774919
+          ],
+          [
+            12370,
+            11140
+          ]
+        ],
+        "terminalId": "af36d42d-4f97-4268-bd9a-25f2e8107564"
+      }
+    ],
+    "workingDirectory": "C:\\Users\\95661913249\\Documents\\Pessoal\\youtube"
+  },
+  "schemaVersion": 2,
+  "type": "workspace"
+}

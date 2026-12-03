@@ -1,0 +1,48 @@
+# Sistema e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs e arquivos temporários
+*.log
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+
+# Segredos e variáveis de ambiente
+.env
+*.env
+config/.env
+config/credentials/
+client_secrets.json
+client_secret*.json
+token.json
+*token*.json
+*credential*
+*credencial*
+*chaves_seguras*
+docs/*CHAVES*
+docs/*SECRETS*
+tools/oauth_state/
+*.flow.json
+
+# Mídia e renders locais de grande porte
+*.mp4
+*.mp3
+*.wav
+*.ogg
+*.raw
+*.rawvideo
+producao/**/audio/
+producao/**/video/
+producao/**/test_*.jpg
+producao/**/frame_*.jpg
+producao/**/preview_*.jpg

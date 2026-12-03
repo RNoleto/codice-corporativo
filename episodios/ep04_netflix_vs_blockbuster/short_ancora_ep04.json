@@ -1,0 +1,116 @@
+{
+  "ep_label": "EPISÓDIO 04",
+  "title": "A Gargalhada de US$ 50 Milhões que Destruiu a Blockbuster (Netflix)",
+  "accent_color": "gold",
+  "border_color": "carmine",
+  "cta_sub": "Toque no vídeo relacionado abaixo",
+  "base_hz": 50.0,
+  "pulse_hz": 1.2,
+  "audio_dir": "producao/ep04/shorts/audio",
+  "thumb_path": "episodios/ep04_netflix_vs_blockbuster/thumbnails/thumbnail_ep04_youtube.jpg",
+  "out_paths": [
+    "producao/ep04/shorts/Short_Ep04_Netflix_vs_Blockbuster_9x16.mp4",
+    "episodios/ep04_netflix_vs_blockbuster/video/Short_Ep04_Netflix_vs_Blockbuster_9x16.mp4"
+  ],
+  "beats": [
+    {
+      "id": "b1_dallas",
+      "narration": "No ano dois mil, dois fundadores desesperados entraram na sede da Blockbuster para vender sua empresa...",
+      "badge": "DALLAS · ANO 2000",
+      "image": "producao/ep04/acervo_bruto/blockbuster_store_2009.jpg",
+      "fx_start": 0.35, "fx_end": 0.56, "fy_start": 0.48, "fy_end": 0.48,
+      "zoom_start": 1.0, "zoom_end": 1.08,
+      "flash": true,
+      "sfx": "sub_boom",
+      "subtitles": [
+        [["OFERTA DESESPERADA ", "white"], ["NA SEDE", "gold"]],
+        [["DA MAIOR GIGANTE ", "white"], ["DO MUNDO...", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b2_proposta",
+      "narration": "...por apenas cinquenta milhões de dólares. Sua startup sangrava no vermelho e se chamava Netflix.",
+      "badge": "US$ 50 MILHÕES · NEGADO",
+      "image": "producao/ep04/acervo_bruto/reed_hastings.jpg",
+      "fx_start": 0.5, "fx_end": 0.52, "fy_start": 0.25, "fy_end": 0.28,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": false,
+      "sfx": "whoosh",
+      "subtitles": [
+        [["VENDER A ", "white"], ["NETFLIX", "red_bright"]],
+        [["POR ", "white"], ["US$ 50 MILHÕES!", "gold"]]
+      ]
+    },
+    {
+      "id": "b3_soberba",
+      "narration": "O CEO da Blockbuster controlava nove mil lojas e riu da proposta: disse que a internet era passageira.",
+      "badge": "9.000 LOJAS · MONOPÓLIO",
+      "image": "producao/ep04/acervo_bruto/john_antioco.jpg",
+      "fx_start": 0.5, "fx_end": 0.5, "fy_start": 0.22, "fy_end": 0.25,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": true,
+      "sfx": "camera_click",
+      "subtitles": [
+        [["O CEO ", "white"], ["RIU NA CARA", "red_bright"]],
+        [["DOS FUNDADORES ", "white"], ["DA NETFLIX!", "gold"]]
+      ]
+    },
+    {
+      "id": "b4_multa",
+      "narration": "Mas ele ignorava que sua multa de quarenta dólares por atrasar uma fita de Apollo treze...",
+      "badge": "US$ 800 MI EM MULTAS/ANO",
+      "image": "producao/ep04/acervo_bruto/blockbuster_vhs_tape_real.jpg",
+      "fx_start": 0.4, "fx_end": 0.6, "fy_start": 0.45, "fy_end": 0.45,
+      "zoom_start": 1.0, "zoom_end": 1.08,
+      "flash": false,
+      "sfx": "paper_slide",
+      "subtitles": [
+        [["UMA MULTA DE ", "white"], ["40 DÓLARES", "gold"]],
+        [["NUMA FITA ", "white"], ["DE APOLLO 13...", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b5_vicio",
+      "narration": "...havia inspirado o rival a abolir todas as multas e criar a assinatura sem limites.",
+      "badge": "O MODELO SEM MULTAS",
+      "image": "producao/ep04/acervo_bruto/netflix_dvd_envelope_real.jpg",
+      "fx_start": 0.35, "fx_end": 0.65, "fy_start": 0.48, "fy_end": 0.48,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": true,
+      "sfx": "tension_rise",
+      "subtitles": [
+        [["SEM MULTAS ", "gold"], ["E SEM", "white"]],
+        [["DATA PARA ", "white"], ["DEVOLVER!", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b6_queda",
+      "narration": "Vinte anos depois, a Netflix passava de trezentos bilhões... enquanto a gigante das fitas fechava nove mil lojas!",
+      "badge": "US$ 300 BI VS. FALÊNCIA",
+      "image": "producao/ep04/acervo_bruto/blockbuster_store_closing_liquidation.jpg",
+      "fx_start": 0.42, "fx_end": 0.72, "fy_start": 0.46, "fy_end": 0.46,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": false,
+      "sfx": "sub_boom",
+      "subtitles": [
+        [["9.000 LOJAS ", "red_bright"], ["FECHADAS", "white"]],
+        [["PARA ", "white"], ["SEMPRE!", "gold"]]
+      ]
+    },
+    {
+      "id": "b7_cta",
+      "narration": "Como uma única reunião virou essa reviravolta histórica e o golpe que quase salvou a Blockbuster estão no vídeo abaixo!",
+      "badge": "NETFLIX VS. BLOCKBUSTER",
+      "image": "producao/ep04/acervo_bruto/last_blockbuster_storefront_day.jpg",
+      "fx_start": 0.42, "fx_end": 0.56, "fy_start": 0.38, "fy_end": 0.42,
+      "zoom_start": 1.0, "zoom_end": 1.06,
+      "flash": true,
+      "is_cta": true,
+      "sfx": "record_ping",
+      "subtitles": [
+        [["DOSSIÊ ", "white"], ["NETFLIX VS BLOCKBUSTER:", "gold"]],
+        [["TOQUE NO ", "white"], ["VÍDEO ABAIXO!", "gold"]]
+      ]
+    }
+  ]
+}

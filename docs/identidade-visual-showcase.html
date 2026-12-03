@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identidade Visual Oficial · Códice Corporativo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #DC2626; /* Vermelho Carimbo Confidencial Oficial */
+    --gold-light: #FCA5A5;
+    --gold-dim: rgba(220, 38, 38, 0.18);
+    --gold-border: rgba(220, 38, 38, 0.38);
+    --amber: #EF4444;
+    --bg-onyx: #090C10;
+    --bg-card: #0E131A;
+    --text-white: #F8FAFC;
+    --text-muted: #94A3B8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px;
+    background: var(--bg-onyx);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .container {
+    width: 100%;
+    max-width: 1120px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--gold-border);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 1.6rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+  }
+  .tag-badge {
+    background: var(--gold-dim);
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .nav-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .tab-btn {
+    flex: 1;
+    background: #141A23;
+    border: 1px solid var(--gold-border);
+    color: var(--text-muted);
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .tab-btn:hover {
+    background: #1A222E;
+    color: var(--text-white);
+    border-color: var(--gold);
+  }
+  .tab-btn.active {
+    background: var(--gold-dim);
+    border-color: var(--gold);
+    color: var(--gold);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+  }
+
+  /* YOUTUBE CHANNEL HEADER MOCKUP */
+  .yt-mockup {
+    background: #0f0f0f;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.85);
+    margin-bottom: 30px;
+  }
+  .yt-banner-container {
+    width: 100%;
+    position: relative;
+    /* Proporção 16:9 cortada para a altura desktop do YouTube (aprox 16% da largura) */
+    padding-top: 16.2%;
+    background: #000;
+    overflow: hidden;
+  }
+  .yt-banner-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .yt-channel-info {
+    padding: 24px 32px 30px;
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    background: #0f0f0f;
+  }
+  .yt-avatar-wrapper {
+    position: relative;
+    margin-top: -65px;
+    flex-shrink: 0;
+  }
+  .yt-avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #0f0f0f;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    display: block;
+    background: var(--bg-onyx);
+  }
+  .yt-details {
+    flex: 1;
+  }
+  .yt-title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+  .yt-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--text-white);
+    letter-spacing: 0.5px;
+  }
+  .yt-badge-official {
+    background: #272727;
+    color: #aaa;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .yt-meta {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 10px;
+  }
+  .yt-desc {
+    font-size: 0.88rem;
+    color: #ccc;
+    line-height: 1.45;
+    max-width: 780px;
+    margin-bottom: 16px;
+  }
+  .yt-subscribe-btn {
+    background: var(--text-white);
+    color: #0f0f0f;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+  }
+
+  /* GRID DE ATIVOS INDIVIDUAIS */
+  .assets-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 24px;
+    margin-bottom: 30px;
+  }
+  .asset-card {
+    background: var(--bg-card);
+    border: 1px solid var(--gold-border);
+    border-radius: 8px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+  }
+  .asset-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    padding-bottom: 12px;
+  }
+  .asset-title {
+    font-family: 'Cinzel', serif;
+    font-size: 1.15rem;
+    color: var(--gold);
+    margin: 0;
+  }
+  .asset-spec {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    font-family: monospace;
+    background: rgba(255,255,255,0.05);
+    padding: 4px 8px;
+    border-radius: 4px;
+  }
+  .asset-preview-box {
+    background: #05070a;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 6px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .asset-preview-box img {
+    max-width: 100%;
+    max-height: 260px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+  .asset-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 16px;
+    flex: 1;
+  }
+  .asset-btn {
+    background: #141A23;
+    border: 1px solid var(--gold-border);
+    color: var(--gold);
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+  }
+  .asset-btn:hover {
+    background: var(--gold);
+    color: #000;
+  }
+
+  /* PLAYER WATERMARK DEMO */
+  .player-demo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .player-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .player-watermark {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.8));
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  .player-watermark:hover {
+    transform: scale(1.1);
+  }
+  .player-hud-tag {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    background: rgba(14, 19, 26, 0.85);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  /* BANNER FULL INSPECTOR */
+  .full-banner-box {
+    background: var(--bg-card);
+    border: 1px solid var(--gold-border);
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 30px;
+  }
+  .banner-toggle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .banner-toggle-btn {
+    background: #19212D;
+    border: 1px solid var(--gold-border);
+    color: var(--gold);
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.82rem;
+  }
+  .banner-img-large {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <div>
+      <h1>CÓDICE CORPORATIVO · IDENTIDADE VISUAL</h1>
+      <div style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
+        Arquitetura Gráfica Oficial para Canal do YouTube (@codicecorporativo)
+      </div>
+    </div>
+    <span class="tag-badge">OFICIAL · PRONTO PARA VALIDAÇÃO</span>
+  </header>
+
+  <!-- MOCKUP OFICIAL DO CANAL NO YOUTUBE -->
+  <div class="yt-mockup">
+    <div class="yt-banner-container">
+      <img id="banner-preview-img" src="assets/identidade/banner_canal_2560x1440.jpg" alt="Banner do Canal" class="yt-banner-img">
+    </div>
+    
+    <div class="yt-channel-info">
+      <div class="yt-avatar-wrapper">
+        <img id="yt-mockup-avatar" src="assets/identidade/preview_circular_carimbo.png" alt="Foto de Perfil" class="yt-avatar">
+      </div>
+      <div class="yt-details">
+        <div class="yt-title-row">
+          <span class="yt-name">Códice Corporativo</span>
+          <span class="yt-badge-official" style="background: rgba(220, 38, 38, 0.2); color: #EF4444; border: 1px solid rgba(220, 38, 38, 0.4);">OFICIAL</span>
+        </div>
+        <div class="yt-meta">@codicecorporativo  ·  0 inscritos  ·  2 vídeos</div>
+        <div class="yt-desc">
+          As histórias não contadas, as guerras silenciosas e as quedas dramáticas dos maiores impérios corporativos do mundo. Dossiês investigativos com rigor nos fatos e estética cinematográfica.
+        </div>
+        <button class="yt-subscribe-btn" style="background: #DC2626; color: #fff;">Inscrever-se</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SELETOR DE ESTÉTICA DO AVATAR & MARCA-D'ÁGUA -->
+  <div style="background: #141A23; border: 1px solid var(--gold-border); border-radius: 8px; padding: 14px 20px; margin-bottom: 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+    <div>
+      <div style="font-family: 'Cinzel', serif; font-size: 1.05rem; color: #EF4444; font-weight: 700;">
+        Identidade Oficial Unificada: Carimbo Dossiê Secreto (Vermelho Confidencial)
+      </div>
+      <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 2px;">
+        Alinhamento cromático completo: Carimbo, Banner Investigativo com linhas vermelhas e Marca-d'água
+      </div>
+    </div>
+    <div style="display: flex; gap: 8px;">
+      <span class="banner-toggle-btn" style="background: #DC2626; color: #fff; border-color: #EF4444; font-weight: 700; cursor: default;">
+        ✓ Oficial: Carimbo Confidencial
+      </span>
+    </div>
+  </div>
+
+  <!-- INSPEÇÃO DOS ELEMENTOS -->
+  <div class="assets-grid">
+    
+    <!-- FOTO DE PERFIL / AVATAR -->
+    <div class="asset-card">
+      <div class="asset-head">
+        <h3 id="pfp-card-title" class="asset-title">1. Foto de Perfil Oficial · Carimbo Dossiê Secreto</h3>
+        <span class="asset-spec">800 x 800 px · JPG</span>
+      </div>
+      <div class="asset-preview-box">
+        <div style="text-align: center;">
+          <img id="pfp-circle-display" src="assets/identidade/preview_circular_carimbo.png" alt="Avatar Circular" style="width: 200px; height: 200px; border-radius: 50%; box-shadow: 0 10px 25px rgba(0,0,0,0.8);">
+          <div id="pfp-caption" style="font-size: 0.78rem; color: #EF4444; margin-top: 10px; font-weight: 600;">Carimbo de Tinta Carmim Desgastada · Efeito Arquivo Secreto</div>
+        </div>
+      </div>
+      <div id="pfp-description" class="asset-desc">
+        Carimbo circular retrô em tinta vermelha carmim desgastada sobre papel de arquivo envelhecido, com a inscrição <em>CÓDICE CORPORATIVO · ARQUIVO CONFIDENCIAL</em> e monograma central estilizado. Estética direta de arquivos vazados de espionagem e investigações de fraudes.
+      </div>
+      <a id="pfp-download-link" href="assets/identidade/foto_perfil_800x800.jpg" target="_blank" class="asset-btn">Ver Imagem Original (800x800)</a>
+    </div>
+
+    <!-- MARCA D'ÁGUA DO PLAYER DE VÍDEO -->
+    <div class="asset-card">
+      <div class="asset-head">
+        <h3 id="wm-card-title" class="asset-title">2. Marca-d'água Oficial no Player</h3>
+        <span class="asset-spec">150 x 150 px · PNG Transparente</span>
+      </div>
+      <div class="asset-preview-box" style="padding: 0;">
+        <div class="player-demo">
+          <img src="producao/ato2/imagens/preview_cover_in_video.jpg" alt="Player Demo" class="player-bg">
+          <span class="player-hud-tag">▶ Simulação no Player de Vídeo</span>
+          <img id="wm-player-display" src="assets/identidade/marca_dagua_video_150x150.png" alt="Marca d'água" class="player-watermark">
+        </div>
+      </div>
+      <div id="wm-description" class="asset-desc">
+        Carimbo circular estilizado com textura de tinta carimbada e botão <strong>INSCREVER</strong>. Cria a sensação de que o vídeo exibido é um dossiê classificado liberado ao público.
+      </div>
+      <a id="wm-download-link" href="assets/identidade/marca_dagua_video_150x150.png" target="_blank" class="asset-btn">Ver PNG Transparente (150x150)</a>
+    </div>
+
+  </div>
+
+  <!-- BANNER COMPLETO & INSPEÇÃO DA SAFE AREA -->
+  <div class="full-banner-box">
+    <div class="banner-toggle-row">
+      <div>
+        <h3 style="font-family: 'Cinzel', serif; font-size: 1.25rem; color: var(--gold); margin: 0;">
+          3. Banner do Canal (Header Widescreen · Investigação & Mistério)
+        </h3>
+        <span style="font-size: 0.84rem; color: var(--text-muted);">
+          2560 x 1440 px  |  Safe Area Central: 1546 x 423 px (100% visível em celulares, tablets e PCs)
+        </span>
+      </div>
+      <div style="display: flex; gap: 8px;">
+        <button id="btn-variant-1" class="banner-toggle-btn" style="background: #DC2626; color: #fff; font-weight: 700;" onclick="selectVariant(1)">Banner Oficial: Investigador no Mural</button>
+        <button id="btn-variant-2" class="banner-toggle-btn" onclick="selectVariant(2)">Variante: Mesa & Mural</button>
+        <button id="btn-safe" class="banner-toggle-btn" onclick="toggleSafeArea()">Mostrar Safe Area</button>
+      </div>
+    </div>
+    
+    <img id="full-banner-display" src="assets/identidade/banner_canal_2560x1440.jpg" alt="Banner Canal 2560x1440" class="banner-img-large">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 18px;">
+      <div id="banner-description" style="font-size: 0.88rem; color: var(--text-muted); max-width: 800px;">
+        <strong>Banner Oficial Escolhido (Paleta Vermelho Carimbo):</strong> Investigador corporativo em primeiro plano analisando auditorias e dossiês de fraudes em frente ao mural de conexões conspiratórias. Tipografia monumental em Branco Platina com moldura e linhas de conexão em Vermelho Carimbo (#DC2626), unificando todo o canal.
+      </div>
+      <a id="download-banner-link" href="assets/identidade/banner_canal_2560x1440.jpg" target="_blank" class="asset-btn">Abrir Imagem 2560x1440</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let currentVariant = 1;
+  let showSafe = false;
+
+  const bannerData = {
+    1: {
+      clean: 'assets/identidade/banner_canal_2560x1440.jpg',
+      qa: 'assets/identidade/banner_safe_area_preview.jpg',
+      desc: '<strong>Banner Oficial Escolhido (Paleta Vermelho Carimbo):</strong> Investigador corporativo em primeiro plano analisando auditorias e dossiês de fraudes em frente ao mural de conexões conspiratórias. Tipografia monumental em Branco Platina com moldura e linhas de conexão em Vermelho Carimbo (#DC2626), unificando todo o canal.'
+    },
+    2: {
+      clean: 'assets/identidade/banner_canal_mesa_2560x1440.jpg',
+      qa: 'assets/identidade/banner_mesa_safe_area_preview.jpg',
+      desc: '<strong>Variante Alternativa:</strong> Sala de investigação corporativa noir com mesa de mogno iluminada por abajur de banqueiro clássico, dossiês e papéis confidenciais espalhados, lupa e mural ao fundo.'
+    }
+  };
+
+  function updateBannerView() {
+    const data = bannerData[currentVariant];
+    const fullBanner = document.getElementById('full-banner-display');
+    const headerBanner = document.getElementById('banner-preview-img');
+    const descEl = document.getElementById('banner-description');
+    const downloadLink = document.getElementById('download-banner-link');
+    const btnSafe = document.getElementById('btn-safe');
+
+    if (showSafe) {
+      fullBanner.src = data.qa;
+      btnSafe.textContent = 'Ocultar Safe Area';
+      btnSafe.style.background = '#EF4444';
+      btnSafe.style.color = '#fff';
+      btnSafe.style.borderColor = '#EF4444';
+    } else {
+      fullBanner.src = data.clean;
+      btnSafe.textContent = 'Mostrar Safe Area';
+      btnSafe.style.background = '#19212D';
+      btnSafe.style.color = '#EF4444';
+      btnSafe.style.borderColor = 'var(--gold-border)';
+    }
+
+    headerBanner.src = data.clean;
+    descEl.innerHTML = data.desc;
+    downloadLink.href = data.clean;
+  }
+
+  function selectVariant(v) {
+    currentVariant = v;
+    const btn1 = document.getElementById('btn-variant-1');
+    const btn2 = document.getElementById('btn-variant-2');
+    if (v === 1) {
+      btn1.style.background = '#DC2626';
+      btn1.style.color = '#fff';
+      btn1.style.fontWeight = '700';
+      btn2.style.background = '#19212D';
+      btn2.style.color = '#EF4444';
+      btn2.style.fontWeight = '600';
+    } else {
+      btn2.style.background = '#DC2626';
+      btn2.style.color = '#fff';
+      btn2.style.fontWeight = '700';
+      btn1.style.background = '#19212D';
+      btn1.style.color = '#EF4444';
+      btn1.style.fontWeight = '600';
+    }
+    updateBannerView();
+  }
+
+  function toggleSafeArea() {
+    showSafe = !showSafe;
+    updateBannerView();
+  }
+
+  // IDENTIDADE VISUAL OFICIAL: CARIMBO CONFIDENCIAL
+  const sealData = {
+    carimbo: {
+      btnId: 'btn-seal-carimbo',
+      title: 'Foto de Perfil Oficial · Carimbo Dossiê Secreto',
+      caption: 'Carimbo de Tinta Carmim Desgastada · Efeito Arquivo Secreto',
+      captionColor: '#EF4444',
+      pfpImg: 'assets/identidade/foto_perfil_800x800.jpg',
+      pfpPreview: 'assets/identidade/preview_circular_carimbo.png',
+      wmImg: 'assets/identidade/marca_dagua_video_150x150.png',
+      descPfp: 'Carimbo circular retrô em tinta vermelha carmim desgastada sobre papel de arquivo envelhecido, com a inscrição <em>CÓDICE CORPORATIVO · ARQUIVO CONFIDENCIAL</em> e monograma central estilizado. Estética direta de arquivos vazados de espionagem e investigações de fraudes.',
+      descWm: 'Carimbo circular estilizado com textura de tinta carimbada e botão <strong>INSCREVER</strong>. Cria a sensação de que o vídeo exibido é um dossiê classificado liberado ao público.'
+    }
+  };
+
+  function selectSeal(key) {
+    const data = sealData[key] || sealData['carimbo'];
+    if (!data) return;
+
+    // Atualiza Mockup do Canal (Avatar)
+    document.getElementById('yt-mockup-avatar').src = data.pfpPreview;
+
+    // Atualiza Card da Foto de Perfil
+    document.getElementById('pfp-card-title').textContent = data.title;
+    document.getElementById('pfp-circle-display').src = data.pfpPreview;
+    const captionEl = document.getElementById('pfp-caption');
+    captionEl.textContent = data.caption;
+    captionEl.style.color = data.captionColor;
+    document.getElementById('pfp-description').innerHTML = data.descPfp;
+    document.getElementById('pfp-download-link').href = data.pfpImg;
+
+    // Atualiza Card da Marca-d'água no Player
+    document.getElementById('wm-player-display').src = data.wmImg;
+    document.getElementById('wm-description').innerHTML = data.descWm;
+    document.getElementById('wm-download-link').href = data.wmImg;
+  }
+</script>
+
+</body>
+</html>

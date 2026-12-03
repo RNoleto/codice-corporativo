@@ -1,0 +1,116 @@
+{
+  "ep_label": "EPISÓDIO 05",
+  "title": "O Garoto de 17 Anos Que Invadiu o GTA 6 Com Um Fire Stick de US$ 40",
+  "accent_color": "gold",
+  "border_color": "carmine",
+  "cta_sub": "Toque no vídeo relacionado abaixo",
+  "base_hz": 52.0,
+  "pulse_hz": 1.35,
+  "audio_dir": "producao/ep05/shorts/audio",
+  "thumb_path": "episodios/ep05_o_hack_do_seculo_gta6/thumbnails/thumbnail_ep05_youtube.jpg",
+  "out_paths": [
+    "producao/ep05/shorts/Short_Ep05_Hack_GTA6_9x16.mp4",
+    "episodios/ep05_o_hack_do_gta_6/video/Short_Ep05_Hack_GTA6_9x16.mp4"
+  ],
+  "beats": [
+    {
+      "id": "b1_fortaleza",
+      "narration": "Nenhuma fortaleza de tecnologia guarda seus segredos como a Rockstar Games, criadora do GTA seis.",
+      "badge": "FORTALEZA DE US$ 2 BILHÕES",
+      "image": "producao/ep05/imagens/c1_a.jpg",
+      "fx_start": 0.48, "fx_end": 0.52, "fy_start": 0.42, "fy_end": 0.42,
+      "zoom_start": 1.0, "zoom_end": 1.08,
+      "flash": true,
+      "sfx": "sub_boom",
+      "subtitles": [
+        [["O SEGREDO ", "white"], ["MAIS GUARDADO", "gold"]],
+        [["DA ", "white"], ["ROCKSTAR GAMES...", "gold"]]
+      ]
+    },
+    {
+      "id": "b2_vazamento",
+      "narration": "Mas numa manhã de domingo, noventa vídeos secretos do jogo de dois bilhões vazaram para o mundo inteiro.",
+      "badge": "18 DE SETEMBRO · 90 VÍDEOS",
+      "image": "producao/ep05/imagens/c1_d.jpg",
+      "fx_start": 0.35, "fx_end": 0.62, "fy_start": 0.46, "fy_end": 0.46,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": true,
+      "sfx": "camera_click",
+      "subtitles": [
+        [["90 VÍDEOS ", "red_bright"], ["DO GTA 6", "gold"]],
+        [["VAZARAM ", "white"], ["AO VIVO!", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b3_ataque",
+      "narration": "No chat interno da empresa, surgiu uma mensagem: eu não sou funcionário, sou um invasor!",
+      "badge": "SLACK INTERNO INVADIDO",
+      "image": "producao/ep05/imagens/c3_c.jpg",
+      "fx_start": 0.5, "fx_end": 0.52, "fy_start": 0.52, "fy_end": 0.5,
+      "zoom_start": 1.0, "zoom_end": 1.09,
+      "flash": false,
+      "sfx": "tension_rise",
+      "subtitles": [
+        [["NO SLACK ", "white"], ["DA EMPRESA:", "gold"]],
+        [["\"SOU UM ", "red_bright"], ["INVASOR!\"", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b4_hotel",
+      "narration": "O FBI entrou no caso pensando em espionagem militar... mas o invasor já estava fichado num hotel barato!",
+      "badge": "BICESTER · HOTEL TRAVELODGE",
+      "image": "producao/ep05/acervo_bruto/met_police_car.jpg",
+      "fx_start": 0.45, "fx_end": 0.58, "fy_start": 0.48, "fy_end": 0.48,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": true,
+      "sfx": "whoosh",
+      "subtitles": [
+        [["O FBI ", "white"], ["BUSCAVA ESPIÕES...", "gold"]],
+        [["MAS ERA UM ", "white"], ["GAROTO DE 17!", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b5_firestick",
+      "narration": "Sem computador e proibido de usar a internet, o garoto de dezessete anos comprou um Fire Stick de quarenta dólares...",
+      "badge": "ARMA DO CRIME · US$ 40",
+      "image": "producao/ep05/acervo_bruto/fire_tv_stick.jpg",
+      "fx_start": 0.4, "fx_end": 0.62, "fy_start": 0.46, "fy_end": 0.46,
+      "zoom_start": 1.0, "zoom_end": 1.08,
+      "flash": false,
+      "sfx": "paper_slide",
+      "subtitles": [
+        [["UM ", "white"], ["FIRE TV STICK", "gold"]],
+        [["DE APENAS ", "white"], ["40 DÓLARES...", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b6_quarto",
+      "narration": "...ligou na TV do quarto de hotel, pareou um teclado e deixou a gigante de joelhos!",
+      "badge": "INVASÃO VIA TV DE HOTEL",
+      "image": "producao/ep05/imagens/c2_e.jpg",
+      "fx_start": 0.34, "fx_end": 0.68, "fy_start": 0.46, "fy_end": 0.46,
+      "zoom_start": 1.0, "zoom_end": 1.07,
+      "flash": true,
+      "sfx": "sub_boom",
+      "subtitles": [
+        [["LIGADO NA ", "white"], ["TV DO HOTEL", "gold"]],
+        [["ATÉ A ", "white"], ["ROCKSTAR CAIR!", "red_bright"]]
+      ]
+    },
+    {
+      "id": "b7_cta",
+      "narration": "Como ele furou a segurança do jogo mais caro da história sem usar um PC está no dossiê completo abaixo!",
+      "badge": "O HACK DO GTA 6 · COMPLETO",
+      "image": "producao/ep05/acervo_bruto/gta6_sinister_thumbnail_art.png",
+      "fx_start": 0.72, "fx_end": 0.38, "fy_start": 0.42, "fy_end": 0.46,
+      "zoom_start": 1.0, "zoom_end": 1.06,
+      "flash": false,
+      "is_cta": true,
+      "sfx": "record_ping",
+      "subtitles": [
+        [["O HACK DO ", "white"], ["SÉCULO (GTA 6):", "gold"]],
+        [["TOQUE NO ", "white"], ["VÍDEO ABAIXO!", "gold"]]
+      ]
+    }
+  ]
+}

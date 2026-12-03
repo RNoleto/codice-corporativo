@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dossiê Visual · A Traição de 1991 (Sony vs Nintendo) · Códice Corporativo</title>
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 12mm 10mm 12mm 10mm;
+            @bottom-right {
+                content: counter(page) " / " counter(pages);
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 8pt;
+                color: #64748b;
+            }
+            @bottom-left {
+                content: "Códice Corporativo · Episódio 08 · A Traição de 1991 (Sony vs Nintendo)";
+                font-family: 'Segoe UI', Arial, sans-serif;
+                font-size: 8pt;
+                color: #64748b;
+            }
+        }
+        
+        * {
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            background-color: #07090e;
+            color: #f1f5f9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.45;
+            font-size: 10pt;
+        }
+        
+        /* HEADER / HERO */
+        .doc-header {
+            background: linear-gradient(135deg, #001a44 0%, #0d1117 60%, #200508 100%);
+            border: 2px solid #00439c;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+            page-break-after: avoid;
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(0, 67, 156, 0.4);
+            padding-bottom: 8px;
+        }
+        
+        .channel-brand {
+            font-size: 13pt;
+            font-weight: 800;
+            color: #ffea00;
+            letter-spacing: 1.5px;
+        }
+        
+        .confidential-stamp {
+            background: rgba(220, 38, 38, 0.2);
+            border: 1px solid #dc2626;
+            color: #fca5a5;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 8pt;
+            letter-spacing: 1px;
+        }
+        
+        .hero-layout {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .hero-thumb {
+            width: 260px;
+            border-radius: 8px;
+            border: 2px solid #00439c;
+            box-shadow: 0 10px 25px rgba(0, 67, 156, 0.3);
+            flex-shrink: 0;
+        }
+        
+        .hero-info {
+            flex-grow: 1;
+        }
+        
+        .meta-badge {
+            color: #38bdf8;
+            font-size: 8.5pt;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            margin-bottom: 4px;
+        }
+        
+        .doc-title {
+            font-family: 'Georgia', serif;
+            font-size: 20pt;
+            color: #ffffff;
+            margin: 0 0 4px 0;
+            line-height: 1.2;
+        }
+        
+        .doc-subtitle {
+            font-size: 11.5pt;
+            color: #ffea00;
+            font-weight: 600;
+            margin: 0 0 14px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px 14px;
+            border-radius: 6px;
+            border: 1px solid #1e293b;
+        }
+        
+        .stat-box {
+            text-align: center;
+        }
+        
+        .stat-val {
+            font-size: 11pt;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        
+        .stat-lbl {
+            font-size: 7pt;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* ACTS */
+        .act-section {
+            margin-bottom: 26px;
+        }
+        
+        .act-banner {
+            display: flex;
+            gap: 16px;
+            background: linear-gradient(90deg, #0f172a 0%, #1e1b4b 100%);
+            border: 1px solid #00439c;
+            border-left: 6px solid #00439c;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 16px;
+            align-items: center;
+            page-break-after: avoid;
+        }
+        
+        .act-cover-mini {
+            width: 140px;
+            position: relative;
+            flex-shrink: 0;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid #00439c;
+        }
+        
+        .act-cover-mini img {
+            width: 100%;
+            display: block;
+        }
+        
+        .cover-tag {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.85);
+            color: #ffea00;
+            font-size: 6pt;
+            font-weight: 700;
+            text-align: center;
+            padding: 1px 0;
+        }
+        
+        .act-banner-info {
+            flex-grow: 1;
+        }
+        
+        .act-meta {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 6px;
+        }
+        
+        .act-badge {
+            background: #00439c;
+            color: #ffffff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            font-size: 8.5pt;
+        }
+        
+        .act-period, .act-time {
+            background: rgba(255, 255, 255, 0.1);
+            color: #cbd5e1;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 8pt;
+        }
+        
+        .act-title {
+            font-family: 'Georgia', serif;
+            font-size: 15pt;
+            color: #ffffff;
+            margin: 0 0 6px 0;
+        }
+        
+        .act-desc {
+            color: #94a3b8;
+            margin: 0;
+            font-size: 9pt;
+        }
+        
+        /* SCENES */
+        .scene-block {
+            margin-bottom: 20px;
+        }
+        
+        .scene-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: #111827;
+            padding: 6px 12px;
+            border-radius: 6px;
+            border-left: 4px solid #38bdf8;
+            margin-bottom: 12px;
+            page-break-after: avoid;
+        }
+        
+        .scene-number {
+            background: #38bdf8;
+            color: #07090e;
+            font-weight: 800;
+            font-size: 8pt;
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+        
+        .scene-title {
+            margin: 0;
+            font-size: 11pt;
+            color: #ffffff;
+            flex-grow: 1;
+        }
+        
+        .scene-time {
+            color: #94a3b8;
+            font-size: 8.5pt;
+        }
+        
+        /* CUT CARDS */
+        .cuts-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        
+        .cut-card {
+            display: flex;
+            gap: 16px;
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            border-radius: 8px;
+            padding: 12px;
+            page-break-inside: avoid;
+        }
+        
+        .cut-image-container {
+            width: 280px;
+            flex-shrink: 0;
+            position: relative;
+        }
+        
+        .cut-img {
+            width: 100%;
+            border-radius: 6px;
+            border: 1px solid #334155;
+            display: block;
+        }
+        
+        .cut-badge {
+            position: absolute;
+            top: 6px;
+            left: 6px;
+            background: rgba(0, 0, 0, 0.85);
+            color: #ffea00;
+            border: 1px solid #ffea00;
+            font-size: 7pt;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        
+        .cut-time-badge {
+            position: absolute;
+            bottom: 6px;
+            right: 6px;
+            background: rgba(0, 0, 0, 0.85);
+            color: #ffffff;
+            font-size: 7pt;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        
+        .cut-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        
+        .cut-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .cut-id {
+            background: #00439c;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 8pt;
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+        
+        .cut-title {
+            margin: 0;
+            font-size: 11pt;
+            color: #ffffff;
+        }
+        
+        .cut-hud {
+            background: rgba(0, 0, 0, 0.4);
+            border-left: 2px solid #00439c;
+            padding: 4px 8px;
+            border-radius: 0 4px 4px 0;
+            font-size: 8pt;
+        }
+        
+        .hud-label {
+            color: #38bdf8;
+            font-weight: 700;
+            margin-right: 4px;
+        }
+        
+        .hud-text {
+            color: #e2e8f0;
+            font-family: monospace;
+        }
+        
+        .cut-specs {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            background: rgba(15, 23, 42, 0.6);
+            padding: 6px 8px;
+            border-radius: 4px;
+            font-size: 8pt;
+        }
+        
+        .spec-item {
+            color: #cbd5e1;
+        }
+        
+        .spec-label {
+            color: #94a3b8;
+            font-weight: 700;
+            font-size: 7.5pt;
+        }
+        
+        .cut-narration {
+            background: rgba(0, 67, 156, 0.1);
+            border-left: 3px solid #ffea00;
+            padding: 8px 10px;
+            border-radius: 0 6px 6px 0;
+            margin-top: 4px;
+        }
+        
+        .narration-label {
+            display: block;
+            font-size: 7pt;
+            font-weight: 800;
+            color: #ffea00;
+            letter-spacing: 0.8px;
+            margin-bottom: 2px;
+        }
+        
+        .narration-text {
+            margin: 0;
+            font-size: 9.5pt;
+            color: #f8fafc;
+            font-style: italic;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO HEADER -->
+    <div class="doc-header">
+        <div class="header-top">
+            <span class="channel-brand">🏛️ CÓDICE CORPORATIVO</span>
+            <span class="confidential-stamp">ARQUIVO CONFIDENCIAL · CASO SONY VS NINTENDO</span>
+        </div>
+        <div class="hero-layout">
+            <img class="hero-thumb" src="thumbnail_ep08_youtube.jpg" alt="Thumbnail Oficial Ep 08" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Episodio+08';">
+            <div class="hero-info">
+                <div class="meta-badge">DOSSIÊ DE INVESTIGAÇÃO CORPORATIVA · EPISÓDIO 08</div>
+                <h1 class="doc-title">A Traição de 1991</h1>
+                <div class="doc-subtitle">Como a Humilhação Pública da Nintendo Criou o PlayStation</div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-val">10m 45s</div>
+                        <div class="stat-lbl">DURAÇÃO ESTIMADA</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">5 ATOS</div>
+                        <div class="stat-lbl">ESTRUTURA DRAMÁTICA</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">15 CENAS</div>
+                        <div class="stat-lbl">DIVISÕES NARRATIVAS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">23 CORTES</div>
+                        <div class="stat-lbl">SHOTS INDIVIDUAIS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">8 a 15s</div>
+                        <div class="stat-lbl">RITMO DE CORTE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ACTS & SCENES -->
+    <div class="acts-wrapper">
+        
+        <div class="act-section" id="ato1">
+            <div class="act-banner">
+                <div class="act-cover-mini">
+                    <img src="producao/ep08/capas/capa_ato1.jpg" alt="Capa Oficial Ato 1" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Oficial+Ato+1';">
+                    <div class="cover-tag">CAPA OFICIAL CAPITULAR</div>
+                </div>
+                <div class="act-banner-info">
+                    <div class="act-meta">
+                        <span class="act-badge">ATO 1</span>
+                        <span class="act-period">PERÍODO HISTÓRICO: 1988 – 1990</span>
+                        <span class="act-time">⏱️ 00:00 — 02:15</span>
+                    </div>
+                    <h2 class="act-title">O Pacto Secreto & A Ilusão do CD</h2>
+                    <p class="act-desc">O engenheiro renegado Ken Kutaragi, o chip SPC700 do Super Nintendo e a aliança improvável entre Tóquio e Quioto.</p>
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-number">CENA 01</span>
+                    <h3 class="scene-title">O Engenheiro Rebelde e o Chip Secreto</h3>
+                    <span class="scene-time">⏱️ 00:00 — 02:15</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c1_a.jpg" alt="O Laboratório Secreto de Kutaragi" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c1_a';">
+                        <div class="cut-badge">ENGENHARIA VISIONÁRIA</div>
+                        <div class="cut-time-badge">00:00 — 00:35 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C1_A</span>
+                            <h4 class="cut-title">O Laboratório Secreto de Kutaragi</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">TÓQUIO, JAPÃO · 1988 | KEN KUTARAGI · ENGENHEIRO DE PESQUISA DA SONY</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In lento focado nos olhos do engenheiro diante de microchips e circuitos</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Zumbido analógico de bancada eletrônica e clicks de relé</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"No final dos anos oitenta, a Sony era o império indiscutível da eletrônica mundial, mas considerava os videogames um mero brinquedo de criança. Nos laboratórios secretos de Tóquio, no entanto, um jovem engenheiro chamado Ken Kutaragi enxergou o futuro muito antes de seus próprios chefes."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c1_b.jpg" alt="O Chip de Áudio SPC700 do Super Nintendo" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c1_b';">
+                        <div class="cut-badge">HARDWARE REVOLUCIONÁRIO</div>
+                        <div class="cut-time-badge">00:35 — 01:05 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C1_B</span>
+                            <h4 class="cut-title">O Chip de Áudio SPC700 do Super Nintendo</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">HARDWARE DE ÁUDIO · SONY SPC700 | O CHIP REVOLUCIONÁRIO DO SUPER NINTENDO</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Pan diagonal macro destacando a inscrição SONY em cobre</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Sub-bass boom profundo na revelação do logotipo da Sony</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Em segredo absoluto, Kutaragi projetou o processador de som que tornaria o Super Nintendo lendário. Quando os executivos da Sony descobriram que ele prestava consultoria para um concorrente, ele quase foi demitido sumariamente por insubordinação corporativa."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c1_c.jpg" alt="Split-Screen 50/50: Norio Ohga vs. Hiroshi Yamauchi" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c1_c';">
+                        <div class="cut-badge">CONFRONTO ARQUETÍPICO</div>
+                        <div class="cut-time-badge">01:05 — 01:40 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C1_C</span>
+                            <h4 class="cut-title">Split-Screen 50/50: Norio Ohga vs. Hiroshi Yamauchi</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">ESQUERDA: NORIO OHGA (CEO SONY) | DIREITA: HIROSHI YAMAUCHI (PRESIDENTE NINTENDO)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Drift horizontal cinematográfico cruzando a linha divisória carmim e ouro</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Batimento cardíaco tenso abafado entre os dois titãs japoneses</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Foi o presidente da Sony, Norio Ohga, quem interveio pessoalmente. Ohga reconheceu a genialidade do engenheiro e autorizou um acordo histórico com Hiroshi Yamauchi, o temido imperador de Quioto: a Sony forneceria o som, e em troca, desenvolveria o futuro leitor de CD do console."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c1_d.jpg" alt="O Protótipo Híbrido: Nintendo Play Station" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c1_d';">
+                        <div class="cut-badge">ACERVO HISTÓRICO</div>
+                        <div class="cut-time-badge">01:40 — 02:15 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C1_D</span>
+                            <h4 class="cut-title">O Protótipo Híbrido: Nintendo Play Station</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">PROTÓTIPO HISTÓRICO · 1989 | PROJETO "PLAY STATION" (CD-ROM DUAL DRIVE)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom Out revelando a carcaça física cinza com entrada para cartuchos e CD</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Flash de máquina fotográfica e bipe tecnológico</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Nascia o projeto "Play Station". A máquina prometia unir o poder dos cartuchos da Nintendo à imensa capacidade de armazenamento dos discos laser da Sony. Mas nos contratos jurídicos assinados à meia-noite, escondia-se uma armadilha que a Nintendo jamais engoliria."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="act-section" id="ato2">
+            <div class="act-banner">
+                <div class="act-cover-mini">
+                    <img src="producao/ep08/capas/capa_ato2.jpg" alt="Capa Oficial Ato 2" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Oficial+Ato+2';">
+                    <div class="cover-tag">CAPA OFICIAL CAPITULAR</div>
+                </div>
+                <div class="act-banner-info">
+                    <div class="act-meta">
+                        <span class="act-badge">ATO 2</span>
+                        <span class="act-period">PERÍODO HISTÓRICO: JUNHO DE 1991</span>
+                        <span class="act-time">⏱️ 02:15 — 04:30</span>
+                    </div>
+                    <h2 class="act-title">A Humilhação Pública de Chicago</h2>
+                    <p class="act-desc">A CES de 1991, o anúncio triunfal da Sony às 9h, a coletiva traidora da Nintendo com a Philips e o choque mundial da traição.</p>
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-number">CENA 02</span>
+                    <h3 class="scene-title">A Emboscada na Feira de Chicago</h3>
+                    <span class="scene-time">⏱️ 02:15 — 04:30</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c2_a.jpg" alt="A Cláusula Fatal do Super Disc" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c2_a';">
+                        <div class="cut-badge">DOCUMENTO JURÍDICO</div>
+                        <div class="cut-time-badge">02:15 — 02:45 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C2_A</span>
+                            <h4 class="cut-title">A Cláusula Fatal do Super Disc</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">ANÁLISE JURÍDICA · QUIOTO | A CLÁUSULA FATAL: DIREITOS MUNDIAIS DO SUPER DISC</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Deslocamento vertical sobre o contrato com traço vermelho brilhante</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Som de papel timbrado deslizando e marcador de texto animado</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Meses antes da apresentação oficial, a liderança da Nintendo percebeu o erro que havia cometido. Uma cláusula redigida por Kutaragi garantia à Sony o controle exclusivo sobre o licenciamento e a fabricação de qualquer software em disco. Para Hiroshi Yamauchi, isso significava ceder o trono do seu império."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c2_b.jpg" alt="Os Advogados de Redmond e o Voo Secreto" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c2_b';">
+                        <div class="cut-badge">CONSPIRAÇÃO CORPORATIVA</div>
+                        <div class="cut-time-badge">02:45 — 03:15 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C2_B</span>
+                            <h4 class="cut-title">Os Advogados de Redmond e o Voo Secreto</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">REDMOND, WASHINGTON · MAIO DE 1991 | HOWARD LINCOLN & MINORU ARAKAWA (NOA)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In lento focado nos negociadores de Yamauchi</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Máquina de escrever jurídica e murmúrios conspiratórios</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Em vez de renegociar abertamente, Yamauchi ordenou uma operação de emboscada. Seus principais generais, Howard Lincoln e Minoru Arakawa, voaram em segredo para a Holanda para fechar um pacto pelas costas da Sony com a sua maior rival européia: a Philips."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c2_c.jpg" alt="O Triunfo Efêmero da Sony na CES" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c2_c';">
+                        <div class="cut-badge">CES CHICAGO 1991</div>
+                        <div class="cut-time-badge">03:15 — 03:45 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C2_C</span>
+                            <h4 class="cut-title">O Triunfo Efêmero da Sony na CES</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">CES CHICAGO · 2 DE JUNHO DE 1991 (09:00) | SONY ANUNCIA O PLAY STATION AO MUNDO</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Pan lateral pelo palco iluminado da Sony repleto de jornalistas</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Flashes contínuos de fotógrafos e aplausos no salão</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Na manhã de dois de junho de 1991, na Consumer Electronics Show de Chicago, a Sony subiu ao palco. Confiantes e sorridentes, os executivos de Tóquio anunciaram ao mundo o nascimento do Play Station, celebrando uma parceria eterna com a Nintendo. Mal sabiam eles que estavam no centro de uma execução pública."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c2_d.jpg" alt="A Coletiva da Traição: Nintendo e Philips" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c2_d';">
+                        <div class="cut-badge">GOLPE DE MESTRE</div>
+                        <div class="cut-time-badge">03:45 — 04:10 (25s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C2_D</span>
+                            <h4 class="cut-title">A Coletiva da Traição: Nintendo e Philips</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">3 DE JUNHO DE 1991 (09:00) | A COLETIVA TRAIDORA: NINTENDO ROMPE COM A SONY</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In rápido na manchete de traição nos jornais de imprensa</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Papel batendo na mesa e sub-bass de choque</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Exatamente vinte e quatro horas depois, no mesmo salão, Howard Lincoln subiu ao palco da Nintendo. Sem qualquer aviso prévio aos parceiros, anunciou que o contrato com a Sony estava anulado e que a Nintendo estava aliada à Philips. Foi o maior tapa corporativo da história da tecnologia."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c2_e.jpg" alt="A Desonra Pública da Sony" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c2_e';">
+                        <div class="cut-badge">CÓDIGO DE HONRA (MENTSU)</div>
+                        <div class="cut-time-badge">04:10 — 04:30 (20s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C2_E</span>
+                            <h4 class="cut-title">A Desonra Pública da Sony</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">IMPACTO NO VALE DO SILÍCIO | HUMILHAÇÃO PÚBLICA E PERDA DE HONRA (MENTSU)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom Out dramático transmitindo a quebra de honra e solidão</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Batimento cardíaco e zumbido abafado de humilhação</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"No código corporativo japonês, o rompimento unilateral em solo estrangeiro não foi apenas uma quebra de contrato. Foi uma desonra calculada, um insulto direto ao prestígio da Sony que ecoou pelos quatro cantos do planeta."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="act-section" id="ato3">
+            <div class="act-banner">
+                <div class="act-cover-mini">
+                    <img src="producao/ep08/capas/capa_ato3.jpg" alt="Capa Oficial Ato 3" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Oficial+Ato+3';">
+                    <div class="cover-tag">CAPA OFICIAL CAPITULAR</div>
+                </div>
+                <div class="act-banner-info">
+                    <div class="act-meta">
+                        <span class="act-badge">ATO 3</span>
+                        <span class="act-period">PERÍODO HISTÓRICO: 1992 – 1993</span>
+                        <span class="act-time">⏱️ 04:30 — 06:45</span>
+                    </div>
+                    <h2 class="act-title">A Sala de Guerra em Tóquio</h2>
+                    <p class="act-desc">A reunião de emergência da Sony, o ultraje de Norio Ohga, a fúria de Kutaragi e a ordem irrevogável para construir um console 3D.</p>
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-number">CENA 03</span>
+                    <h3 class="scene-title">O Conselho de Emergência e o Voto de Vingança</h3>
+                    <span class="scene-time">⏱️ 04:30 — 06:45</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c3_a.jpg" alt="O Conselho Conservador da Sony" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c3_a';">
+                        <div class="cut-badge">CRISE INTERNA</div>
+                        <div class="cut-time-badge">04:30 — 05:05 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C3_A</span>
+                            <h4 class="cut-title">O Conselho Conservador da Sony</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">SEDE DA SONY · SHINAGAWA, TÓQUIO | REUNIÃO DE EMERGÊNCIA DO CONSELHO (1992)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Pan lento pelos diretores seniores em ternos escuros exigindo recuo</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Whoosh de transição e drone de tensão profunda</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"De volta a Tóquio, a diretoria conservadora da Sony estava furiosa. Os veteranos queriam que a empresa se curvasse, esquecesse o mercado de jogos e voltasse a focar exclusivamente em televisores e videocassetes para conter os prejuízos de imagem."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c3_b.jpg" alt="O Desafio Poligonal de Ken Kutaragi" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c3_b';">
+                        <div class="cut-badge">AUDÁCIA TÉCNICA</div>
+                        <div class="cut-time-badge">05:05 — 05:40 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C3_B</span>
+                            <h4 class="cut-title">O Desafio Poligonal de Ken Kutaragi</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">KEN KUTARAGI · O DESAFIO AO CONSELHO | "NÓS VAMOS ENGOLIR A HUMILHAÇÃO?"</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In nos olhos de Kutaragi projetando esquemas 3D</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Pulso cardíaco e aceleração harmônica de batalha</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Convocado ao banco dos réus do conselho, Ken Kutaragi não pediu desculpas. Ele colocou sobre a mesa protótipos de um hardware nunca antes visto: uma arquitetura de trinta e dois bits capaz de processar gráficos tridimensionais em tempo real. E desafiou os diretores: "Vocês vão engolir o que a Nintendo fez conosco?""</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c3_c.jpg" alt="A Ordem de Guerra de Norio Ohga" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c3_c';">
+                        <div class="cut-badge">LIDERANÇA DE IMPACTO</div>
+                        <div class="cut-time-badge">05:40 — 06:15 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C3_C</span>
+                            <h4 class="cut-title">A Ordem de Guerra de Norio Ohga</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">NORIO OHGA · A ORDEM DE GUERRA | "FAÇA, KUTARAGI. DERROTE-OS."</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In dramático nas mãos de Ohga batendo na mesa de mogno</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Sub-bass boom sísmico de decisão executiva</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Norio Ohga bateu na mesa. O presidente da Sony olhou nos olhos de Kutaragi e deu a ordem que mudaria os rumos do entretenimento moderno: "Se não podemos fazer com a Nintendo, faremos sozinhos. Vá em frente, Kutaragi. Construa a sua máquina e derrote-os.""</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c3_d.jpg" alt="Criação da Sony Computer Entertainment" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c3_d';">
+                        <div class="cut-badge">DIVISÃO INDEPENDENTE</div>
+                        <div class="cut-time-badge">06:15 — 06:45 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C3_D</span>
+                            <h4 class="cut-title">Criação da Sony Computer Entertainment</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">NOVEMBRO DE 1993 · TÓQUIO | CRIAÇÃO DA SONY COMPUTER ENTERTAINMENT (SCE)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom Out revelando jovens engenheiros em estações de trabalho 3D</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Ping musical de telemetria tecnológica</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Kutaragi foi isolado dos burocratas da Sony e recebeu carta branca para montar a Sony Computer Entertainment. Não se tratava mais de lançar um acessório; tratava-se de uma cruzada institucional para aniquilar o monopólio da Nintendo."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="act-section" id="ato4">
+            <div class="act-banner">
+                <div class="act-cover-mini">
+                    <img src="producao/ep08/capas/capa_ato4.jpg" alt="Capa Oficial Ato 4" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Oficial+Ato+4';">
+                    <div class="cover-tag">CAPA OFICIAL CAPITULAR</div>
+                </div>
+                <div class="act-banner-info">
+                    <div class="act-meta">
+                        <span class="act-badge">ATO 4</span>
+                        <span class="act-period">PERÍODO HISTÓRICO: 1994 – 1996</span>
+                        <span class="act-time">⏱️ 06:45 — 09:00</span>
+                    </div>
+                    <h2 class="act-title">A Guerra dos Cartuchos vs. O Poder do CD</h2>
+                    <p class="act-desc">A soberba de Hiroshi Yamauchi com os cartuchos caros do N64, a deserção histórica de Final Fantasy VII e o colapso dos monopólios.</p>
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-number">CENA 04</span>
+                    <h3 class="scene-title">O Erro Fatal de Quioto e a Deserção da Square</h3>
+                    <span class="scene-time">⏱️ 06:45 — 09:00</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c4_a.jpg" alt="A Teimosia dos Cartuchos da Nintendo" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c4_a';">
+                        <div class="cut-badge">SOBERBA ESTRATÉGICA</div>
+                        <div class="cut-time-badge">06:45 — 07:15 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C4_A</span>
+                            <h4 class="cut-title">A Teimosia dos Cartuchos da Nintendo</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">QUIOTO · O ERRO DE YAMAUCHI | A DEFESA DOS CARTUCHOS DE SILÍCIO</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In lento no olhar soberbo de Yamauchi</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Disparo de câmera e som de plástico rígido</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Em Quioto, a Nintendo ria do projeto da Sony. Hiroshi Yamauchi acreditava que os CDs eram frágeis e lentos. Confiando na sua soberba de líder absoluta, a Nintendo decidiu que seu próximo console continuaria refém dos caros e limitados cartuchos de plástico."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c4_b.jpg" alt="O Abismo de Custos: US$ 30 vs. US$ 1,50" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c4_b';">
+                        <div class="cut-badge">LOGÍSTICA INDUSTRIAL</div>
+                        <div class="cut-time-badge">07:15 — 07:45 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C4_B</span>
+                            <h4 class="cut-title">O Abismo de Custos: US$ 30 vs. US$ 1,50</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">LOGÍSTICA INDUSTRIAL | CARTUCHO: US$ 30 (3 MESES) VS. CD: US$ 1,50 (7 DIAS)</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Pan lateral comparativo entre caixas de cartuchos e prensas de CDs</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Manuseio de papéis de balanço e sub-bass boom</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Era um abismo comercial. Fabricar um cartucho da Nintendo custava trinta dólares e exigia três meses de antecedência. Prensas da Sony Music estampavam um CD em sete dias por apenas um dólar e meio. E para as produtoras de jogos, essa diferença era a fronteira entre o lucro e a falência."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c4_c.jpg" alt="A Traição Reversa: Final Fantasy VII Migra para a Sony" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c4_c';">
+                        <div class="cut-badge">GOLPE FATAL</div>
+                        <div class="cut-time-badge">07:45 — 08:20 (35s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C4_C</span>
+                            <h4 class="cut-title">A Traição Reversa: Final Fantasy VII Migra para a Sony</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">TÓQUIO · ESTÚDIO SQUARESOFT (1995) | A FUGA HISTÓRICA DE FINAL FANTASY VII</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In no logotipo prateado do cometa de Final Fantasy VII</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Ping musical brilhante e batimento tenso</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"O golpe fatal na Nintendo veio de dentro de casa. A lendária Squaresoft, maior aliada de Quioto, percebeu que seu ambicioso projeto, Final Fantasy VII, precisava de computação gráfica e som orquestral que jamais caberiam em um cartucho. Para desespero de Yamauchi, a Square abandonou a Nintendo e assinou exclusividade com a Sony."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c4_d.jpg" alt="E3 1995: O Discurso Demolidor de $299 Dólares" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c4_d';">
+                        <div class="cut-badge">E3 1995 LOS ANGELES</div>
+                        <div class="cut-time-badge">08:20 — 09:00 (40s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C4_D</span>
+                            <h4 class="cut-title">E3 1995: O Discurso Demolidor de $299 Dólares</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">E3 1995 · LOS ANGELES | O EMBATE HISTÓRICO: "$ 299 DÓLARES"</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In rápido no microfone da E3 com o número 299 no telão</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Sub-bass boom estrondoso seguido de gritos e aplausos</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Em maio de 1995, na primeira feira E3 da história, a Sony executou outra aula de agressividade comercial. Quando a concorrente Sega anunciou seu console por quatrocentos dólares, o executivo da Sony foi ao microfone, disse apenas três palavras: "Duzentos e noventa e nove", e deixou o palco. A plateia veio abaixo."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="act-section" id="ato5">
+            <div class="act-banner">
+                <div class="act-cover-mini">
+                    <img src="producao/ep08/capas/capa_ato5.jpg" alt="Capa Oficial Ato 5" onerror="this.src='https://placehold.co/1920x1080/003791/ffea00?text=Capa+Oficial+Ato+5';">
+                    <div class="cover-tag">CAPA OFICIAL CAPITULAR</div>
+                </div>
+                <div class="act-banner-info">
+                    <div class="act-meta">
+                        <span class="act-badge">ATO 5</span>
+                        <span class="act-period">PERÍODO HISTÓRICO: 1996 – PRESENTE</span>
+                        <span class="act-time">⏱️ 09:00 — 11:15</span>
+                    </div>
+                    <h2 class="act-title">O Império de 100 Milhões & A Lição do Códice</h2>
+                    <p class="act-desc">O lançamento avassalador, a barreira histórica de 102 milhões de unidades, a queda da hegemonia de Quioto e a tríade de encerramento.</p>
+                </div>
+            </div>
+            
+            <div class="scene-block">
+                <div class="scene-header">
+                    <span class="scene-number">CENA 05</span>
+                    <h3 class="scene-title">A Queda do Monopólio e o Veredito Histórico</h3>
+                    <span class="scene-time">⏱️ 09:00 — 11:15</span>
+                </div>
+                <div class="cuts-grid">
+                    
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_a.jpg" alt="O Terremoto Comercial em Akihabara" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_a';">
+                        <div class="cut-badge">FENÔMENO GLOBAL</div>
+                        <div class="cut-time-badge">09:00 — 09:30 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_A</span>
+                            <h4 class="cut-title">O Terremoto Comercial em Akihabara</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">LANÇAMENTO HISTÓRICO · 3 DE DEZEMBRO DE 1994 | O FENÔMENO PLAYSTATION NO JAPÃO</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Pan dinâmico sobre filas quilométricas nas ruas de Tóquio</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Whoosh de passagem e sub-bass de impacto cultural</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"O lançamento do PlayStation foi um terremoto comercial. Em apenas vinte e quatro horas, as cem mil primeiras unidades esgotaram no Japão. Pela primeira vez na história, os videogames deixavam de ser brinquedos infantis e se transformavam no principal pilar da cultura jovem global."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_b.jpg" alt="O Massacre de Vendas: 102 Milhões de Consoles" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_b';">
+                        <div class="cut-badge">WALL STREET RECORDE</div>
+                        <div class="cut-time-badge">09:30 — 10:00 (30s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_B</span>
+                            <h4 class="cut-title">O Massacre de Vendas: 102 Milhões de Consoles</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">MASSACRE DE MERCADO · GERAÇÃO 32/64 BITS | PLAYSTATION: 102 MILHÕES DE UNIDADES</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Gráfico 3D em barras subindo verticalmente com destaque dourado</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Ping de registro de recorde e sub-bass boom</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"O resultado foi um massacre impiedoso de mercado. O PlayStation ultrapassou a inacreditável marca de cento e dois milhões de consoles vendidos, tornando-se o primeiro aparelho da história a quebrar essa barreira e superando as vendas do Nintendo 64 por mais de três para um."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_c.jpg" alt="Ken Kutaragi Consagrado: O Pai do PlayStation" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_c';">
+                        <div class="cut-badge">HERÓI CORPORATIVO</div>
+                        <div class="cut-time-badge">10:00 — 10:25 (25s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_C</span>
+                            <h4 class="cut-title">Ken Kutaragi Consagrado: O Pai do PlayStation</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">O TRIUNFO DO ENGENHEIRO | KEN KUTARAGI: DE QUASE DEMITIDO A LÍDER DA SONY</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom In lento focado no troféu e no sorriso sereno de Kutaragi</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Flashes de imprensa e aplausos solenes</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Ken Kutaragi, o homem que o conselho da Sony quase demitiu por audácia, foi alçado à presidência da divisão de jogos e transformou a marca PlayStation no negócio mais lucrativo de toda a existência da Sony, responsável por mais de metade dos lucros corporativos da empresa até os dias de hoje."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_d.jpg" alt="A Capitulação de Quioto: O Fim da Era Yamauchi" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_d';">
+                        <div class="cut-badge">FIM DE UMA ERA</div>
+                        <div class="cut-time-badge">10:25 — 10:50 (25s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_D</span>
+                            <h4 class="cut-title">A Capitulação de Quioto: O Fim da Era Yamauchi</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">QUIOTO · 2002 | A CAPITULAÇÃO DA ERA YAMAUCHI APÓS 53 ANOS NO COMANDO</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Zoom Out melancólico na renúncia de Hiroshi Yamauchi</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Sub-bass solene com decaimento</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Para Hiroshi Yamauchi, a traição de Chicago foi a decisão mais desastrosa da história dos negócios japoneses. Ao tentar sabotar a Sony, a Nintendo cometeu o maior pecado estratégico: criou com as próprias mãos o seu mais impiedoso e poderoso algoz."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_e.jpg" alt="Dossiê Encerrado: A Lição Suprema da Soberba" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_e';">
+                        <div class="cut-badge">VEREDITO DO CONSELHO</div>
+                        <div class="cut-time-badge">10:50 — 11:15 (25s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_E</span>
+                            <h4 class="cut-title">Dossiê Encerrado: A Lição Suprema da Soberba</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">CÓDICE CORPORATIVO · ARQUIVO CONFIDENCIAL | A LIÇÃO SUPREMA DA SOBERBA</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Fechamento solene da pasta de couro documental sobre a mesa</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Som de papel, couro e carimbo carmim oficial batendo na mesa</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"A queda do império de Quioto nos ensina uma regra inegociável do poder corporativo: nunca humilhe publicamente um rival que possui tecnologia superior e honra ferida. No tabuleiro dos grandes impérios, o orgulho cego é sempre a mãe das derrotas mais humilhantes."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cut-card">
+                    <div class="cut-image-container">
+                        <img class="cut-img" src="producao/ep08/imagens/c5_f.jpg" alt="Card Final de Engajamento & Próximo Dossiê" onerror="this.src='https://placehold.co/1920x1080/003791/ffffff?text=Acervo+Ep08+c5_f';">
+                        <div class="cut-badge">CHAMADA FINAL & TEASER</div>
+                        <div class="cut-time-badge">11:15 — 11:40 (25s)</div>
+                    </div>
+                    <div class="cut-content">
+                        <div class="cut-header">
+                            <span class="cut-id">C5_F</span>
+                            <h4 class="cut-title">Card Final de Engajamento & Próximo Dossiê</h4>
+                        </div>
+                        <div class="cut-hud">
+                            <span class="hud-label">HUD / LOWER THIRD:</span>
+                            <span class="hud-text">CÓDICE CORPORATIVO · INVESTIGAÇÕES DO PODER | PRÓXIMO EPISÓDIO NO RADAR</span>
+                        </div>
+                        <div class="cut-specs">
+                            <div class="spec-item"><span class="spec-label">CINEMATOGRAFIA:</span> Respiração sutil dos botões oficiais de CTA e selo do canal</div>
+                            <div class="spec-item"><span class="spec-label">SOUND DESIGN (SFX):</span> Ping musical tático de alerta sonoro</div>
+                        </div>
+                        <div class="cut-narration">
+                            <span class="narration-label">LOCUÇÃO NEURAL:</span>
+                            <p class="narration-text">"Curta este vídeo se esta investigação revelou os bastidores da criação do PlayStation para você. Comente abaixo dizendo o que achou da atitude de Hiroshi Yamauchi e se a Nintendo mereceu o massacre que sofreu. E inscreva-se no Códice Corporativo com as notificações ativadas para não perder o nosso próximo dossiê: a guerra insana entre a Coca-Cola e a frota militar da Pepsi. Até o próximo dossiê."</p>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "ep": "ep05",
+  "ep_label": "Episódio 05",
+  "theme_title": "O Hack do GTA 6",
+  "drive_ep_folder_id": "1mRgmj1lurKiTm9T3K-GKChQd5qG6_lnX",
+  "full_video_url": "https://youtu.be/JtWNKdP6r-Y",
+  "output_json": "producao/ep05/publish_short_ep05.json",
+  "short": {
+    "file": "producao/ep05/shorts/Short_Ep05_Hack_GTA6_9x16.mp4",
+    "title": "ELE ROUBOU O GTA 6 COM UM FIRE STICK DE US$ 40! 🎮🔥 #Shorts",
+    "description": "Nenhuma fortaleza guarda segredos como a Rockstar Games — mas 90 vídeos do projeto de US$ 2 bilhões vazaram num domingo de manhã.\n\nProibido de usar computadores num hotel barato na Inglaterra, um garoto de 17 anos usou uma TV de hotel e um Amazon Fire TV Stick de US$ 40 para invadir o GTA 6.\n\n🎬 ASSISTA AO DOCUMENTÁRIO COMPLETO VINCULADO:\n👉 {full_video_url}\n\n#GTA6 #RockstarGames #HackDoSeculo #Lapsus #Shorts #CodiceCorporativo #Games #Curiosidades",
+    "tags": [
+      "GTA 6",
+      "Hack GTA 6",
+      "Rockstar Games",
+      "Arion Kurtaj",
+      "Lapsus",
+      "Fire Stick",
+      "Shorts",
+      "Codice Corporativo",
+      "Historia dos Games"
+    ],
+    "privacy_status": "private",
+    "publish_at": "2026-11-30T15:00:00Z",
+    "scheduled_brt": "30/11/2026 às 12:00 BRT",
+    "drive_subfolder": "03_Shorts"
+  }
+}

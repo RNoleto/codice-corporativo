@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Player Oficial · Episódio 02 · Ferrari vs. Lamborghini · Códice Corporativo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #DC2626; /* Carmine #DC2626 */
+    --accent: #FCA5A5;
+    --gold-dim: rgba(220, 38, 38, 0.2);
+    --bg-onyx: #090C10;
+    --bg-card: #0E131A;
+    --border: rgba(220, 38, 38, 0.35);
+    --text-white: #F8FAFC;
+    --text-muted: #94A3B8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px;
+    background: var(--bg-onyx);
+    color: var(--text-white);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .header {
+    width: 100%;
+    max-width: 1100px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+  }
+  h1 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+  }
+  .tag {
+    background: var(--gold-dim);
+    color: var(--accent);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border: 1px solid var(--gold);
+    letter-spacing: 1px;
+  }
+  .act-switcher {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 1100px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .act-btn {
+    flex: 1;
+    min-width: 140px;
+    background: #141A23;
+    border: 1px solid rgba(220, 38, 38, 0.25);
+    color: var(--text-muted);
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    text-align: center;
+  }
+  .act-btn:hover {
+    background: #1E2633;
+    color: var(--text-white);
+    border-color: var(--gold);
+  }
+  .act-btn.active {
+    background: var(--gold-dim);
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+  .player-box {
+    width: 100%;
+    max-width: 1100px;
+    background: #000;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+    position: relative;
+  }
+  video {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 16 / 9;
+  }
+  .meta-card {
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .meta-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-white);
+  }
+  .meta-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+  .drive-link {
+    background: var(--gold);
+    color: #FFF;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    transition: 0.2s;
+  }
+  .drive-link:hover {
+    background: #B91C1C;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>CÓDICE CORPORATIVO</h1>
+    <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">DOSSIÊ Nº 02 · A GUERRA DO CAVALO E DO TOURO: FERRARI VS. LAMBORGHINI</div>
+  </div>
+  <div class="tag">MASTER APROVADO · 1080P</div>
+</div>
+
+<div class="act-switcher">
+  <button class="act-btn active" onclick="switchVideo('episodio02_master_completo.mp4', 'Episódio Completo (Master 12m39s)', 'Multi-Cut V2 com 38 cortes dinâmicos, 5 Capas Capitulares Oficiais, Split-Screens de confronto e enquadramento facial nobre.', this)">★ Master Completo (12m39s)</button>
+  <button class="act-btn" onclick="switchVideo('producao/ep02/ato1/video/video_ato1_ferrari_vs_lamborghini.mp4', 'Ato 1 · O Gancho Fatal & O Insulto de Maranello (02m42s)', 'Capa Oficial, motor V12 Colombo, disco Borg & Beck e split-screen Enzo vs Ferruccio.', this)">Ato 1 (02m42s)</button>
+  <button class="act-btn" onclick="switchVideo('producao/ep02/ato2/video/video_ato2_ferrari_vs_lamborghini.mp4', 'Ato 2 · A Gênese do Mago dos Tratores (02m14s)', 'Capa Oficial, Segunda Guerra em Rodes, Trator Carioca com vaporizador e fortuna.', this)">Ato 2 (02m14s)</button>
+  <button class="act-btn" onclick="switchVideo('producao/ep02/ato3/video/video_ato3_ferrari_vs_lamborghini.mp4', 'Ato 3 · A Vingança de Sant\'Agata (02m28s)', 'Capa Oficial, fábrica a 30 km, split-screen Bizzarrini & Dallara e o protótipo 350 GTV.', this)">Ato 3 (02m28s)</button>
+  <button class="act-btn" onclick="switchVideo('producao/ep02/ato4/video/video_ato4_ferrari_vs_lamborghini.mp4', 'Ato 4 · O Milagre do Miura & O Terror de Enzo (02m19s)', 'Capa Oficial, Gandini/Bertone, Salão de Genebra e split-screen Sinatra vs Enzo.', this)">Ato 4 (02m19s)</button>
+  <button class="act-btn" onclick="switchVideo('producao/ep02/ato5/video/video_ato5_ferrari_vs_lamborghini.mp4', 'Ato 5 · O Retiro do Patriarca & A Lição Moral (02m54s)', 'Capa Oficial, crise do petróleo, vinhas de La Fiorita e lição moral corporativa.', this)">Ato 5 (02m54s)</button>
+</div>
+
+<div class="player-box">
+  <video id="player" controls autoplay preload="metadata">
+    <source src="episodio02_master_completo.mp4" type="video/mp4">
+    Seu navegador não suporta reprodução de vídeo.
+  </video>
+</div>
+
+<div class="meta-card">
+  <div>
+    <div class="meta-title" id="meta-title">Episódio Completo (Master 12m37s)</div>
+    <div class="meta-desc" id="meta-desc">Unificação dos 5 atos em 1080p 24fps com faststart, enquadramento nobre de rostos e sem barras artificiais.</div>
+  </div>
+  <a href="https://drive.google.com/drive/folders/1hKJgxeVop-8GsW8asgLml0GQZS67yV-a" target="_blank" class="drive-link">Abrir no Google Drive ↗</a>
+</div>
+
+<script>
+function switchVideo(src, title, desc, btn) {
+  const p = document.getElementById('player');
+  p.pause();
+  p.src = src;
+  p.load();
+  p.play();
+  document.getElementById('meta-title').innerText = title;
+  document.getElementById('meta-desc').innerText = desc;
+  document.querySelectorAll('.act-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
