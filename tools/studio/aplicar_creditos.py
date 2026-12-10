@@ -169,6 +169,8 @@ def main() -> int:
     print(f"   Atualizados: {result['updated']} | ignorados (parciais): {result['skipped_partial']}")
     if result["missing_files"]:
         print(f"   ⚠️  Arquivos não encontrados nos manifests: {', '.join(result['missing_files'])}")
+        print("❌ A planilha referencia ativos que não existem nos manifests.")
+        return 1
     print("Rode `check_creditos.py --ep {}` para validar.".format(args.ep))
     return 0
 

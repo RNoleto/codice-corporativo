@@ -140,6 +140,23 @@ class TestCheckCreditos(unittest.TestCase):
             _, stats = check_creditos.check_episode(Path(td), 1)
             self.assertEqual(stats["pending"], 1)
 
+    def test_apply_missing_file_is_reported(self):
+        with tempfile.TemporaryDirectory() as td:
+            _write_repo(
+                Path(td),
+                {"g01.jpg": {"mode": "fit", "source": "a registrar", "file": "g01.jpg", "md5": "x"}},
+            )
+            row = [
+                "missing.jpg", COMPLETE["source"], COMPLETE["source_type"],
+                COMPLETE["work_title"], COMPLETE["author_rights_holder"], COMPLETE["license"],
+                COMPLETE["attribution"], COMPLETE["usage_basis"], "terceiro",
+                COMPLETE["reviewed_by"], COMPLETE["reviewed_at"], "",
+            ]
+            _write_csv(Path(td), [row])
+            result = aplicar_creditos.apply_episode(Path(td), 1)
+            self.assertEqual(result["updated"], 0)
+            self.assertIn("missing.jpg", result["missing_files"])
+
 
 if __name__ == "__main__":
     unittest.main()
