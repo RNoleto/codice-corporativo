@@ -127,8 +127,13 @@ def _find_shot_in(shots_list: list[dict], file_path: Path, root: Path) -> tuple[
 
 
 def _license_status(source: str | None) -> str:
-    if not source or "a registrar" in source.lower():
+    s = (source or "").strip().lower()
+    if not s or "a registrar" in s:
         return "origem_a_registrar"
+    if s.startswith("original:") or s.startswith("desk:") or s.startswith("canal:"):
+        return "licenca_do_canal"
+    if s.startswith("wikimedia:"):
+        return "terceiros_wikimedia"
     return "terceiros_fair_use_editorial"
 
 
