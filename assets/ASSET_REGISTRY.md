@@ -1,6 +1,6 @@
 # Registro de Ativos · Codice Corporativo
 
-Gerado em 2026-12-10T15:03:22.174305+00:00
+Gerado em 2026-12-10T15:07:48.581850+00:00
 
 ## Política de origem e licença
 
@@ -11,19 +11,19 @@ Gerado em 2026-12-10T15:03:22.174305+00:00
 
 ## Episódios
 
-| EP | Pasta | Final | Manifest | Verificado | Não verificado | Bruto |
-|---:|---|---:|---:|---:|---:|---:|
-| 01 | `ep01_adidas_vs_puma` | 0 | 0 | 0 | 0 | 0 |
-| 02 | `ep02_ferrari_vs_lamborghini` | 0 | 0 | 0 | 0 | 0 |
-| 03 | `ep03_a_queda_da_theranos` | 0 | 0 | 0 | 0 | 0 |
-| 04 | `ep04_netflix_vs_blockbuster` | 0 | 0 | 0 | 0 | 0 |
-| 05 | `ep05_o_hack_do_gta_6` | 0 | 0 | 0 | 0 | 0 |
-| 06 | `ep06_a_espia_que_derrubou_a_nvidia` | 0 | 0 | 0 | 0 | 0 |
-| 07 | `ep07_a_recusa_de_2_bilhoes_ea_vs_take_two` | 0 | 0 | 0 | 0 | 0 |
-| 08 | `ep08_sony_vs_nintendo` | 0 | 0 | 0 | 0 | 0 |
-| 09 | `ep09_a_morte_da_kodak` | 0 | 0 | 0 | 0 | 0 |
-| 10 | `ep10_a_dinastia_gucci` | 0 | 46 | 46 | 0 | 37 |
-| 11 | `ep11_openai_vs_elon_musk` | 0 | 0 | 0 | 0 | 0 |
+| EP | Pasta | Final | Manifest | Verificado | Não verificado | Origem pendente | Bruto |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 01 | `ep01_adidas_vs_puma` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 02 | `ep02_ferrari_vs_lamborghini` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 | `ep03_a_queda_da_theranos` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 04 | `ep04_netflix_vs_blockbuster` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 05 | `ep05_o_hack_do_gta_6` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 06 | `ep06_a_espia_que_derrubou_a_nvidia` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 07 | `ep07_a_recusa_de_2_bilhoes_ea_vs_take_two` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 08 | `ep08_sony_vs_nintendo` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 09 | `ep09_a_morte_da_kodak` | 0 | 0 | 0 | 0 | 0 | 0 |
+| 10 | `ep10_a_dinastia_gucci` | 0 | 46 | 46 | 0 | 0 | 37 |
+| 11 | `ep11_openai_vs_elon_musk` | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Ativos de identidade
 
@@ -55,6 +55,10 @@ Gerado em 2026-12-10T15:03:22.174305+00:00
 | `assets/identidade/raw_investigation_person.jpg` | canal/gerado por IA (docs/PROMPTS_IA_GERACAO_IMAGEM.md) | licenca_do_canal |
 | `assets/identidade/tela_final_outro_oficial_youtube_1080p.jpg` | canal/gerado por IA (docs/PROMPTS_IA_GERACAO_IMAGEM.md) | licenca_do_canal |
 
-## Ativos finais sem manifesto (origem/licença a registrar)
+## Ativos finais sem manifesto (inventário a completar)
+
+Nenhum.
+
+## Ativos com origem a registrar
 
 Nenhum.

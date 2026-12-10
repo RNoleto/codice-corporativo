@@ -126,6 +126,12 @@ def _find_shot_in(shots_list: list[dict], file_path: Path, root: Path) -> tuple[
     return None, None
 
 
+def _license_status(source: str | None) -> str:
+    if not source or "a registrar" in source.lower():
+        return "origem_a_registrar"
+    return "terceiros_fair_use_editorial"
+
+
 def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[dict], list[dict]]:
     manifests_by_ep: dict[int, list[dict]] = {}
     for manifest in manifests:
@@ -161,7 +167,7 @@ def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[d
         covered: set[Path] = set()
         for root in manifest_roots:
             for path in sorted(root.rglob("*")):
-                if not path.is_file():
+                if not path.is_file() or path.name in {"manifest.json", ".gitkeep"}:
                     continue
                 shot, manifest = _find_shot_in(episode_manifests, path, root)
                 if shot is None or manifest is None:
@@ -175,7 +181,7 @@ def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[d
                     "path": path.relative_to(repo_dir).as_posix(),
                     "family": family,
                     "origin": shot.get("source", "a registrar"),
-                    "license_status": "terceiros_fair_use_editorial",
+                    "license_status": _license_status(shot.get("source")),
                     "manifest_verified": verified,
                     "source": shot.get("source", "a registrar"),
                     "md5": actual,
@@ -187,7 +193,7 @@ def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[d
             if not final_dir.is_dir() or not final_dir.name.startswith("acervo_final"):
                 continue
             for path in sorted(final_dir.rglob("*")):
-                if not path.is_file() or path.resolve() in covered:
+                if not path.is_file() or path.name in {"manifest.json", ".gitkeep"} or path.resolve() in covered:
                     continue
                 assets.append({
                     "path": path.relative_to(repo_dir).as_posix(),
@@ -216,9 +222,9 @@ def _episode_summary(repo_dir: Path, manifests: list[dict], assets: list[dict]) 
             if not child.is_dir():
                 continue
             if child.name.startswith("acervo_final"):
-                final_files += sum(1 for p in child.rglob("*") if p.is_file())
+                final_files += sum(1 for p in child.rglob("*") if p.is_file() and p.name not in {"manifest.json", ".gitkeep"})
             elif child.name.startswith("acervo_bruto"):
-                brute_files += sum(1 for p in child.rglob("*") if p.is_file())
+                brute_files += sum(1 for p in child.rglob("*") if p.is_file() and p.name not in {"manifest.json", ".gitkeep"})
         episode_assets = [a for a in assets if a["path"].startswith(f"episodios/{ep_dir.name}/")]
         summaries.append({
             "number": number,
@@ -228,6 +234,7 @@ def _episode_summary(repo_dir: Path, manifests: list[dict], assets: list[dict]) 
             "manifest_files": sum(m["total_shots"] for m in manifests if m["episode"] == number),
             "verified_files": sum(1 for a in episode_assets if a.get("manifest_verified")),
             "unverified_files": sum(1 for a in episode_assets if not a.get("manifest_verified")),
+            "origin_pending": sum(1 for a in episode_assets if a.get("license_status") == "origem_a_registrar"),
         })
     return summaries
 
@@ -249,6 +256,7 @@ def build_registry(repo_dir: Path) -> dict:
             "final_assets": len(final_assets),
             "verified_final_assets": sum(1 for a in final_assets if a.get("manifest_verified")),
             "unverified_final_assets": sum(1 for a in final_assets if not a.get("manifest_verified")),
+            "origin_pending": sum(1 for a in assets if a.get("license_status") == "origem_a_registrar"),
         },
     }
 
@@ -270,12 +278,12 @@ def write_registry(repo_dir: Path, registry: dict) -> None:
     ]
     for key, description in POLICY.items():
         lines.append(f"- **{key}**: {description}")
-    lines.extend(["", "## Episódios", "", "| EP | Pasta | Final | Manifest | Verificado | Não verificado | Bruto |", "|---:|---|---:|---:|---:|---:|---:|"])
+    lines.extend(["", "## Episódios", "", "| EP | Pasta | Final | Manifest | Verificado | Não verificado | Origem pendente | Bruto |", "|---:|---|---:|---:|---:|---:|---:|---:|"])
     for episode in registry["episodes"]:
         lines.append(
             f"| {episode['number']:02d} | `{episode['slug']}` | {episode['final_files']} | "
             f"{episode['manifest_files']} | {episode['verified_files']} | "
-            f"{episode['unverified_files']} | {episode['bruto_files']} |"
+            f"{episode['unverified_files']} | {episode.get('origin_pending', 0)} | {episode['bruto_files']} |"
         )
 
     identity = [a for a in registry["assets"] if a["family"] == "identidade"]
@@ -284,9 +292,17 @@ def write_registry(repo_dir: Path, registry: dict) -> None:
         lines.append(f"| `{asset['path']}` | {asset['origin']} | {asset['license_status']} |")
 
     unverified = [a for a in registry["assets"] if a["family"] == "final_sem_manifesto"]
-    lines.extend(["", "## Ativos finais sem manifesto (origem/licença a registrar)", ""])
+    lines.extend(["", "## Ativos finais sem manifesto (inventário a completar)", ""])
     if unverified:
         for asset in unverified:
+            lines.append(f"- `{asset['path']}`")
+    else:
+        lines.append("Nenhum.")
+
+    origin_pending = [a for a in registry["assets"] if a.get("license_status") == "origem_a_registrar"]
+    lines.extend(["", "## Ativos com origem a registrar", ""])
+    if origin_pending:
+        for asset in origin_pending:
             lines.append(f"- `{asset['path']}`")
     else:
         lines.append("Nenhum.")
@@ -343,7 +359,8 @@ def main() -> int:
     print(f"Episódios: {registry['summary']['episodes']} · Identidade: {registry['summary']['identity_assets']} "
           f"· Finais: {registry['summary']['final_assets']} "
           f"(verificados: {registry['summary']['verified_final_assets']}, "
-          f"não verificados: {registry['summary']['unverified_final_assets']})")
+          f"não verificados: {registry['summary']['unverified_final_assets']}, "
+          f"origem a registrar: {registry['summary']['origin_pending']})")
     return 0
 
 
