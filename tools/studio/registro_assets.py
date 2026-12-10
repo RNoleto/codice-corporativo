@@ -126,8 +126,16 @@ def _find_shot_in(shots_list: list[dict], file_path: Path, root: Path) -> tuple[
     return None, None
 
 
-def _license_status(source: str | None) -> str:
-    s = (source or "").strip().lower()
+def _license_status(shot: dict | None) -> str:
+    if not shot:
+        return "origem_a_registrar"
+    if (
+        shot.get("license")
+        and (shot.get("attribution") or shot.get("author_rights_holder"))
+        and shot.get("reviewed_by")
+    ):
+        return "origem_e_licenca_confirmadas"
+    s = (shot.get("source") or "").strip().lower()
     if not s or "a registrar" in s:
         return "origem_a_registrar"
     if s.startswith("original:") or s.startswith("desk:") or s.startswith("canal:"):
@@ -186,7 +194,7 @@ def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[d
                     "path": path.relative_to(repo_dir).as_posix(),
                     "family": family,
                     "origin": shot.get("source", "a registrar"),
-                    "license_status": _license_status(shot.get("source")),
+                    "license_status": _license_status(shot),
                     "manifest_verified": verified,
                     "source": shot.get("source", "a registrar"),
                     "md5": actual,

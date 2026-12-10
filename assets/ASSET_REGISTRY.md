@@ -1,6 +1,6 @@
 # Registro de Ativos · Codice Corporativo
 
-Gerado em 2026-12-10T16:38:44.524412+00:00
+Gerado em 2026-12-10T17:04:43.612074+00:00
 
 ## Política de origem e licença
 

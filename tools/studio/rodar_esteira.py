@@ -72,6 +72,7 @@ def build_steps_codice(tools: Path, ep: int) -> list[tuple[str, list[str]]]:
     return [
         ("curar", [str(tools / f"curar_acervo_ep{e}.py")]),
         ("capas", [str(capas)]),
+        ("creditos", [str(tools / "studio" / "check_creditos.py"), "--ep", str(ep)]),
         ("drive", [str(drive)]),
     ]
 
@@ -82,6 +83,7 @@ def main():
     parser.add_argument("--ep", required=True, type=int, help="Número do episódio (ex: 6)")
     parser.add_argument("--from", dest="start_from", help="Começar a partir da etapa (ex: tts, master, short, drive)")
     parser.add_argument("--skip", default="", help="Etapas a pular separadas por vírgula")
+    parser.add_argument("--legacy", action="store_true", help="Pula a etapa 'creditos' (episódios já publicados)")
     parser.add_argument("--com-pdf", action="store_true", help="Inclui geração de HTML Showcase e PDF")
     parser.add_argument("--full-drive", action="store_true", help="Envia também subpastas brutas ao Drive")
     parser.add_argument("--sync", action="store_true", help="Rodar studio_sync.py ao final")
@@ -91,6 +93,8 @@ def main():
     canal, ch_dir = resolve_channel(args.canal)
     tools = ch_dir / "tools"
     steps = build_steps_fdr(tools, args.ep, args.com_pdf, args.full_drive) if canal == "fdr" else build_steps_codice(tools, args.ep)
+    if args.legacy:
+        steps = [(name, cmd) for name, cmd in steps if name != "creditos"]
     skip_set = {s.strip() for s in args.skip.split(",") if s.strip()}
 
     step_names = {name for name, _ in steps}

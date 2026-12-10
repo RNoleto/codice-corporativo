@@ -96,10 +96,28 @@ def main():
     parser.add_argument("--short-titulo", help="Sobrescrever título do Short")
     parser.add_argument("--privacidade", default="private", choices=["private", "unlisted", "public"])
     parser.add_argument("--dry-run", action="store_true", help="Mostra o plano sem enviar ao YouTube")
+    parser.add_argument("--skip-credit-check", action="store_true", help="Pula o gate de créditos (só para episódios legados)")
     args = parser.parse_args()
 
     canal, channel_dir = resolve_channel(args.canal)
     ep_dir = find_episode_dir(channel_dir, args.ep)
+
+    if not args.skip_credit_check:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from check_creditos import check_episode
+
+        rows, stats = check_episode(channel_dir, args.ep)
+        if stats.get("error") or stats["shots"] == 0:
+            print(f"❌ Gate de créditos: nenhum manifesto/ativo encontrado para EP {args.ep:02d}.")
+            return 2
+        pending = [r for r in rows if r["status"] != "ok"]
+        if pending:
+            print(f"❌ Gate de créditos: {len(pending)} ativo(s) sem metadado completo.")
+            for r in pending[:10]:
+                print(f"   - [{r['ownership']}] {r['file']} — faltando: {r['missing']}")
+            print("Preencha os manifests ou use --skip-credit-check apenas para episódios legados.")
+            return 1
+        print(f"✅ Gate de créditos: {stats['shots']} ativos válidos.")
 
     master_mp4 = pick_first([], (ep_dir / "renders", "*Master*.mp4")) or pick_first([], (ep_dir / "renders", "*.mp4"))
     master_thumb = pick_first([], (ep_dir / "thumbnails", "*opcaoA*.jpg")) or pick_first([], (ep_dir / "thumbnails", "*.jpg"))
@@ -206,4 +224,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

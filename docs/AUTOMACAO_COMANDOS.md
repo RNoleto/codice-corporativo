@@ -12,6 +12,7 @@
 | `python tools/studio/rodar_esteira.py` | Executa a esteira em **modo enxuto** por padrão (sem HTML/PDF e Drive `--lite`; use `--com-pdf` / `--full-drive` se precisar) |
 | `python tools/studio/indice_episodios.py` | Gera o índice canônico de episódios e remove duplicatas vazias (nunca com conteúdo) |
 | `python tools/studio/registro_assets.py` | Gera o registro de ativos com origem, md5 e status de licença |
+| `python tools/studio/check_creditos.py --ep 07` | Gate de créditos/licenças antes do upload; falha se faltar metadado |
 | `python tools/studio/upload_drive.py` | Sobe ao Drive apenas os **entregáveis finais** (`--lite` padrão) ou tudo (`--full`) |
 | `python _studio/scripts/novo_episodio.py` | Cria estrutura completa de pastas, ficha técnica e roteiro base de um novo episódio |
 | `python _studio/scripts/studio_sync.py` | Sincroniza GitHub (`dev` e `main`), Google Drive e backup de credenciais |
@@ -59,7 +60,21 @@ python _studio/scripts/agendar_youtube.py --canal codice --ep 10 --only master -
 
 ## 2. 🏭 Executar a Esteira Completa (`rodar_esteira.py`)
 
-Roda todas as etapas disponíveis para o episódio em sequência (`curar` → `clipes` → `capas` → `thumbs` → `html` → `pdf` → `tts` → `master` → `prep_short` → `short` → `drive` → `sync`).
+Roda todas as etapas disponíveis para o episódio em sequência (`curar` → `clipes` → `capas` → `thumbs` → `html` → `pdf` → `tts` → `master` → `prep_short` → `short` → `creditos` → `drive` → `sync`).
+
+### Gate de créditos (novo)
+
+A etapa `creditos` roda `tools/studio/check_creditos.py` antes do `drive` e falha se algum ativo do episódio não tiver origem, titular/licença, crédito e base de uso registrados no manifesto. Para episódios já publicados ou reexecuções legadas, use `--legacy` para pular essa etapa:
+
+```powershell
+# Novo episódio: o gate roda antes do Drive
+python tools/studio/rodar_esteira.py --ep 07 --sync
+
+# Episódio já publicado / reexecução legada: pula o gate
+python tools/studio/rodar_esteira.py --ep 06 --legacy --sync
+```
+
+O gate valida os manifests (`acervo_final*/manifest.json` e manifests flat do Códice), não a planilha humana. A planilha `creditos/CREDITOS_EPXX.csv` é o checklist de preenchimento. O agendador (`agendar_youtube.py`) também roda o gate antes de enviar; `--skip-credit-check` é exclusivo para episódios legados.
 
 ### Exemplos — Fora do Roteiro (`@foradoroteiro`)
 ```powershell
@@ -86,7 +101,7 @@ python _studio/scripts/rodar_esteira.py --canal codice --ep 10 --sync
 
 ## 3. 📁 Criar Estrutura de Novo Episódio (`novo_episodio.py`)
 
-Cria todas as subpastas (`acervo_bruto`, `acervo_final`, `capas`, `clipes_curtos`, `narracao`, `renders`, `roteiro`, `short`, `showcase`, `thumbnails`), ficha técnica em `docs/` e roteiro base.
+Cria todas as subpastas (`acervo_bruto`, `acervo_final`, `capas`, `clipes_curtos`, `narracao`, `renders`, `roteiro`, `short`, `showcase`, `thumbnails`), ficha técnica em `docs/`, roteiro base e a pasta `creditos/` com `CREDITOS_EPXX.csv` e `LEIA-ME.md` para o checklist de direitos.
 
 ### Exemplos nos 2 Canais
 ```powershell

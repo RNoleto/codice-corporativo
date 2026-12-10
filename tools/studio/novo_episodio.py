@@ -83,10 +83,36 @@ def main():
             encoding="utf-8",
         )
 
+    creditos_dir = ep_dir / "creditos"
+    creditos_dir.mkdir(parents=True, exist_ok=True)
+    creditos_p = creditos_dir / f"CREDITOS_EP{e}_{args.slug.upper()}.csv"
+    if not creditos_p.exists():
+        creditos_p.write_text(
+            "file,source_reference,source_type,work_title,author_rights_holder,license,"
+            "attribution,usage_basis,ownership,reviewed_by,reviewed_at,notes\n",
+            encoding="utf-8",
+        )
+    leia_p = creditos_dir / "LEIA-ME.md"
+    if not leia_p.exists():
+        leia_p.write_text(
+            "# Créditos e licenças — Episódio "
+            f"{e}\n\n"
+            "Preencha esta planilha durante a curadoria, por ativo.\n\n"
+            "- `source_reference`: arquivo/timecode/URL de origem.\n"
+            "- `source_type`: anime_frame, manga_page, wikimedia, stock, original, ai, outro.\n"
+            "- `ownership`: canal ou terceiro.\n"
+            "- `license`, `attribution`, `usage_basis`: licença/base real e crédito.\n"
+            "- `reviewed_by` e `reviewed_at`: quem revisou e quando.\n\n"
+            "A esteira nova roda `check_creditos.py` antes do upload e falha se faltar "
+            "metadado. Para reexecutar episódio já publicado, use `--legacy` para pular "
+            "a etapa `creditos`.\n",
+            encoding="utf-8",
+        )
+
     print(f"[OK] Estrutura criada em: {ep_dir}")
     print(f"[OK] Ficha técnica:       {ficha_p}")
     print(f"[OK] Roteiro base:        {roteiro_p}")
-
+    print(f"[OK] Planilha de créditos: {creditos_p}")
 
 if __name__ == "__main__":
     main()
