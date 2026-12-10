@@ -1,0 +1,27 @@
+{
+  "studio_root_folder_name": "DevNoletoYoutubeStudio",
+  "studio_root_folder_id": "1ufoVlHhIWPzewYaC6kKw58lPJCyRZaOC",
+  "maestri_folder_id": "1GNfaPNqmzTg6kjNHoXWKbWZ8ln4rNBZN",
+  "channels": {
+    "codice-corporativo": {
+      "name": "Códice Corporativo",
+      "root_folder_id": "1CB3pXZOWVW8faF5M9o3l1RCDG5JxBVh8",
+      "drive_url": "https://drive.google.com/drive/folders/1CB3pXZOWVW8faF5M9o3l1RCDG5JxBVh8",
+      "subfolders": {
+        "episodios": "16GVisk3TuaSPfGjJGdyVSSLX_B6Xie0d",
+        "arq_config": "1O17VEcLKPKuyp9jrg0JqHQZD_2REjOFA",
+        "identidade_visual": "1z-g4gS5xhrEbzUrs49mstnw0FHrs7mhB"
+      }
+    },
+    "fora-do-roteiro": {
+      "name": "Fora do Roteiro",
+      "root_folder_id": "1Ai0NoJO4lHXe6q6jFW_HjMGhvJfW8396",
+      "drive_url": "https://drive.google.com/drive/folders/1Ai0NoJO4lHXe6q6jFW_HjMGhvJfW8396",
+      "subfolders": {
+        "episodios": "1OMnckZv8s2CugTkiCOweTVHRGNE9uN6b",
+        "arq_config": "1gkg6sT-0EG0PT6hN4UHAWBvApLARGtbC",
+        "identidade_visual": "1fnRM1F6kliNJEVM2J0lcOu1rPMV-7fDp"
+      }
+    }
+  }
+}
