@@ -72,6 +72,7 @@ def build_steps_codice(tools: Path, ep: int) -> list[tuple[str, list[str]]]:
     return [
         ("curar", [str(tools / f"curar_acervo_ep{e}.py")]),
         ("capas", [str(capas)]),
+        ("creditos_apply", [str(tools / "studio" / "aplicar_creditos.py"), "--ep", str(ep)]),
         ("creditos", [str(tools / "studio" / "check_creditos.py"), "--ep", str(ep)]),
         ("drive", [str(drive)]),
     ]
@@ -94,7 +95,7 @@ def main():
     tools = ch_dir / "tools"
     steps = build_steps_fdr(tools, args.ep, args.com_pdf, args.full_drive) if canal == "fdr" else build_steps_codice(tools, args.ep)
     if args.legacy:
-        steps = [(name, cmd) for name, cmd in steps if name != "creditos"]
+        steps = [(name, cmd) for name, cmd in steps if name not in {"creditos", "creditos_apply"}]
     skip_set = {s.strip() for s in args.skip.split(",") if s.strip()}
 
     step_names = {name for name, _ in steps}

@@ -64,7 +64,7 @@ Roda todas as etapas disponíveis para o episódio em sequência (`curar` → `c
 
 ### Gate de créditos (novo)
 
-A etapa `creditos` roda `tools/studio/check_creditos.py` antes do `drive` e falha se algum ativo do episódio não tiver origem, titular/licença, crédito e base de uso registrados no manifesto. Para episódios já publicados ou reexecuções legadas, use `--legacy` para pular essa etapa:
+A etapa `creditos_apply` roda `aplicar_creditos.py` e joga os campos preenchidos de `creditos/CREDITOS_EPXX.csv` nos manifests; a etapa `creditos` roda `check_creditos.py` e falha se algum ativo ainda não tiver origem, titular/licença, crédito e base de uso. Para episódios já publicados ou reexecuções legadas, use `--legacy` para pular ambas:
 
 ```powershell
 # Novo episódio: o gate roda antes do Drive
