@@ -67,6 +67,7 @@ class GoogleDriveManager:
         manager = cls(secret_path, token_path, root_id=root_id)
         manager.service = None
         manager._tmp_dir = tmp_dir
+        manager._vault_store = store
         return manager
 
     def close(self) -> None:
@@ -122,6 +123,8 @@ class GoogleDriveManager:
                     with open(self.token_path, "w", encoding="utf-8") as token_file:
                         token_file.write(creds.to_json())
                     print("✓ Token de acesso do Drive salvo com sucesso em 'token_drive.json'.")
+            if getattr(self, "_vault_store", None) is not None:
+                self._vault_store.set_secret("drive.token", creds.to_json())
         finally:
             self.close()
 
