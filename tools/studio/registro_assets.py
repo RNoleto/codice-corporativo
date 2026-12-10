@@ -147,10 +147,14 @@ def _collect_final_assets(repo_dir: Path, manifests: list[dict]) -> tuple[list[d
             manifest_path = repo_dir / manifest["path"]
             root = manifest_path.parent
             if root == ep_dir:
-                for candidate in ("acervo_bruto_originais", "acervo_bruto_wiki"):
-                    candidate_path = ep_dir / candidate
-                    if candidate_path.is_dir():
-                        manifest_roots.append(candidate_path)
+                preferred = ep_dir / "imagens"
+                if preferred.is_dir() and any(p.is_file() for p in preferred.rglob("*")):
+                    manifest_roots.append(preferred)
+                else:
+                    for candidate in ("acervo_bruto_originais", "acervo_bruto_wiki"):
+                        candidate_path = ep_dir / candidate
+                        if candidate_path.is_dir():
+                            manifest_roots.append(candidate_path)
             elif root.is_dir():
                 manifest_roots.append(root)
 

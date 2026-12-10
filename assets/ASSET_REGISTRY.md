@@ -1,6 +1,6 @@
 # Registro de Ativos · Codice Corporativo
 
-Gerado em 2026-12-10T14:36:43.286553+00:00
+Gerado em 2026-12-10T15:03:22.174305+00:00
 
 ## Política de origem e licença
 
@@ -22,7 +22,7 @@ Gerado em 2026-12-10T14:36:43.286553+00:00
 | 07 | `ep07_a_recusa_de_2_bilhoes_ea_vs_take_two` | 0 | 0 | 0 | 0 | 0 |
 | 08 | `ep08_sony_vs_nintendo` | 0 | 0 | 0 | 0 | 0 |
 | 09 | `ep09_a_morte_da_kodak` | 0 | 0 | 0 | 0 | 0 |
-| 10 | `ep10_a_dinastia_gucci` | 0 | 46 | 0 | 13 | 37 |
+| 10 | `ep10_a_dinastia_gucci` | 0 | 46 | 46 | 0 | 37 |
 | 11 | `ep11_openai_vs_elon_musk` | 0 | 0 | 0 | 0 | 0 |
 
 ## Ativos de identidade
