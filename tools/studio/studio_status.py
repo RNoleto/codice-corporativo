@@ -11,6 +11,8 @@ Uso:
 import subprocess
 from pathlib import Path
 
+from indice_episodios import resolve_canonical, scan_episodes
+
 REPO_DIR = Path(__file__).resolve().parent.parent.parent
 CHANNEL_NAME = "Fora do Roteiro" if "fora-do-roteiro" in REPO_DIR.name else "Códice Corporativo"
 
@@ -28,27 +30,40 @@ def get_git_info(channel_dir: Path):
         return "Erro Git", "-"
 
 
-def count_episodes(channel_dir: Path) -> tuple[int, int]:
-    episodios = []
-    producao = []
-    for folder, target in (("episodios", episodios), ("producao", producao)):
-        path = channel_dir / folder
-        if path.exists():
-            for p in path.iterdir():
-                if p.is_dir() and (p.name.startswith("ep") or p.name.startswith("EP")):
-                    target.append(p.name)
-    return len(set(episodios)), len(set(producao))
+def count_producao(channel_dir: Path) -> int:
+    path = channel_dir / "producao"
+    if not path.exists():
+        return 0
+    return len({
+        p.name for p in path.iterdir()
+        if p.is_dir() and (p.name.startswith("ep") or p.name.startswith("EP"))
+    })
 
 
 def main():
-    episodios, producao = count_episodes(REPO_DIR)
+    entries = scan_episodes(REPO_DIR)
+    canonical, duplicates = resolve_canonical(entries)
+    producao = count_producao(REPO_DIR)
     branch, diff = get_git_info(REPO_DIR)
+
+    empty = [d for d in duplicates if d["removable_empty"]]
+    with_content = [d for d in duplicates if not d["removable_empty"]]
 
     print("\n" + "=" * 80)
     print(f"🎬 {CHANNEL_NAME.upper()} · RELATÓRIO OPERACIONAL")
     print("=" * 80)
     print(f"📍 Repositório: {REPO_DIR}")
-    print(f"📚 Episódios em episodios/: {episodios}")
+    print(f"📚 Episódios canônicos: {len(canonical)}")
+    print(f"📁 Diretórios de episódios: {len(entries)}")
+    if duplicates:
+        print(f"⚠️  Duplicatas: {len(duplicates)} "
+              f"(vazias removíveis: {len(empty)}, com conteúdo: {len(with_content)})")
+        for duplicate in duplicates:
+            status = "vazia — removível" if duplicate["removable_empty"] else "com conteúdo — revisar"
+            print(f"   - EP {duplicate['number']:02d} `{duplicate['slug']}` → canônica "
+                  f"`{duplicate['duplicate_of']}` ({status})")
+    else:
+        print("✅ Sem duplicatas.")
     print(f"📦 Pastas de produção:     {producao}")
     print(f"🌿 Branch:                 {branch}")
     print(f"📝 Alterações Git:         {diff}\n")

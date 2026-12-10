@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-Executor Universal da Esteira de Produção · DevNoleto YouTube Studio.
+Executor Universal da Esteira de Produção · Canal atual.
 
 Modo Enxuto (padrão): pula HTML/PDF pesados e usa upload_drive.py (--lite) para
 economizar tokens, tempo de CPU e upload. Use --com-pdf ou --full-drive quando precisar.
 
+A esteira falha antes de executar se alguma etapa obrigatória não existir no repositório.
+Use --skip para pular uma etapa conscientemente.
+
 Uso:
     python tools/studio/rodar_esteira.py --ep 06 --sync
-    python tools/studio/rodar_esteira.py --canal fdr --ep 06 --com-pdf --full-drive --sync
-    python tools/studio/rodar_esteira.py --canal codice --ep 10 --dry-run
+    python tools/studio/rodar_esteira.py --ep 07 --dry-run
+    python tools/studio/rodar_esteira.py --ep 10 --com-pdf --full-drive --sync
 """
 
 import argparse
@@ -18,21 +21,22 @@ from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent.parent
 CHANNEL_ID = "fora-do-roteiro" if "fora-do-roteiro" in REPO_DIR.name else "codice-corporativo"
+CANAL_SHORT = "fdr" if CHANNEL_ID == "fora-do-roteiro" else "codice"
 
 
 def resolve_channel(canal_arg: str | None) -> tuple[str, Path]:
     if canal_arg is None:
-        return CHANNEL_ID, REPO_DIR
+        return CANAL_SHORT, REPO_DIR
     c = canal_arg.strip().lower()
     if c in ("fdr", "fora-do-roteiro", "foradoroteiro"):
-        channel_id = "fora-do-roteiro"
+        channel_id = "fdr"
     elif c in ("codice", "codice-corporativo", "codicecorporativo"):
-        channel_id = "codice-corporativo"
+        channel_id = "codice"
     else:
         raise ValueError(f"Canal desconhecido '{canal_arg}'.")
-    if channel_id != CHANNEL_ID:
+    if channel_id != CANAL_SHORT:
         raise ValueError(f"Este repositório é {CHANNEL_ID}; use --canal {CHANNEL_ID} ou omita a opção.")
-    return CHANNEL_ID, REPO_DIR
+    return CANAL_SHORT, REPO_DIR
 
 
 def build_steps_fdr(tools: Path, ep: int, com_pdf: bool, full_drive: bool) -> list[tuple[str, list[str]]]:
@@ -52,7 +56,7 @@ def build_steps_fdr(tools: Path, ep: int, com_pdf: bool, full_drive: bool) -> li
         ("prep_short", [str(tools / f"preparar_short_ep{e}.py")]),
         ("short", [str(tools / f"renderizar_short_ep{e}_fdr.py")]),
     ])
-    drive_cmd = [str(REPO_DIR / "tools" / "studio" / "upload_drive.py"), "--canal", "fdr", "--ep", str(ep)]
+    drive_cmd = [str(REPO_DIR / "tools" / "studio" / "upload_drive.py"), "--ep", str(ep)]
     if full_drive:
         drive_cmd.append("--full")
     steps.append(("drive", drive_cmd))
@@ -61,22 +65,19 @@ def build_steps_fdr(tools: Path, ep: int, com_pdf: bool, full_drive: bool) -> li
 
 def build_steps_codice(tools: Path, ep: int) -> list[tuple[str, list[str]]]:
     e = f"{ep:02d}"
-    candidates = [
-        ("curar", [tools / f"curar_acervo_ep{e}.py"]),
-        ("capas", [tools / f"gerar_capas_completas_ep{e}.py", tools / f"gerar_capas_ep{e}.py"]),
-        ("drive", [tools / f"upload_capas_ep{e}_drive.py"]),
+    capas = tools / f"gerar_capas_completas_ep{e}.py"
+    if not capas.exists():
+        capas = tools / f"gerar_capas_ep{e}.py"
+    drive = tools / f"upload_capas_ep{e}_drive.py"
+    return [
+        ("curar", [str(tools / f"curar_acervo_ep{e}.py")]),
+        ("capas", [str(capas)]),
+        ("drive", [str(drive)]),
     ]
-    resolved = []
-    for name, paths in candidates:
-        for p in paths:
-            if p.exists():
-                resolved.append((name, [str(p)]))
-                break
-    return resolved
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Executor Universal da Esteira (Modo Enxuto por padrão)")
+    parser = argparse.ArgumentParser(description="Executor da Esteira do Canal (falha rápido em etapas ausentes)")
     parser.add_argument("--canal", help="Opcional; deve corresponder ao repositório atual (fdr | codice)")
     parser.add_argument("--ep", required=True, type=int, help="Número do episódio (ex: 6)")
     parser.add_argument("--from", dest="start_from", help="Começar a partir da etapa (ex: tts, master, short, drive)")
@@ -92,15 +93,34 @@ def main():
     steps = build_steps_fdr(tools, args.ep, args.com_pdf, args.full_drive) if canal == "fdr" else build_steps_codice(tools, args.ep)
     skip_set = {s.strip() for s in args.skip.split(",") if s.strip()}
 
+    step_names = {name for name, _ in steps}
+    if args.start_from and args.start_from not in step_names:
+        print(f"❌ Etapa inicial desconhecida: {args.start_from}")
+        print(f"   Etapas disponíveis: {', '.join(sorted(step_names))}")
+        raise SystemExit(2)
+
     started = args.start_from is None
     queue: list[tuple[str, list[str]]] = []
+    missing: list[tuple[str, str]] = []
     for step_name, cmd_args in steps:
         if step_name == args.start_from:
             started = True
-        if not started or step_name in skip_set:
+        if not started:
+            continue
+        if step_name in skip_set:
             continue
         if Path(cmd_args[0]).exists():
             queue.append((step_name, cmd_args))
+        else:
+            missing.append((step_name, cmd_args[0]))
+
+    if missing:
+        print(f"=== ESTEIRA {canal.upper()} · EP {args.ep:02d} ===")
+        print("❌ Etapas obrigatórias ausentes:")
+        for step_name, cmd in missing:
+            print(f"   - [{step_name:10}] {cmd}")
+        print("\nDica: use --skip para pular etapas conscientemente ou crie os scripts faltantes.")
+        raise SystemExit(2)
 
     if args.sync:
         queue.append(("sync", [str(REPO_DIR / "tools" / "studio" / "studio_sync.py")]))

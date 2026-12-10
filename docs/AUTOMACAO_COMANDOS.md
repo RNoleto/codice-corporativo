@@ -9,8 +9,10 @@
 | Comando | O que faz |
 | :--- | :--- |
 | `python _studio/scripts/agendar_youtube.py` | Sobe e agenda **Master 16:9 + Short 9:16** no YouTube (horário BRT convertido para UTC automaticamente) |
-| `python _studio/scripts/rodar_esteira.py` | Executa a esteira em **modo enxuto** por padrão (sem HTML/PDF e Drive `--lite`; use `--com-pdf` / `--full-drive` se precisar) |
-| `python _studio/scripts/upload_drive.py` | Sobe ao Drive apenas os **entregáveis finais** (`--lite` padrão) ou tudo (`--full`) |
+| `python tools/studio/rodar_esteira.py` | Executa a esteira em **modo enxuto** por padrão (sem HTML/PDF e Drive `--lite`; use `--com-pdf` / `--full-drive` se precisar) |
+| `python tools/studio/indice_episodios.py` | Gera o índice canônico de episódios e remove duplicatas vazias (nunca com conteúdo) |
+| `python tools/studio/registro_assets.py` | Gera o registro de ativos com origem, md5 e status de licença |
+| `python tools/studio/upload_drive.py` | Sobe ao Drive apenas os **entregáveis finais** (`--lite` padrão) ou tudo (`--full`) |
 | `python _studio/scripts/novo_episodio.py` | Cria estrutura completa de pastas, ficha técnica e roteiro base de um novo episódio |
 | `python _studio/scripts/studio_sync.py` | Sincroniza GitHub (`dev` e `main`), Google Drive e backup de credenciais |
 | `python _studio/scripts/studio_status.py` | Mostra o status consolidado de todos os canais, episódios e Git |
@@ -100,9 +102,47 @@ python _studio/scripts/novo_episodio.py --canal codice --ep 26 --slug "enron_a_f
 ## 4. 🔄 Sincronização & Status do Estúdio
 
 ```powershell
-# Sincronizar GitHub (dev + main), Google Drive e credenciais
-python _studio/scripts/studio_sync.py
+# Sincronizar GitHub e credenciais do canal
+python tools/studio/studio_sync.py
 
-# Ver resumo operacional dos canais
-python _studio/scripts/studio_status.py
+# Ver status do repositório atual (episódios canônicos, duplicatas, Git)
+python tools/studio/studio_status.py
 ```
+
+---
+
+## 5. 🧬 Índice Canônico de Episódios (`indice_episodios.py`)
+
+O índice agrupa os diretórios `episodios/epNN_*` por número, escolhe uma versão canônica
+e marca duplicatas. Duplicatas **vazias** podem ser removidas; duplicatas com conteúdo
+nunca são removidas automaticamente.
+
+```powershell
+# Gerar docs/INDICE_EPISODIOS.json e .md
+python tools/studio/indice_episodios.py
+
+# Validar sem escrever (falha se houver duplicata com conteúdo)
+python tools/studio/indice_episodios.py --check
+
+# Remover somente duplicatas vazias (verifica que não há arquivos)
+python tools/studio/indice_episodios.py --prune-empty-duplicates
+```
+
+---
+
+## 6. 📦 Registro de Ativos e Licenças (`registro_assets.py`)
+
+Gera `assets/ASSET_REGISTRY.json` e `.md` com origem, md5 e status de licença para
+identidade visual e imagens finais casadas com `manifest.json` (ou manifestos no formato
+flat `arquivo -> {source, md5}`).
+
+```powershell
+# Gerar/atualizar o registro
+python tools/studio/registro_assets.py
+
+# Verificar integridade dos hashes (falha em arquivo ausente ou md5 divergente)
+python tools/studio/registro_assets.py --check
+```
+
+> Registre a origem/licença de ativos finais sem manifesto antes de uso público. O
+> registro marca esses itens como `nao_declarado`.
