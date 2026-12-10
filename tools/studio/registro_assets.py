@@ -304,6 +304,16 @@ def check_registry(repo_dir: Path) -> list[str]:
         expected = asset.get("expected_md5") or asset.get("md5")
         if expected and actual != expected:
             problems.append(f"md5 mismatch: {asset['path']}")
+
+    for manifest in _load_manifests(repo_dir):
+        for shot in manifest["shots"].values():
+            filename = shot.get("file")
+            found = any(
+                asset.get("manifest") == manifest["path"] and Path(asset["path"]).name == filename
+                for asset in registry["assets"]
+            )
+            if not found:
+                problems.append(f"missing in manifest: {manifest['path']}::{filename}")
     return problems
 
 
