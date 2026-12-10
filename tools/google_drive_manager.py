@@ -4,9 +4,11 @@ Automação de upload, organização de pastas e backup na nuvem (Google Drive).
 """
 
 import os
+import shutil
 import sys
 import json
 import mimetypes
+import tempfile
 from pathlib import Path
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -47,44 +49,81 @@ class GoogleDriveManager:
         self.token_path = Path(token_path)
         self.root_folder_id = root_id
         self.service = None
+        self._tmp_dir: Path | None = None
+
+    @classmethod
+    def from_vault(cls, channel: str, *, root_id: str = EPISODES_FOLDER_ID):
+        """Cria um manager usando o Windows Credential Manager para acesso e token."""
+        from secrets_manager import CredentialStore
+
+        store = CredentialStore(channel)
+        client_secret = store.get_secret("drive.client_secrets")
+        token = store.get_secret("drive.token")
+        tmp_dir = Path(tempfile.mkdtemp(prefix=f"gdrive-{channel}-"))
+        secret_path = tmp_dir / "client_secrets.json"
+        token_path = tmp_dir / "token_drive.json"
+        secret_path.write_text(client_secret, encoding="utf-8")
+        token_path.write_text(token, encoding="utf-8")
+        manager = cls(secret_path, token_path, root_id=root_id)
+        manager.service = None
+        manager._tmp_dir = tmp_dir
+        return manager
+
+    def close(self) -> None:
+        if self._tmp_dir is not None:
+            shutil.rmtree(self._tmp_dir, ignore_errors=True)
+            self._tmp_dir = None
 
     def authenticate(self):
         """Autentica a conta Google Drive via OAuth 2.0 salvando o token_drive.json."""
         creds = None
-        if self.token_path.exists():
-            try:
-                creds = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
-            except Exception as e:
-                print(f"[Aviso] Falha ao ler token existente: {e}")
-                creds = None
-
-        if not creds or not creds.valid:
-            if creds and creds.expired and creds.refresh_token:
+        try:
+            if not self.token_path.exists() and hasattr(self, "_vault_context"):
+                secret_path, token_path = self._vault_context
+                token_path.write_text(
+                    Credentials.from_authorized_user_info(json.loads(token_path.read_text(encoding="utf-8")), SCOPES).to_json(),
+                    encoding="utf-8",
+                )
+            if self.token_path.exists():
                 try:
-                    print("🔄 Renovando token de acesso do Google Drive...")
-                    creds.refresh(Request())
+                    creds = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
                 except Exception as e:
-                    print(f"[Aviso] Erro ao renovar token: {e}. Solicitando novo login...")
+                    print(f"[Aviso] Falha ao ler token existente: {e}")
                     creds = None
 
-            if not creds:
-                if not self.client_secrets_path.exists():
-                    raise FileNotFoundError(
-                        f"Arquivo '{self.client_secrets_path.name}' não encontrado em {self.client_secrets_path.parent}."
-                    )
-                print("\n=======================================================")
-                print("🔑 INICIANDO AUTORIZAÇÃO DO GOOGLE DRIVE (OAUTH 2.0)")
-                print("Uma janela/aba do seu navegador será aberta para você aprovar o acesso.")
-                print("=======================================================\n", flush=True)
-                if hasattr(sys.stdout, "reconfigure"):
-                    sys.stdout.reconfigure(line_buffering=True)
-                flow = InstalledAppFlow.from_client_secrets_file(str(self.client_secrets_path), SCOPES)
-                open_browser = os.getenv("OAUTH_NO_BROWSER", "0") != "1"
-                creds = flow.run_local_server(port=0, prompt="consent", access_type="offline", open_browser=open_browser)
+            if not creds or not creds.valid:
+                if creds and creds.expired and creds.refresh_token:
+                    try:
+                        print("🔄 Renovando token de acesso do Google Drive...")
+                        creds.refresh(Request())
+                    except Exception as e:
+                        print(f"[Aviso] Erro ao renovar token: {e}. Solicitando novo login...")
+                        creds = None
 
-            with open(self.token_path, "w", encoding="utf-8") as token_file:
-                token_file.write(creds.to_json())
-            print("✓ Token de acesso do Drive salvo com sucesso em 'token_drive.json'.")
+                if not creds:
+                    if not self.client_secrets_path.exists():
+                        raise FileNotFoundError(
+                            f"Arquivo '{self.client_secrets_path.name}' não encontrado em {self.client_secrets_path.parent}."
+                        )
+                    print("\n=======================================================")
+                    print("🔑 INICIANDO AUTORIZAÇÃO DO GOOGLE DRIVE (OAUTH 2.0)")
+                    print("Uma janela/aba do seu navegador será aberta para você aprovar o acesso.")
+                    print("=======================================================\n", flush=True)
+                    if hasattr(sys.stdout, "reconfigure"):
+                        sys.stdout.reconfigure(line_buffering=True)
+                    flow = InstalledAppFlow.from_client_secrets_file(str(self.client_secrets_path), SCOPES)
+                    open_browser = os.getenv("OAUTH_NO_BROWSER", "0") != "1"
+                    creds = flow.run_local_server(port=0, prompt="consent", access_type="offline", open_browser=open_browser)
+
+                if hasattr(self, "_vault_context"):
+                    secret_path, token_path = self._vault_context
+                    token_path.write_text(creds.to_json(), encoding="utf-8")
+                else:
+                    with open(self.token_path, "w", encoding="utf-8") as token_file:
+                        token_file.write(creds.to_json())
+                    print("✓ Token de acesso do Drive salvo com sucesso em 'token_drive.json'.")
+        finally:
+            self.close()
 
         self.service = build("drive", "v3", credentials=creds)
         return self.service

@@ -7,6 +7,8 @@ import os
 import sys
 import json
 import time
+import shutil
+import tempfile
 from pathlib import Path
 import google.auth.exceptions
 from google.auth.transport.requests import Request
@@ -40,45 +42,91 @@ SCOPES = [
 ]
 
 class YouTubeUploader:
-    def __init__(self, client_secrets_path=CLIENT_SECRETS_FILE, token_path=TOKEN_FILE):
+    def __init__(self, client_secrets_path=CLIENT_SECRETS_FILE, token_path=TOKEN_FILE, channel: str | None = None):
         self.client_secrets_path = Path(client_secrets_path)
         self.token_path = Path(token_path)
         self.service = None
+        self._tmp_dir: Path | None = None
+        if channel is not None:
+            self._load_from_vault(channel)
+
+    def _load_from_vault(self, channel: str) -> None:
+        from secrets_manager import CredentialStore
+
+        store = CredentialStore(channel)
+        client_secret = store.get_secret("drive.client_secrets")
+        token = store.get_secret("youtube.token")
+        tmp_dir = Path(tempfile.mkdtemp(prefix=f"youtube-{channel}-"))
+        secret_path = tmp_dir / "client_secrets.json"
+        token_path = tmp_dir / "token.json"
+        secret_path.write_text(client_secret, encoding="utf-8")
+        token_path.write_text(token, encoding="utf-8")
+        self.client_secrets_path = secret_path
+        self.token_path = token_path
+        self._tmp_dir = tmp_dir
+
+    @classmethod
+    def from_vault(cls, channel: str):
+        """Cria um uploader usando o Windows Credential Manager para as credenciais do canal."""
+        from secrets_manager import CredentialStore
+
+        store = CredentialStore(channel)
+        client_secret = store.get_secret("drive.client_secrets")
+        token = store.get_secret("youtube.token")
+        tmp_dir = Path(tempfile.mkdtemp(prefix=f"youtube-{channel}-"))
+        secret_path = tmp_dir / "client_secrets.json"
+        token_path = tmp_dir / "token.json"
+        secret_path.write_text(client_secret, encoding="utf-8")
+        token_path.write_text(token, encoding="utf-8")
+        manager = cls(secret_path, token_path)
+        manager._tmp_dir = tmp_dir
+        return manager
+
+    def close(self) -> None:
+        if self._tmp_dir is not None:
+            shutil.rmtree(self._tmp_dir, ignore_errors=True)
+            self._tmp_dir = None
 
     def authenticate(self):
         """Autentica o canal via OAuth 2.0 salvando o token.json para execuções futuras."""
         creds = None
-        if self.token_path.exists():
-            try:
-                creds = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
-            except Exception as e:
-                print(f"[Aviso] Falha ao ler token existente: {e}")
-                creds = None
-
-        if not creds or not creds.valid:
-            if creds and creds.expired and creds.refresh_token:
+        try:
+            if self.token_path.exists():
                 try:
-                    print("🔄 Renovando token de acesso do YouTube...")
-                    creds.refresh(Request())
+                    creds = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
                 except Exception as e:
-                    print(f"[Aviso] Erro ao renovar token: {e}. Solicitando novo login...")
+                    print(f"[Aviso] Falha ao ler token existente: {e}")
                     creds = None
 
-            if not creds:
-                if not self.client_secrets_path.exists():
-                    raise FileNotFoundError(
-                        f"Arquivo '{self.client_secrets_path.name}' não encontrado em {self.client_secrets_path.parent}."
-                    )
-                print("\n=======================================================")
-                print("🔑 INICIANDO AUTORIZAÇÃO DO CANAL NO YOUTUBE (OAUTH 2.0)")
-                print("Uma janela/aba do seu navegador será aberta para você aprovar o acesso.")
-                print("=======================================================\n", flush=True)
-                flow = InstalledAppFlow.from_client_secrets_file(str(self.client_secrets_path), SCOPES)
-                creds = flow.run_local_server(port=0, prompt="consent", access_type="offline", open_browser=True)
+            if not creds or not creds.valid:
+                if creds and creds.expired and creds.refresh_token:
+                    try:
+                        print("🔄 Renovando token de acesso do YouTube...")
+                        creds.refresh(Request())
+                    except Exception as e:
+                        print(f"[Aviso] Erro ao renovar token: {e}. Solicitando novo login...")
+                        creds = None
 
-            with open(self.token_path, "w", encoding="utf-8") as token_file:
-                token_file.write(creds.to_json())
-            print("✓ Token de acesso salvo com sucesso em 'token.json'.")
+                if not creds:
+                    if not self.client_secrets_path.exists():
+                        raise FileNotFoundError(
+                            f"Arquivo '{self.client_secrets_path.name}' não encontrado em {self.client_secrets_path.parent}."
+                        )
+                    print("\n=======================================================")
+                    print("🔑 INICIANDO AUTORIZAÇÃO DO CANAL NO YOUTUBE (OAUTH 2.0)")
+                    print("Uma janela/aba do seu navegador será aberta para você aprovar o acesso.")
+                    print("=======================================================\n", flush=True)
+                    flow = InstalledAppFlow.from_client_secrets_file(str(self.client_secrets_path), SCOPES)
+                    creds = flow.run_local_server(port=0, prompt="consent", access_type="offline", open_browser=True)
+
+                if self._tmp_dir is not None:
+                    self.token_path.write_text(creds.to_json(), encoding="utf-8")
+                else:
+                    with open(self.token_path, "w", encoding="utf-8") as token_file:
+                        token_file.write(creds.to_json())
+                    print("✓ Token de acesso salvo com sucesso em 'token.json'.")
+        finally:
+            self.close()
 
         self.service = build("youtube", "v3", credentials=creds)
         return self.service

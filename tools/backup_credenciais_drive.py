@@ -3,10 +3,7 @@ Backup Seguro de Credenciais e Chaves de Acesso no Google Drive · Códice Corpo
 Salva client_secrets.json, token.json (YouTube) e token_drive.json na pasta protegida na nuvem.
 """
 
-import os
-import sys
 from pathlib import Path
-from google_drive_manager import GoogleDriveManager
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -49,40 +46,9 @@ Este diretório contém as credenciais seguras e tokens OAuth 2.0 autorizados pa
 """
 
 def backup_credentials():
-    print("Iniciando backup de credenciais no Google Drive...")
-    mgr = GoogleDriveManager()
-    mgr.authenticate()
-    
-    root_id, root_link = mgr.get_root_folder()
-    
-    folder_name = "00_CREDENCIAIS_E_CHAVES_DE_ACESSO"
-    cred_folder_id, cred_folder_link = mgr.get_or_create_folder(folder_name, parent_id=root_id)
-    
-    print(f"📁 Pasta de Credenciais no Drive: {cred_folder_link}")
-    
-    # 1. Gerar README_CREDENCIAIS.md local temporário
-    readme_path = BASE_DIR / "README_CREDENCIAIS_DRIVE.md"
-    readme_path.write_text(README_CONTENT, encoding="utf-8")
-    
-    files_to_backup = [
-        BASE_DIR / "client_secrets.json",
-        BASE_DIR / "token.json",
-        BASE_DIR / "token_drive.json",
-        readme_path
-    ]
-    
-    uploaded_files = {}
-    for f in files_to_backup:
-        if f.exists():
-            res = mgr.upload_file(f, cred_folder_id)
-            uploaded_files[f.name] = res
-            print(f"✓ Backup concluído: {f.name}")
-        else:
-            print(f"⚠️ Arquivo não encontrado: {f.name}")
-            
-    print("\n🎉 TODAS AS CREDENCIAIS FORAM SALVAS COM SUCESSO NO GOOGLE DRIVE!")
-    print(f"🔗 Link da Pasta de Credenciais: {cred_folder_link}")
-    return cred_folder_link
+    print("Desativado: credenciais não são mais copiadas para o Google Drive.")
+    print("Cadastre/renove os segredos em tools/import_secrets.py --channel codice-corporativo --apply.")
+    return None
 
 if __name__ == "__main__":
     backup_credentials()
