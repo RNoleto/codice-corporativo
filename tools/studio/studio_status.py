@@ -8,6 +8,7 @@ Uso:
     python tools/studio/studio_status.py
 """
 
+import re
 import subprocess
 from pathlib import Path
 
@@ -31,13 +32,19 @@ def get_git_info(channel_dir: Path):
 
 
 def count_producao(channel_dir: Path) -> int:
-    path = channel_dir / "producao"
-    if not path.exists():
-        return 0
-    return len({
-        p.name for p in path.iterdir()
-        if p.is_dir() and (p.name.startswith("ep") or p.name.startswith("EP"))
-    })
+    root = channel_dir / "producao"
+    if root.exists():
+        return len({
+            p.name for p in root.iterdir()
+            if p.is_dir() and (p.name.startswith("ep") or p.name.startswith("EP"))
+        })
+    episodes = channel_dir / "episodios"
+    if episodes.exists():
+        return len({
+            p.name for p in episodes.iterdir()
+            if p.is_dir() and re.match(r"^ep\d+", p.name, re.IGNORECASE)
+        })
+    return 0
 
 
 def main():
