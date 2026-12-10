@@ -50,7 +50,7 @@ FONT_CANDIDATES = {
 
 
 def get_studio_root(start: str | Path | None = None) -> Path:
-    """Encontra a raiz do monorepo procurando '_studio/config/studio.json' ou '.git'."""
+    """Encontra a raiz do repositório do canal procurando '.git' ou o legacy '_studio/config/studio.json'."""
     if env_root := os.environ.get("YOUTUBE_STUDIO_ROOT"):
         p = Path(env_root).expanduser().resolve()
         if p.exists():
@@ -135,14 +135,22 @@ def find_font(kind: str = "bold") -> str:
 
 
 def resolve_drive_credentials(studio_root: Path | None = None) -> tuple[Path, Path]:
-    """Localiza client_secrets.json e token_drive.json em qualquer canal cadastrado."""
+    """Localiza client_secrets.json e token_drive.json no próprio repositório do canal.
+
+    Um fallback legado opcional só é aceito quando YOUTUBE_LEGACY_STUDIO_ROOT estiver
+    definido, para migração explícita do monorepo antigo.
+    """
     root = studio_root or get_studio_root()
     search_dirs = [
-        root / "codice-corporativo" / "config" / "credentials",
-        root / "fora-do-roteiro" / "config" / "credentials",
-        root / "codice-corporativo",
+        root / "config" / "credentials",
         root,
     ]
+    if legacy_root := os.environ.get("YOUTUBE_LEGACY_STUDIO_ROOT"):
+        legacy = Path(legacy_root)
+        search_dirs.extend([
+            legacy / "codice-corporativo" / "config" / "credentials",
+            legacy / "fora-do-roteiro" / "config" / "credentials",
+        ])
     cs = next((d / "client_secrets.json" for d in search_dirs if (d / "client_secrets.json").exists()), search_dirs[0] / "client_secrets.json")
     td = next((d / "token_drive.json" for d in search_dirs if (d / "token_drive.json").exists()), search_dirs[0] / "token_drive.json")
     return cs, td
